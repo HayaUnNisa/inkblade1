@@ -91,7 +91,7 @@ const jsonld = {
       <div class="cats">
         {CATEGORIES.map((c, i) => (
           <a class="cat" href={`/category/${c.slug}/`}>
-            <span class="num">0{i + 1}</span>
+            <span class="num">{String(i + 1).padStart(2, '0')}</span>
             <Glyph slug={c.slug} size={54} />
             <h3>{c.name}</h3>
             <p>{c.blurb}</p>
@@ -161,7 +161,7 @@ const jsonld = {
   .dark-band :global(.card p) { color: rgba(243,236,223,.7); }
   .dark-band :global(.card::before) { background: var(--blade); }
 
-  .cats { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1.5px solid var(--ink); border-left: 1.5px solid var(--ink); }
+  .cats { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1.5px solid var(--ink); border-left: 1.5px solid var(--ink); }
   .cat { position: relative; padding: 30px 28px; border-right: 1.5px solid var(--ink); border-bottom: 1.5px solid var(--ink); text-decoration: none; overflow: hidden; }
   .cat .num { position: absolute; top: 18px; right: 22px; font-family: var(--display); font-size: 2.6rem; font-weight: 800; color: var(--paper-3); transition: color .4s; }
   .cat h3 { margin: 16px 0 6px; }

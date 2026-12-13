@@ -1,7 +1,7 @@
 ---
 title: "Mind-Blowing Space Facts That Put Earth in Perspective"
 description: "More trees on Earth than stars in our galaxy, 16 sunrises a day, and a volcano that dwarfs Everest. Space is bigger and weirder than you think."
-category: science
+category: space
 date: "2026-11-20"
 quiz: space-quiz
 ---

@@ -1,0 +1,124 @@
+{
+  "title": "Astronauts & Black Holes Quiz",
+  "category": "space",
+  "description": "Golf on the Moon, tears that won't fall and the first photo of a black hole. Ten questions about life in space and the universe's strangest objects.",
+  "date": "2026-12-14",
+  "intro": [
+    "Space is the ultimate place for facts that sound made up. Astronauts grow taller in orbit, their tears form floating balls instead of falling, and one of them hit golf balls across the surface of the Moon. Far beyond our planet, black holes bend space and time so much that not even light can escape them, yet scientists have managed to photograph them and even detect the ripples they send through space when they collide.",
+    "This quiz brings both sides of space together. You'll be asked about what happens to the human body in microgravity, some of the funniest and strangest moments from real space missions, and the key ideas behind black holes, from the event horizon to the giant black hole at the centre of our own galaxy. Most of the answers come from our articles on what happens to your body in space, black holes explained simply and strange things astronauts have done in space, so they're great to read before you start or after you finish. Several questions are about real people and real missions, so the details are all on record.",
+    "Quick fact before you start: the International Space Station circles Earth roughly every 90 minutes, so astronauts on board see about 16 sunrises and 16 sunsets every single day.",
+    "There are ten questions, each with four answers and one correct option. As soon as you choose, you'll see whether you were right, along with a short explanation of the real story. Your score updates at the top of the page, and you'll get a final verdict once you've answered all ten. Some wrong answers are based on popular myths about space, so think carefully. You don't need to be an astronaut or an astrophysicist to do well, just curious. Ready for launch?"
+  ],
+  "questions": [
+    {
+      "q": "Roughly how much taller can astronauts become in space?",
+      "options": [
+        "Up to about 3% of their height",
+        "They don't change",
+        "Up to 20%",
+        "They get shorter"
+      ],
+      "answer": 0,
+      "explain": "Without gravity squeezing the spine, discs expand and astronauts can grow by up to about 3%, often a few centimetres."
+    },
+    {
+      "q": "What happens to tears in space?",
+      "options": [
+        "They fall normally",
+        "They freeze instantly",
+        "They collect in a ball around the eye",
+        "They evaporate immediately"
+      ],
+      "answer": 2,
+      "explain": "With no gravity to pull them down, tears gather around the eyes in a growing ball of liquid."
+    },
+    {
+      "q": "Which astronaut hit golf balls on the Moon?",
+      "options": [
+        "Neil Armstrong",
+        "Alan Shepard",
+        "Buzz Aldrin",
+        "John Glenn"
+      ],
+      "answer": 1,
+      "explain": "Alan Shepard hit two golf balls during Apollo 14 in 1971."
+    },
+    {
+      "q": "What did John Young secretly bring aboard Gemini 3 in 1965?",
+      "options": [
+        "A camera",
+        "A corned beef sandwich",
+        "A chess set",
+        "A guitar"
+      ],
+      "answer": 1,
+      "explain": "The smuggled sandwich shed crumbs, a real risk to equipment, and the astronauts were reprimanded."
+    },
+    {
+      "q": "What is a black hole's 'event horizon'?",
+      "options": [
+        "Its solid surface",
+        "The point beyond which nothing can escape",
+        "The light it gives off",
+        "Its spinning core"
+      ],
+      "answer": 1,
+      "explain": "Cross the event horizon and escape would require travelling faster than light."
+    },
+    {
+      "q": "What is the supermassive black hole at the centre of the Milky Way called?",
+      "options": [
+        "M87*",
+        "Cygnus X-1",
+        "Sagittarius A*",
+        "Gaia BH1"
+      ],
+      "answer": 2,
+      "explain": "Sagittarius A* has about 4 million times the mass of the Sun."
+    },
+    {
+      "q": "When was the first image of a black hole released?",
+      "options": [
+        "1999",
+        "2009",
+        "2019",
+        "2024"
+      ],
+      "answer": 2,
+      "explain": "The Event Horizon Telescope released the image of the black hole in galaxy M87 in April 2019."
+    },
+    {
+      "q": "If the Sun became a black hole of the same mass, what would happen to Earth's orbit?",
+      "options": [
+        "Earth would be sucked in",
+        "Earth would fly away",
+        "Earth's orbit would stay the same",
+        "Earth would speed up"
+      ],
+      "answer": 2,
+      "explain": "From a distance, gravity depends on mass, not size. Earth would keep orbiting, though it would be dark and cold."
+    },
+    {
+      "q": "What did LIGO detect for the first time in 2015?",
+      "options": [
+        "A new planet",
+        "Gravitational waves from merging black holes",
+        "Hawking radiation",
+        "Life on Mars"
+      ],
+      "answer": 1,
+      "explain": "The detection of ripples in space from two merging black holes won the 2017 Nobel Prize in Physics."
+    },
+    {
+      "q": "Which astronaut recorded a version of Space Oddity aboard the ISS?",
+      "options": [
+        "Scott Kelly",
+        "Chris Hadfield",
+        "Tim Peake",
+        "Mike Massimino"
+      ],
+      "answer": 1,
+      "explain": "Canadian astronaut Chris Hadfield's 2013 video was watched tens of millions of times."
+    }
+  ]
+}

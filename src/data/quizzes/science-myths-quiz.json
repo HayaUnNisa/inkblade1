@@ -1,0 +1,124 @@
+{
+  "title": "Science Myths Quiz",
+  "category": "science",
+  "description": "Do we only use 10% of our brains? Do bulls hate red? Ten questions to test whether you can spot a science myth.",
+  "date": "2026-12-13",
+  "intro": [
+    "Some of the most confident things people say about science are completely wrong. We hear them from friends, teachers, films and social media so often that they stop sounding like claims and start sounding like facts. Goldfish forget everything in seconds, lightning never strikes twice and you can see the Great Wall of China from space. They're all repeated constantly, and they're all myths.",
+    "This quiz tests whether you can tell real science from popular fiction. You'll be asked about the brain, animal behaviour, the senses, the seasons, the human body and more. Some questions ask you to spot the myth, while others ask what's actually true instead. Our article on science myths you probably still believe covers every answer, and our articles on weird things your body does and science facts that break your brain are good extra reading if you enjoy this. A few of these myths are so widespread that you may hear them again this week, and now you'll know better.",
+    "Quick fact before you start: the famous 'tongue map', with different tastes on different parts of the tongue, came from a misunderstanding of a German study published in 1901. It stayed in school textbooks for decades, which shows how long a myth can survive once it's written down.",
+    "There are ten questions, each with four answers and one correct option. Choose an answer and you'll immediately see whether you were right, along with a short explanation of what the evidence really says. Your score is tracked at the top, and you'll get a final verdict at the end. Don't feel bad if a few myths catch you out. Many of them fooled scientists too, until someone tested them carefully. That's exactly how science is supposed to work. Ready to bust some myths?"
+  ],
+  "questions": [
+    {
+      "q": "How much of the brain do people actually use?",
+      "options": [
+        "About 10%",
+        "About half",
+        "Virtually all of it",
+        "Only the left side"
+      ],
+      "answer": 2,
+      "explain": "Brain scans show activity across virtually the whole brain over a day. The 10% idea is a myth."
+    },
+    {
+      "q": "How long can goldfish remember things?",
+      "options": [
+        "About three seconds",
+        "About a minute",
+        "Weeks or even months",
+        "They have no memory"
+      ],
+      "answer": 2,
+      "explain": "Experiments show goldfish can learn tasks and remember them for weeks or months."
+    },
+    {
+      "q": "Roughly how many times a year is the Empire State Building struck by lightning?",
+      "options": [
+        "Never",
+        "Once",
+        "About 20 to 25 times",
+        "Over 1,000 times"
+      ],
+      "answer": 2,
+      "explain": "Tall buildings are struck repeatedly. Lightning definitely strikes the same place twice."
+    },
+    {
+      "q": "Why does a bull charge at a matador's cape?",
+      "options": [
+        "It hates the colour red",
+        "It's attracted to the movement",
+        "It smells the fabric",
+        "It's trained to"
+      ],
+      "answer": 1,
+      "explain": "Bulls are red-green colour-blind. It's the cape's movement that provokes them."
+    },
+    {
+      "q": "Why do chameleons mainly change colour?",
+      "options": [
+        "Only to hide from predators",
+        "To communicate and control temperature",
+        "Because they're sick",
+        "To match their food"
+      ],
+      "answer": 1,
+      "explain": "Colour changes are mostly signals and temperature control, achieved with tiny crystals in their skin."
+    },
+    {
+      "q": "What causes Earth's seasons?",
+      "options": [
+        "Earth's changing distance from the Sun",
+        "The tilt of Earth's axis",
+        "The Moon's position",
+        "Changes in the Sun's brightness"
+      ],
+      "answer": 1,
+      "explain": "Earth's axis is tilted about 23.5 degrees. Earth is actually closest to the Sun in early January."
+    },
+    {
+      "q": "Can you see the Great Wall of China from the Moon with the naked eye?",
+      "options": [
+        "Yes, easily",
+        "Only at night",
+        "No",
+        "Only with sunglasses"
+      ],
+      "answer": 2,
+      "explain": "The wall is narrow and blends with the landscape. It's invisible from the Moon."
+    },
+    {
+      "q": "Are bats blind?",
+      "options": [
+        "Yes, all bats are blind",
+        "No, all bats can see",
+        "Only fruit bats are blind",
+        "Only baby bats are blind"
+      ],
+      "answer": 1,
+      "explain": "All bats can see, and many fruit bats see very well. Echolocation is an extra sense."
+    },
+    {
+      "q": "Why do hair and nails seem to grow after death?",
+      "options": [
+        "They keep growing for weeks",
+        "The skin dries and pulls back",
+        "Bacteria make them grow",
+        "They absorb moisture"
+      ],
+      "answer": 1,
+      "explain": "Growth stops at death. Shrinking skin makes hair and nails look longer."
+    },
+    {
+      "q": "What have controlled studies found about sugar and children's behaviour?",
+      "options": [
+        "Sugar always causes hyperactivity",
+        "Generally no difference in behaviour",
+        "Sugar makes children sleepy",
+        "Only chocolate has an effect"
+      ],
+      "answer": 1,
+      "explain": "In blind studies, sugar generally made no difference. Parents' expectations often did."
+    }
+  ]
+}
