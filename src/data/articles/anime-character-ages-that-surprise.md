@@ -3,7 +3,7 @@ title: "Anime Character Ages That Will Surprise You"
 description: "Teenagers who save the world, adults who look like kids, and a robot from the year 2112. The official ages of famous anime characters, and why anime heroes are so young."
 category: anime
 date: "2026-12-11"
-quiz: anime-facts-quiz
+quiz: anime-characters-quiz
 ---
 
 One of the most common surprises for new anime fans is finding out how old the characters actually are. Heroes who fight gods and save entire worlds often turn out to be teenagers. Others, who look young, turn out to be well into adulthood.

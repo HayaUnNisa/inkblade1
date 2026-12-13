@@ -3,7 +3,7 @@ title: "Deep Sea Creatures You Won't Believe Actually Exist"
 description: "Fish with see-through heads, sharks that live for centuries and crabs that farm bacteria. A tour of the strangest life in the deep ocean."
 category: animals
 date: "2026-11-22"
-quiz: wild-animal-quiz
+quiz: animal-records-quiz
 ---
 
 The deep ocean is the largest habitat on Earth and one of the least explored. Below about 200 metres, sunlight fades fast. Below 1,000 metres, it's completely dark, cold and under crushing pressure. It sounds like a place where nothing could live.

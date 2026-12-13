@@ -3,7 +3,7 @@ title: "Food Facts That Will Change How You Look at Your Plate"
 description: "Bananas are berries, strawberries aren't, peanuts aren't nuts, and honey can outlast empires. The surprising science and history of everyday food."
 category: food-culture
 date: "2026-12-06"
-quiz: food-origins-quiz
+quiz: food-science-quiz
 ---
 
 We eat several times a day, so you'd think we'd know our food pretty well. But behind the most ordinary ingredients are surprising botanical facts, strange histories and a fair bit of confusion over names.

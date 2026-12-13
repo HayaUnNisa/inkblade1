@@ -1,0 +1,124 @@
+{
+  "title": "Food Science Quiz",
+  "category": "food-culture",
+  "description": "Why chillies burn, why apples float and which fruits are really berries. Ten questions about the science on your plate.",
+  "date": "2026-12-10",
+  "intro": [
+    "Cooking is chemistry you can eat. Every time you slice an onion, pop corn, or cool your mouth after a spicy curry, you're watching science in action. The trouble is that many of the 'facts' people repeat about food are half right at best, and some of the true ones sound completely made up.",
+    "This quiz tests how well you know the science behind everyday food. You'll be asked why chillies burn, why drinking water doesn't help with the heat, which fruits botanists actually call berries, why apples float, and what makes popcorn pop. There are also a few questions about famous dishes and the real people behind their names, from a late-night snack in a Mexican border town to a dessert named after a ballerina. Our articles on the science of spicy food, foods named after real people, and food facts that will change how you look at your plate cover most of the answers. Whether you're a confident home cook or someone who mostly eats what others make, you'll find questions here that change how you think about ordinary meals.",
+    "Quick fact before you start: spiciness isn't one of the basic tastes. Your tongue detects sweet, sour, salty, bitter and umami, while chilli heat is your pain and temperature sensors being tricked. Keep that in mind, because it explains more than one answer in this quiz.",
+    "There are ten questions, each with four options and one correct answer. Once you pick, you'll see the right answer straight away with a short explanation. Your score updates as you go, and you'll get a final verdict at the end. Several wrong answers are common kitchen myths, so trust the science over what you've heard. Ready? Let's get cooking."
+  ],
+  "questions": [
+    {
+      "q": "What compound makes chilli peppers taste hot?",
+      "options": [
+        "Piperine",
+        "Capsaicin",
+        "Gingerol",
+        "Menthol"
+      ],
+      "answer": 1,
+      "explain": "Capsaicin activates the TRPV1 receptor, which normally detects heat, so your brain thinks your mouth is burning."
+    },
+    {
+      "q": "What's the best drink to cool a mouth burning from chilli?",
+      "options": [
+        "Cold water",
+        "Fizzy drink",
+        "Milk",
+        "Lemon juice"
+      ],
+      "answer": 2,
+      "explain": "Milk's casein protein and fat help pull capsaicin away. Water mostly spreads it around."
+    },
+    {
+      "q": "Who created the scale used to measure chilli heat?",
+      "options": [
+        "Wilbur Scoville",
+        "Louis Pasteur",
+        "Auguste Escoffier",
+        "Gregor Mendel"
+      ],
+      "answer": 0,
+      "explain": "American pharmacist Wilbur Scoville devised his test in 1912. Heat is measured in Scoville Heat Units."
+    },
+    {
+      "q": "Why don't birds mind eating very hot chillies?",
+      "options": [
+        "They have no tongues",
+        "They don't react to capsaicin the same way mammals do",
+        "They only eat ripe ones",
+        "They drink water first"
+      ],
+      "answer": 1,
+      "explain": "Birds aren't affected by capsaicin, so they eat chillies and spread the seeds whole."
+    },
+    {
+      "q": "Why does wasabi hit your nose rather than linger on your tongue?",
+      "options": [
+        "It contains capsaicin",
+        "Its hot compounds turn to vapour easily",
+        "It's served cold",
+        "It's very salty"
+      ],
+      "answer": 1,
+      "explain": "Wasabi's isothiocyanates are volatile, so they rise into your nose for a short, sharp burst."
+    },
+    {
+      "q": "Why do apples float in water?",
+      "options": [
+        "They're coated in wax",
+        "About a quarter of their volume is air",
+        "Their seeds are hollow",
+        "Sugar makes them light"
+      ],
+      "answer": 1,
+      "explain": "Air trapped between an apple's cells makes up around 25% of its volume, so it's less dense than water."
+    },
+    {
+      "q": "Which of these is NOT a true berry, botanically?",
+      "options": [
+        "Banana",
+        "Grape",
+        "Tomato",
+        "Strawberry"
+      ],
+      "answer": 3,
+      "explain": "A strawberry's red flesh comes from the flower's base, and its true fruits are the tiny 'seeds' on the outside."
+    },
+    {
+      "q": "Nachos are named after…",
+      "options": [
+        "A Mexican town",
+        "Ignacio 'Nacho' Anaya",
+        "A type of cheese",
+        "A Spanish word for crunchy"
+      ],
+      "answer": 1,
+      "explain": "In 1943, Ignacio Anaya improvised the snack in Piedras Negras, Mexico, and it was named after him."
+    },
+    {
+      "q": "The pavlova dessert is named after whom?",
+      "options": [
+        "A Russian ballerina",
+        "A French chef",
+        "A New Zealand prime minister",
+        "An Australian singer"
+      ],
+      "answer": 0,
+      "explain": "It's named after ballerina Anna Pavlova. Australia and New Zealand both claim the dessert."
+    },
+    {
+      "q": "What makes a popcorn kernel pop?",
+      "options": [
+        "Air escaping from the starch",
+        "Water inside turning to steam and bursting the hull",
+        "Oil soaking into the kernel",
+        "Salt reacting with heat"
+      ],
+      "answer": 1,
+      "explain": "Moisture inside turns to steam, pressure builds and the hull bursts at around 180°C."
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "title": "Anime Characters & Industry Quiz",
+  "category": "anime",
+  "description": "How old is Luffy? Who funds anime? Where can you watch it legally for free? Ten questions about anime's characters and the business behind them.",
+  "date": "2026-12-13",
+  "intro": [
+    "Anime fans can usually name their favourite characters' powers, rivals and best moments. But how many know their actual ages, or how the shows they love get made and paid for? Behind every series is a long chain of artists, producers and companies, and behind every hero is a backstory that often surprises even dedicated viewers.",
+    "This quiz covers both sides. You'll be asked about the official ages of famous characters, from a ten-year-old Pokémon trainer to a world-weary bounty hunter, and about the anime industry itself: who pays for new series, what the different animation jobs are called, why seasons are split into blocks, and where fans can watch legally, including for free. Most answers come from our articles on anime character ages, why anime takes so long and where to watch anime legally, so they're great to read before or after you play. If you've only watched a few series, don't worry: the explanations will fill in the gaps, and by the end you'll know more about how anime is made than most casual viewers do. That's a nice bonus for the next time a friend complains about waiting years for a new season.",
+    "Quick fact before you start: many anime are paid for by a production committee, a group of companies that share the cost and the profits. That's why a show's popularity online doesn't always guarantee it a new season.",
+    "There are ten questions, each with four answers and one that's correct. As soon as you choose, you'll see the right answer with a short explanation. Your score is tracked at the top, and you'll get a verdict at the end. Some questions reward fan knowledge, while others reward clear thinking about how the industry works, so even casual viewers can score well. Good luck."
+  ],
+  "questions": [
+    {
+      "q": "How old is Monkey D. Luffy when he sets out to sea in One Piece?",
+      "options": [
+        "15",
+        "17",
+        "19",
+        "21"
+      ],
+      "answer": 1,
+      "explain": "Luffy is 17 at the start, and 19 after the series' two-year time skip."
+    },
+    {
+      "q": "How old is Spike Spiegel in Cowboy Bebop?",
+      "options": [
+        "19",
+        "23",
+        "27",
+        "35"
+      ],
+      "answer": 2,
+      "explain": "Spike is 27, one of anime's best-known adult heroes."
+    },
+    {
+      "q": "Tanjiro Kamado takes the Final Selection in Demon Slayer at what age?",
+      "options": [
+        "13",
+        "15",
+        "17",
+        "20"
+      ],
+      "answer": 1,
+      "explain": "He's 13 when his family is attacked and 15 when he takes the Final Selection after two years of training."
+    },
+    {
+      "q": "How old is Saitama in One-Punch Man?",
+      "options": [
+        "17",
+        "20",
+        "25",
+        "32"
+      ],
+      "answer": 2,
+      "explain": "The hero who wins with one punch is 25."
+    },
+    {
+      "q": "What usually funds a new anime series in Japan?",
+      "options": [
+        "A single TV channel",
+        "A production committee of several companies",
+        "The animators themselves",
+        "The Japanese government"
+      ],
+      "answer": 1,
+      "explain": "Committees of publishers, broadcasters, music labels, toy makers and streamers share costs and profits."
+    },
+    {
+      "q": "In Japanese, what are key animators called?",
+      "options": [
+        "Douga",
+        "Genga",
+        "Seiyuu",
+        "Mangaka"
+      ],
+      "answer": 1,
+      "explain": "Genga draw the key poses. Douga are in-between animators, seiyuu are voice actors and mangaka are manga artists."
+    },
+    {
+      "q": "Roughly how long is one anime 'cour'?",
+      "options": [
+        "One month",
+        "Three months",
+        "Six months",
+        "One year"
+      ],
+      "answer": 1,
+      "explain": "A cour is about three months, usually 12 or 13 episodes."
+    },
+    {
+      "q": "Which company owns the anime streaming service Crunchyroll?",
+      "options": [
+        "Netflix",
+        "Sony",
+        "Disney",
+        "Toei"
+      ],
+      "answer": 1,
+      "explain": "Sony owns Crunchyroll, which passed 21 million paid subscribers in May 2026."
+    },
+    {
+      "q": "Muse Asia streams anime for free and legally on which platform?",
+      "options": [
+        "TikTok",
+        "YouTube",
+        "Twitch",
+        "Instagram"
+      ],
+      "answer": 1,
+      "explain": "Muse Asia, run by Taiwanese licensor Muse Communication, streams licensed anime on YouTube in parts of Asia."
+    },
+    {
+      "q": "Shinichi Kudo in Detective Conan is how old in his mind, despite his child's body?",
+      "options": [
+        "7",
+        "12",
+        "17",
+        "25"
+      ],
+      "answer": 2,
+      "explain": "Shinichi is a 17-year-old detective shrunk into the body of a child of about seven."
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "title": "Animal Record Breakers Quiz",
+  "category": "animals",
+  "description": "The longest-lived, the deepest-diving and the most unusual. Ten questions about the animal kingdom's record holders.",
+  "date": "2026-12-08",
+  "intro": [
+    "Every animal is adapted to survive in its own way, but some take survival to extraordinary lengths. A tiny jellyfish can turn back its own life cycle, a shark can live for centuries in icy water, and a wrinkly underground rodent seems to barely age at all. These creatures hold records that sound almost impossible, and scientists study them closely to learn how life can be stretched further than we thought.",
+    "This quiz is all about those record breakers. You'll be asked about the longest-lived animals ever studied, the creatures that come closest to immortality, the deepest-living octopus, and some popular myths, like the claim that lobsters never die. There are also questions about the methods scientists use to work out how old an animal is, from counting rings in shells to studying the lenses of an animal's eyes. Our articles on animals that almost live forever and deep sea creatures cover most of these answers, so they make perfect preparation or follow-up reading. Animals that live this long are often slow-growing, cold-water creatures.",
+    "Quick fact before you start: scientists use the term negligible senescence for animals whose risk of dying doesn't rise as they get older. Only a handful of species seem to fit that description, and several of them appear in this quiz.",
+    "There are ten questions, each with four answers and only one correct option. After every choice, you'll see the right answer and a short explanation so you learn something either way. Your score is shown at the top of the quiz, and your final verdict appears once all ten are answered. Some wrong answers are popular myths, so think carefully before you pick. Good luck, and may you live as long as a Greenland shark."
+  ],
+  "questions": [
+    {
+      "q": "Which animal can turn back from an adult into a young polyp?",
+      "options": [
+        "Moon jellyfish",
+        "Turritopsis dohrnii",
+        "Box jellyfish",
+        "Portuguese man o' war"
+      ],
+      "answer": 1,
+      "explain": "Turritopsis dohrnii, nicknamed the immortal jellyfish, can revert to its polyp stage when stressed or injured."
+    },
+    {
+      "q": "How old was Ming the clam, according to its shell rings?",
+      "options": [
+        "About 150 years",
+        "About 260 years",
+        "507 years",
+        "About 1,000 years"
+      ],
+      "answer": 2,
+      "explain": "Collected off Iceland in 2006, the ocean quahog clam was found to be 507 years old."
+    },
+    {
+      "q": "Which is the longest-lived mammal known?",
+      "options": [
+        "African elephant",
+        "Bowhead whale",
+        "Blue whale",
+        "Human"
+      ],
+      "answer": 1,
+      "explain": "Bowhead whales can live around 200 years. Old harpoon points found in living whales helped prove it."
+    },
+    {
+      "q": "How did scientists estimate the age of Greenland sharks in 2016?",
+      "options": [
+        "Counting their teeth",
+        "Radiocarbon dating their eye lenses",
+        "Measuring their fins",
+        "Tracking them by satellite"
+      ],
+      "answer": 1,
+      "explain": "Proteins in the eye lens form before birth, so radiocarbon dating them gives an age estimate."
+    },
+    {
+      "q": "What's unusual about naked mole-rats?",
+      "options": [
+        "They can fly short distances",
+        "Their risk of dying doesn't seem to rise with age",
+        "They are fully aquatic",
+        "They hibernate for years"
+      ],
+      "answer": 1,
+      "explain": "A 2018 study found their mortality risk stays flat with age. They also rarely get cancer."
+    },
+    {
+      "q": "Are lobsters biologically immortal?",
+      "options": [
+        "Yes, they never age",
+        "No, moulting gets harder and many die as they grow",
+        "Only in cold water",
+        "Only female lobsters"
+      ],
+      "answer": 1,
+      "explain": "Lobsters keep growing, but moulting takes huge energy and older lobsters often die of exhaustion or shell infections."
+    },
+    {
+      "q": "Jonathan, a famous giant tortoise, lives on which island?",
+      "options": [
+        "Galápagos",
+        "Madagascar",
+        "St Helena",
+        "Mauritius"
+      ],
+      "answer": 2,
+      "explain": "Jonathan, a Seychelles giant tortoise, lives on St Helena and is believed to have hatched around 1832."
+    },
+    {
+      "q": "What are hydras?",
+      "options": [
+        "Tiny freshwater animals related to jellyfish",
+        "A type of lizard",
+        "Deep-sea worms",
+        "Mythical snakes only"
+      ],
+      "answer": 0,
+      "explain": "Hydras are tiny freshwater animals made largely of self-renewing stem cells, and they show almost no signs of ageing."
+    },
+    {
+      "q": "About what proportion of animals observed in a 2017 deep-sea study could make their own light?",
+      "options": [
+        "About 10%",
+        "About a quarter",
+        "About half",
+        "About three-quarters"
+      ],
+      "answer": 3,
+      "explain": "Researchers at MBARI found around three-quarters of the animals they observed were bioluminescent."
+    },
+    {
+      "q": "Which octopus is the deepest-living known?",
+      "options": [
+        "Common octopus",
+        "Blue-ringed octopus",
+        "Dumbo octopus",
+        "Giant Pacific octopus"
+      ],
+      "answer": 2,
+      "explain": "Dumbo octopuses have been recorded at around 7,000 metres deep. They swim by flapping ear-like fins."
+    }
+  ]
+}
