@@ -1,0 +1,10 @@
+---
+import { catName } from '../lib/site';
+const { a } = Astro.props;
+---
+<a class="card" href={`/articles/${a.slug}/`}>
+  <div class="meta"><span>{catName(a.category)}</span><span>· {a.minutes} min read</span></div>
+  <h3>{a.title}</h3>
+  <p>{a.description}</p>
+  <span class="go">Read the facts <i></i></span>
+</a>

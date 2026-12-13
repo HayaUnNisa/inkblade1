@@ -1,0 +1,19 @@
+---
+import Base from '../../layouts/Base.astro';
+import Glyph from '../../components/Glyph.astro';
+import { CATEGORIES } from '../../lib/site';
+import { getArticles, getQuizzes } from '../../lib/content';
+const arts = getArticles(); const qz = getQuizzes();
+---
+<Base title="Categories" description="Browse Inkblade fun facts and quizzes by topic: movies and TV, history, science, geography, animals, and food and culture.">
+  <div class="page-hero"><div class="wrap"><span class="eyebrow">Browse</span><h1>Every topic, one blade.</h1><p>Choose a subject to see all of its articles and quizzes in one place.</p></div></div>
+  <section><div class="wrap grid">
+    {CATEGORIES.map((c) => (
+      <a class="card" href={`/category/${c.slug}/`}>
+        <Glyph slug={c.slug} size={52} />
+        <h3>{c.name}</h3><p>{c.blurb}</p>
+        <div class="meta"><span>{arts.filter((a) => a.category === c.slug).length} articles</span><span>· {qz.filter((q) => q.category === c.slug).length} quizzes</span></div>
+      </a>
+    ))}
+  </div></section>
+</Base>

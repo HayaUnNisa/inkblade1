@@ -1,0 +1,124 @@
+{
+  "title": "Everyday Science Quiz",
+  "category": "science",
+  "description": "Why is the sky blue? Why does ice float? Ten questions about the science hiding in ordinary life.",
+  "date": "2026-12-09",
+  "intro": [
+    "Science isn't only about laboratories, telescopes and complicated equations. It's happening all around you, all the time. It's in the colour of the sky, the tears you shed while chopping onions, the pop in your ears on a plane, and the reason ice cubes float in your drink. Once you understand the science behind everyday moments, the world starts to look a lot more interesting.",
+    "This quiz focuses on exactly those moments. You'll be asked why the sky looks blue during the day and turns orange at sunset, what makes ice less dense than water, what's really happening when your knuckles crack, and a few accidental discoveries that ended up in nearly every home. Some questions come from our articles on everyday science questions, science facts that break your brain and inventions discovered by mistake. If you've read them, you'll recognise several answers. If you haven't, you can still reason your way to many of them with a little common sense and a good guess.",
+    "Quick fact before you start: many of the scientists behind these discoveries weren't looking for them. Penicillin, the microwave oven and Post-it Notes all began with someone noticing something odd and refusing to ignore it. That same curiosity is the best tool you can bring to this quiz.",
+    "There are ten questions, each with four choices and one correct answer. Pick an option and you'll instantly see whether you were right, followed by a short explanation in plain language. Your score updates as you go, and you'll get a final verdict at the end. Don't stress about mistakes, because every explanation is a mini lesson. By the time you finish, you'll be able to answer a few of those 'why?' questions that children love to ask and adults often can't. Grab a snack, maybe not an onion, and let's begin."
+  ],
+  "questions": [
+    {
+      "q": "What is the main reason the sky looks blue?",
+      "options": [
+        "It reflects the colour of the oceans",
+        "Air molecules scatter blue light more than red light",
+        "The ozone layer is blue",
+        "Sunlight is mostly blue"
+      ],
+      "answer": 1,
+      "explain": "Rayleigh scattering means short wavelengths like blue are scattered across the sky much more strongly than long wavelengths like red."
+    },
+    {
+      "q": "Why does ice float on water?",
+      "options": [
+        "It contains trapped air bubbles",
+        "It is less dense than liquid water",
+        "Cold things always rise",
+        "Salt in water pushes it up"
+      ],
+      "answer": 1,
+      "explain": "When water freezes, its molecules form an open crystal structure that takes up more space, making ice about 9% less dense."
+    },
+    {
+      "q": "What makes your eyes water when you cut an onion?",
+      "options": [
+        "Onion juice splashing into your eyes",
+        "A gas released when the onion's cells are broken",
+        "The smell overwhelming your nose",
+        "Static electricity from the knife"
+      ],
+      "answer": 1,
+      "explain": "Cutting releases enzymes that form syn-propanethial-S-oxide, a gas that irritates your eyes and triggers tears."
+    },
+    {
+      "q": "What is the scientific name for brain freeze?",
+      "options": [
+        "Cryocephalgia nervosa",
+        "Sphenopalatine ganglioneuralgia",
+        "Glacial cortex syndrome",
+        "Thermal migraine"
+      ],
+      "answer": 1,
+      "explain": "It's called sphenopalatine ganglioneuralgia, a mouthful for a headache that usually lasts less than a minute."
+    },
+    {
+      "q": "Which accidental discovery led to the invention of the microwave oven?",
+      "options": [
+        "Popcorn exploded in a radar lab",
+        "A chocolate bar melted in an engineer's pocket",
+        "A kettle boiled near a radio",
+        "An egg cooked in the sun"
+      ],
+      "answer": 1,
+      "explain": "Percy Spencer noticed a chocolate bar melting in his pocket while working near a magnetron at Raytheon in the 1940s."
+    },
+    {
+      "q": "Penicillin was discovered when Alexander Fleming found what on a lab dish?",
+      "options": [
+        "Mould killing bacteria",
+        "Salt crystals",
+        "Yeast making bread rise",
+        "A dead insect"
+      ],
+      "answer": 0,
+      "explain": "In 1928, Fleming saw that a Penicillium mould had killed the bacteria around it, leading to the first widely used antibiotic."
+    },
+    {
+      "q": "Why are sunsets often red and orange?",
+      "options": [
+        "The Sun cools down in the evening",
+        "Light passes through more atmosphere, so blue is scattered away",
+        "Clouds absorb blue light at night",
+        "The Earth's shadow is red"
+      ],
+      "answer": 1,
+      "explain": "At sunset, light travels a longer path through the air, so most blue light is scattered out before it reaches you."
+    },
+    {
+      "q": "Why are bananas very slightly radioactive?",
+      "options": [
+        "They are grown near volcanoes",
+        "They contain potassium-40",
+        "They absorb radiation from sunlight",
+        "Pesticides used on them"
+      ],
+      "answer": 1,
+      "explain": "Bananas are rich in potassium, a tiny fraction of which is naturally radioactive potassium-40. The dose is harmless."
+    },
+    {
+      "q": "What connects your middle ear to your throat and helps your ears 'pop'?",
+      "options": [
+        "The cochlea",
+        "The Eustachian tube",
+        "The eardrum",
+        "The sinus cavity"
+      ],
+      "answer": 1,
+      "explain": "Swallowing or yawning opens the Eustachian tube, letting air in or out so pressure inside your ear matches the cabin."
+    },
+    {
+      "q": "Which invention began as a glue that wasn't sticky enough?",
+      "options": [
+        "Sellotape",
+        "Post-it Notes",
+        "Velcro",
+        "Super Glue"
+      ],
+      "answer": 1,
+      "explain": "Spencer Silver made a weak, reusable adhesive at 3M in 1968. Art Fry later used it for bookmarks, leading to Post-it Notes."
+    }
+  ]
+}

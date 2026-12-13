@@ -1,0 +1,124 @@
+{
+  "title": "Film & TV Firsts Quiz",
+  "category": "movies-tv",
+  "description": "The first talkie, the first computer-animated feature, the first Best Picture. Test your knowledge of screen history's big milestones.",
+  "date": "2026-11-21",
+  "intro": [
+    "Cinema and television have changed enormously in just over a century. The first audiences watched short black-and-white clips with no sound at all. Today, we stream films made entirely with computers on phones that fit in our pockets. Every step along the way began with a first: the first film with synchronised speech, the first feature-length animated film, the first fully computer-animated movie.",
+    "This quiz celebrates those milestones. The questions cover the early days of film, the birth of the Academy Awards, landmark animated films, and a few records that television and cinema still hold today. You don't need to be a film scholar to do well. Many of these moments are so famous that they come up in documentaries, anniversaries and award shows, so you may know more than you expect. If you're unsure, think about the order in which technologies appeared: silent films came before sound, hand-drawn animation came before computer animation, and so on.",
+    "Quick fact before you start: the first Academy Awards ceremony, held in 1929, lasted about fifteen minutes, and the winners had been announced months in advance. Award shows have changed a lot since then, and so has almost everything else about how films are made and watched.",
+    "Each of the ten questions has four possible answers and only one is correct. As soon as you pick one, you'll see the right answer and a short explanation that tells the story behind it. Your score updates as you go, and you'll get a final result at the end. Whether you're a classic film fan or someone who mostly watches modern streaming shows, this is a quick way to learn how the screen entertainment we enjoy today came to be. Ready? Lights, camera, quiz."
+  ],
+  "questions": [
+    {
+      "q": "Which 1927 film is famous as the first feature-length film with synchronised spoken dialogue?",
+      "options": [
+        "Metropolis",
+        "The Jazz Singer",
+        "Wings",
+        "Sunrise"
+      ],
+      "answer": 1,
+      "explain": "The Jazz Singer included synchronised songs and some spoken lines, helping launch the era of 'talkies.'"
+    },
+    {
+      "q": "Which film won the very first Academy Award for the top picture prize?",
+      "options": [
+        "Wings",
+        "Casablanca",
+        "Gone with the Wind",
+        "The Jazz Singer"
+      ],
+      "answer": 0,
+      "explain": "Wings, a First World War aviation drama, won the top award at the first Academy Awards ceremony in 1929."
+    },
+    {
+      "q": "What was Disney's first full-length animated feature film?",
+      "options": [
+        "Pinocchio",
+        "Fantasia",
+        "Snow White and the Seven Dwarfs",
+        "Bambi"
+      ],
+      "answer": 2,
+      "explain": "Snow White and the Seven Dwarfs premiered in 1937. Many in Hollywood called it 'Disney's Folly' before it became a huge success."
+    },
+    {
+      "q": "Released in 1995, which was the first fully computer-animated feature film?",
+      "options": [
+        "Shrek",
+        "Antz",
+        "A Bug's Life",
+        "Toy Story"
+      ],
+      "answer": 3,
+      "explain": "Pixar's Toy Story was the first feature-length film made entirely with computer animation."
+    },
+    {
+      "q": "Which brothers held one of the first public paid film screenings, in Paris in 1895?",
+      "options": [
+        "The Wright brothers",
+        "The Lumière brothers",
+        "The Warner brothers",
+        "The Marx brothers"
+      ],
+      "answer": 1,
+      "explain": "Auguste and Louis Lumière screened their short films to a paying audience at the Grand Café in Paris in December 1895."
+    },
+    {
+      "q": "What was the first official James Bond film, released in 1962?",
+      "options": [
+        "Goldfinger",
+        "From Russia with Love",
+        "Dr. No",
+        "Thunderball"
+      ],
+      "answer": 2,
+      "explain": "Dr. No starred Sean Connery as 007 and launched one of the longest-running film series in history."
+    },
+    {
+      "q": "What is the highest number of Academy Awards won by a single film?",
+      "options": [
+        "9",
+        "10",
+        "11",
+        "14"
+      ],
+      "answer": 2,
+      "explain": "Ben-Hur (1959), Titanic (1997) and The Lord of the Rings: The Return of the King (2003) each won 11 Oscars."
+    },
+    {
+      "q": "Which American animated show is the longest-running scripted primetime series in US history?",
+      "options": [
+        "Family Guy",
+        "The Simpsons",
+        "South Park",
+        "SpongeBob SquarePants"
+      ],
+      "answer": 1,
+      "explain": "The Simpsons premiered as a series in 1989 and has run for well over 30 seasons."
+    },
+    {
+      "q": "In The Wizard of Oz (1939), what changes when Dorothy arrives in Oz?",
+      "options": [
+        "The film switches from sepia to colour",
+        "The film switches from silent to sound",
+        "The film switches to animation",
+        "The film switches to widescreen"
+      ],
+      "answer": 0,
+      "explain": "The Kansas scenes are in sepia tones, and the film bursts into Technicolor when Dorothy opens the door to Oz."
+    },
+    {
+      "q": "Who directed the 1975 blockbuster Jaws?",
+      "options": [
+        "George Lucas",
+        "Francis Ford Coppola",
+        "Steven Spielberg",
+        "Martin Scorsese"
+      ],
+      "answer": 2,
+      "explain": "A young Steven Spielberg directed Jaws, often credited as the first modern summer blockbuster."
+    }
+  ]
+}

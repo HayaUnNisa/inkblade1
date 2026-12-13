@@ -1,0 +1,39 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE } from '../lib/site';
+const updated = '14 December 2026';
+---
+<Base title="Terms of Use" description="The terms that apply when you use the Inkblade website.">
+  <div class="page-hero"><div class="wrap"><span class="eyebrow">Legal</span><h1>Terms of Use</h1><p class="updated">Last updated: {updated}</p></div></div>
+  <div class="wrap policy prose">
+    <p>Welcome to Inkblade. By accessing or using {SITE.url} (the "Site"), you agree to these Terms of Use. If you do not agree, please do not use the Site.</p>
+
+    <h2>Use of the Site</h2>
+    <p>Inkblade provides fun-fact articles and trivia quizzes for entertainment and general educational purposes. You may read, share links to and use the Site for personal, non-commercial purposes.</p>
+    <p>You agree not to:</p>
+    <ul>
+      <li>Copy, republish or redistribute our content in bulk without permission</li>
+      <li>Use automated tools to scrape the Site</li>
+      <li>Attempt to interfere with the Site's security or operation</li>
+      <li>Use the Site for any unlawful purpose</li>
+    </ul>
+
+    <h2>Intellectual property</h2>
+    <p>All original text, quizzes, illustrations, logos and design on Inkblade are owned by Inkblade and protected by copyright and other laws. You may quote short excerpts with a clear credit and a link back to the original page. Names of films, companies and products mentioned on the Site belong to their respective owners and are used for identification and commentary only.</p>
+
+    <h2>Accuracy of information</h2>
+    <p>We work hard to make sure our content is accurate, but we cannot guarantee that every detail is complete, current or error-free. Content is provided "as is" for general information. Please see our <a href="/disclaimer/">Disclaimer</a> for more details.</p>
+
+    <h2>Advertising and third-party links</h2>
+    <p>The Site may display advertisements and links to third-party websites. We do not control and are not responsible for the content, products or practices of those third parties.</p>
+
+    <h2>Limitation of liability</h2>
+    <p>To the fullest extent permitted by law, Inkblade will not be liable for any indirect, incidental or consequential damages arising from your use of, or inability to use, the Site.</p>
+
+    <h2>Changes</h2>
+    <p>We may update these Terms from time to time. Continued use of the Site after changes means you accept the updated Terms.</p>
+
+    <h2>Contact</h2>
+    <p>Questions about these Terms can be sent to <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.</p>
+  </div>
+</Base>

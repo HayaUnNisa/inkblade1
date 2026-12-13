@@ -1,0 +1,124 @@
+{
+  "title": "Food Origins Quiz",
+  "category": "food-culture",
+  "description": "Where did tomatoes, potatoes, chillies and coffee really come from? Ten questions about the surprising roots of everyday food.",
+  "date": "2026-12-05",
+  "intro": [
+    "Every dish has a backstory. The ingredients we think of as deeply traditional, like tomatoes in Italian cooking or chillies in Indian and Thai food, often travelled across oceans only a few hundred years ago. Trade routes, exploration and migration have mixed cuisines together so thoroughly that many people are surprised to learn where their favourite foods first grew.",
+    "This quiz explores those origins. You'll be asked where tomatoes, potatoes and chilli peppers were first domesticated, where coffee comes from, how the croissant really began, and why fortune cookies are hard to find in China. There are also questions about the botany hiding on your plate, like which fruits count as berries and which so-called nuts are really something else. Our articles on where popular foods really come from and food facts that will change how you look at your plate cover many of these answers, so they're perfect for preparation or for review after you finish.",
+    "Quick fact before you start: before 1492, there were no tomatoes in Italy, no potatoes in Ireland and no chillies in India. All three came from the Americas. Keeping that single fact in mind will help you with more of these questions than you might expect.",
+    "There are ten questions with four options each and only one correct answer. As soon as you pick, you'll see the right answer and a short explanation with the story behind it. Your score updates at the top of the page and you'll get a final result once you're done. One tip: think about the Columbian Exchange, the huge transfer of plants and animals between the Americas and the rest of the world after 1492. It explains a surprising number of these answers. Whether you're a home cook, a food lover or just hungry, this quiz will give you something to talk about at your next meal."
+  ],
+  "questions": [
+    {
+      "q": "Tomatoes were first domesticated in which region?",
+      "options": [
+        "Italy",
+        "The Middle East",
+        "The Americas",
+        "India"
+      ],
+      "answer": 2,
+      "explain": "Tomatoes are native to western South America and were domesticated in Mexico. They reached Europe in the 16th century."
+    },
+    {
+      "q": "Potatoes were first domesticated in which mountain range?",
+      "options": [
+        "The Alps",
+        "The Andes",
+        "The Himalayas",
+        "The Rockies"
+      ],
+      "answer": 1,
+      "explain": "Potatoes were domesticated thousands of years ago in the Andes, in the region of modern Peru and Bolivia."
+    },
+    {
+      "q": "Which country is considered the original home of the coffee plant?",
+      "options": [
+        "Brazil",
+        "Colombia",
+        "Ethiopia",
+        "Turkey"
+      ],
+      "answer": 2,
+      "explain": "Coffee plants are native to Ethiopia. By the 15th century, coffee was being brewed in Yemen."
+    },
+    {
+      "q": "Who played a major role in bringing chilli peppers to India?",
+      "options": [
+        "Portuguese traders",
+        "Mongol armies",
+        "Roman merchants",
+        "Viking explorers"
+      ],
+      "answer": 0,
+      "explain": "Chillies are native to the Americas. Portuguese traders helped spread them to India and Asia in the 16th century."
+    },
+    {
+      "q": "Where do historians trace the origins of the fortune cookie?",
+      "options": [
+        "China",
+        "Japan",
+        "Korea",
+        "Vietnam"
+      ],
+      "answer": 1,
+      "explain": "A similar fortune-filled cracker was made in Japan. Japanese immigrants brought it to California, where it became linked with Chinese-American restaurants."
+    },
+    {
+      "q": "Which of these is a true berry in botanical terms?",
+      "options": [
+        "Strawberry",
+        "Raspberry",
+        "Banana",
+        "Blackberry"
+      ],
+      "answer": 2,
+      "explain": "Bananas develop from a single ovary with seeds inside, making them berries. Strawberries and raspberries are not true berries."
+    },
+    {
+      "q": "Peanuts are actually which type of plant?",
+      "options": [
+        "A tree nut",
+        "A legume",
+        "A grain",
+        "A root vegetable"
+      ],
+      "answer": 1,
+      "explain": "Peanuts are legumes, related to peas and beans. Their pods develop underground."
+    },
+    {
+      "q": "The croissant's ancestor is a crescent-shaped bread from which country?",
+      "options": [
+        "Austria",
+        "Italy",
+        "Turkey",
+        "Germany"
+      ],
+      "answer": 0,
+      "explain": "The Austrian kipferl was brought to France in the 19th century. French bakers later developed the flaky croissant."
+    },
+    {
+      "q": "The word 'ketchup' likely comes from a Hokkien word for what?",
+      "options": [
+        "Tomato paste",
+        "Fermented fish sauce",
+        "Soy sauce",
+        "Sweet syrup"
+      ],
+      "answer": 1,
+      "explain": "Early ketchups weren't made with tomatoes at all. The name is thought to come from a word for a fermented fish sauce."
+    },
+    {
+      "q": "German chocolate cake is named after…",
+      "options": [
+        "Germany",
+        "A German baker",
+        "Samuel German, an Englishman",
+        "A German chocolate brand"
+      ],
+      "answer": 2,
+      "explain": "It's named after Samuel German, who created a sweet baking chocolate for an American company in 1852."
+    }
+  ]
+}

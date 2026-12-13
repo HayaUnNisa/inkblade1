@@ -1,0 +1,124 @@
+{
+  "title": "Ancient Civilizations Quiz",
+  "category": "history",
+  "description": "Pyramids, terracotta warriors, the Indus Valley and the first Olympics. How much do you know about the ancient world?",
+  "date": "2026-11-27",
+  "intro": [
+    "Long before modern countries existed, great civilisations rose along rivers, coasts and mountain ranges. They invented writing, built monuments that still stand today, developed laws and religions, and traded across vast distances. Egypt, Mesopotamia, the Indus Valley, China, Greece, Rome and the Andes all left behind clues that archaeologists are still piecing together.",
+    "This quiz takes you on a quick tour of that ancient world. You'll be asked about the pharaoh behind the Great Pyramid, the emperor guarded by an army of clay soldiers, the place where some of the earliest planned cities were built, and the origins of the Olympic Games. Some questions focus on famous monuments, while others ask about writing systems, legal codes and legendary founding dates. You don't need a history degree. A mix of general knowledge, things you might remember from school and a bit of logical guessing should carry you a long way.",
+    "Quick fact before you start: the ancient world overlapped in surprising ways. When the Great Pyramid was new, the cities of the Indus Valley were thriving, and woolly mammoths still survived on a remote Arctic island. Keep that wide view of time in mind as you work through the questions.",
+    "There are ten multiple-choice questions, each with four options and one correct answer. After every answer, you'll see a short explanation that adds a little extra context, so even a wrong guess teaches you something new. Your running score appears at the top, and you'll get a final verdict once you've answered all ten. If you enjoy this, our other history quiz and our article on history facts that sound fake are good next stops. The ancient world is full of surprises, and these civilisations were often far more sophisticated than people assume. Let's see how well you know them."
+  ],
+  "questions": [
+    {
+      "q": "The Great Pyramid of Giza was built for which pharaoh?",
+      "options": [
+        "Tutankhamun",
+        "Ramesses II",
+        "Khufu",
+        "Cleopatra"
+      ],
+      "answer": 2,
+      "explain": "It was built for Khufu around 2560 BC and was the tallest human-made structure in the world for thousands of years."
+    },
+    {
+      "q": "The Terracotta Army was buried to guard the tomb of which ruler?",
+      "options": [
+        "Kublai Khan",
+        "Qin Shi Huang",
+        "Emperor Wu of Han",
+        "Confucius"
+      ],
+      "answer": 1,
+      "explain": "Qin Shi Huang, the first emperor of a unified China, was buried with thousands of life-size clay soldiers. They were discovered by farmers in 1974."
+    },
+    {
+      "q": "Mohenjo-daro, one of the great cities of the Indus Valley Civilisation, is in which modern country?",
+      "options": [
+        "India",
+        "Pakistan",
+        "Iran",
+        "Afghanistan"
+      ],
+      "answer": 1,
+      "explain": "Mohenjo-daro is in Sindh, Pakistan. Built around 2500 BC, it had planned streets, drainage and a large public bath."
+    },
+    {
+      "q": "According to tradition, the first ancient Olympic Games were held in which year?",
+      "options": [
+        "1000 BC",
+        "776 BC",
+        "500 BC",
+        "AD 100"
+      ],
+      "answer": 1,
+      "explain": "Ancient Greek records date the first Olympic Games at Olympia to 776 BC."
+    },
+    {
+      "q": "Cuneiform, one of the earliest writing systems, was developed in which region?",
+      "options": [
+        "Mesopotamia",
+        "Egypt",
+        "China",
+        "Mexico"
+      ],
+      "answer": 0,
+      "explain": "The Sumerians of Mesopotamia developed cuneiform, pressing wedge-shaped marks into clay tablets, more than 5,000 years ago."
+    },
+    {
+      "q": "The Code of Hammurabi, an early written law code, comes from which civilisation?",
+      "options": [
+        "Babylon",
+        "Persia",
+        "Greece",
+        "Rome"
+      ],
+      "answer": 0,
+      "explain": "King Hammurabi of Babylon issued the code around 1750 BC. Its laws were carved on a stone stele now in the Louvre."
+    },
+    {
+      "q": "Machu Picchu was built by which civilisation?",
+      "options": [
+        "Maya",
+        "Aztec",
+        "Inca",
+        "Olmec"
+      ],
+      "answer": 2,
+      "explain": "The Inca built Machu Picchu in the Andes of Peru in the 15th century, high above the Urubamba River valley."
+    },
+    {
+      "q": "According to legend, Rome was founded in 753 BC by which figure?",
+      "options": [
+        "Julius Caesar",
+        "Romulus",
+        "Augustus",
+        "Aeneas"
+      ],
+      "answer": 1,
+      "explain": "Roman legend says Romulus founded the city after a quarrel with his twin brother, Remus."
+    },
+    {
+      "q": "The ancient Library of Alexandria was located in which modern country?",
+      "options": [
+        "Greece",
+        "Turkey",
+        "Egypt",
+        "Italy"
+      ],
+      "answer": 2,
+      "explain": "Alexandria, founded by Alexander the Great, is on Egypt's Mediterranean coast. Its library was one of the great centres of ancient learning."
+    },
+    {
+      "q": "Rome's Colosseum was originally known by what name?",
+      "options": [
+        "The Pantheon",
+        "The Flavian Amphitheatre",
+        "The Circus Maximus",
+        "The Forum"
+      ],
+      "answer": 1,
+      "explain": "It was called the Flavian Amphitheatre after the Flavian dynasty of emperors and was completed in AD 80 under Titus."
+    }
+  ]
+}

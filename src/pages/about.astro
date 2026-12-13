@@ -1,0 +1,35 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE } from '../lib/site';
+---
+<Base title="About Inkblade" description="Inkblade publishes carefully checked fun facts and educational trivia quizzes. Learn who we are, how we research and why we do it.">
+  <div class="page-hero"><div class="wrap"><span class="eyebrow">About us</span><h1>Sharp facts for curious minds.</h1><p>Inkblade is an independent entertainment and learning site built around one idea: the truth is usually more surprising than the myth.</p></div></div>
+  <div class="wrap policy">
+    <div class="prose" style="margin:0">
+      <h2>What Inkblade is</h2>
+      <p>Inkblade publishes fun-fact articles and interactive trivia quizzes across six topics: movies and TV, history, science, geography, animals, and food and culture. Our goal is simple. We want every visit to leave you a little sharper than when you arrived, and to have fun along the way.</p>
+      <p>The internet is full of "facts" that turn out to be half-true, exaggerated or invented. We started Inkblade to offer an alternative: short, entertaining reads that you can actually trust and repeat to your friends without worrying that you've passed on a myth.</p>
+
+      <h2>How we research</h2>
+      <p>Every article and quiz on Inkblade follows the same standards:</p>
+      <ul>
+        <li><strong>We check claims against reliable sources</strong>, such as museums, universities, scientific journals, government agencies and well-established reference works.</li>
+        <li><strong>We separate fact from legend.</strong> When a popular story is disputed or has no solid evidence behind it, we say so clearly rather than presenting it as fact.</li>
+        <li><strong>We explain, not just list.</strong> A fact is more useful when you understand why it's true, so we always include the context behind it.</li>
+        <li><strong>We correct mistakes.</strong> If you spot an error, tell us and we'll review it and update the page.</li>
+      </ul>
+
+      <h2>Why quizzes?</h2>
+      <p>Research on learning suggests that testing yourself is one of the best ways to remember information. That's why many of our articles are paired with a quiz. Each quiz question comes with an explanation, so even a wrong answer teaches you something.</p>
+
+      <h2>Original work</h2>
+      <p>All writing, quizzes and illustrations on Inkblade are created for this site. We don't copy articles from other websites, and we don't use copyrighted film stills, posters or artwork. When we discuss films or other works, we do so in our own words.</p>
+
+      <h2>How Inkblade is funded</h2>
+      <p>Inkblade is free to read. To cover hosting and the time it takes to research and write, the site may display advertising, including ads served by Google. Advertisers have no influence over what we write. You can learn more in our <a href="/privacy-policy/">Privacy Policy</a>.</p>
+
+      <h2>Get in touch</h2>
+      <p>We love hearing from readers, whether it's a correction, a topic suggestion or a fact you think we'd enjoy. Visit our <a href="/contact/">contact page</a> or email us at <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.</p>
+    </div>
+  </div>
+</Base>

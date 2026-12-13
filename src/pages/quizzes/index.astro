@@ -1,0 +1,14 @@
+---
+import Base from '../../layouts/Base.astro';
+import QuizCard from '../../components/QuizCard.astro';
+import { getQuizzes } from '../../lib/content';
+const quizzes = getQuizzes();
+---
+<Base title="Trivia Quizzes" description="Free trivia quizzes on movies, history, science, geography, animals and food, with every answer explained.">
+  <div class="page-hero"><div class="wrap">
+    <span class="eyebrow">Test yourself</span>
+    <h1>Quizzes that teach as you play.</h1>
+    <p>Ten questions each. Pick an answer and you'll see right away whether you got it, plus a short explanation either way, so you finish every quiz knowing more than when you started.</p>
+  </div></div>
+  <section><div class="wrap"><div class="grid">{quizzes.map((q) => <QuizCard q={q} />)}</div></div></section>
+</Base>

@@ -1,0 +1,44 @@
+---
+import Base from '../../layouts/Base.astro';
+import ArticleCard from '../../components/ArticleCard.astro';
+import { getArticles, getQuizzes } from '../../lib/content';
+import { catName, formatDate, SITE } from '../../lib/site';
+
+export function getStaticPaths() {
+  return getArticles().map((a) => ({ params: { slug: a.slug }, props: { a } }));
+}
+const { a } = Astro.props;
+const { Content } = a;
+const quiz = getQuizzes().find((q) => q.slug === a.quiz) ?? getQuizzes().find((q) => q.category === a.category);
+const related = getArticles().filter((x) => x.slug !== a.slug && x.category === a.category).concat(getArticles().filter((x) => x.category !== a.category)).slice(0, 3);
+const jsonld = {
+  '@context': 'https://schema.org', '@type': 'Article', headline: a.title, description: a.description,
+  datePublished: a.date, dateModified: a.date, author: { '@type': 'Organization', name: 'Inkblade Editorial' },
+  publisher: { '@type': 'Organization', name: SITE.name, url: SITE.url }, mainEntityOfPage: new URL(`/articles/${a.slug}/`, SITE.url).toString(),
+};
+---
+<Base title={a.title} description={a.description} type="article" jsonld={jsonld} readBlade>
+  <article>
+    <header class="wrap article-head">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/articles/">Fun Facts</a> / <a href={`/category/${a.category}/`}>{catName(a.category)}</a></nav>
+      <span class="eyebrow">{catName(a.category)}</span>
+      <h1>{a.title}</h1>
+      <p class="desc">{a.description}</p>
+      <div class="byline"><span>By Inkblade Editorial</span><span>·</span><time datetime={a.date}>{formatDate(a.date)}</time><span>·</span><span>{a.minutes} min read</span></div>
+    </header>
+    <div class="cut"></div>
+    <div class="wrap" style="padding-top:44px">
+      <div class="prose dropcap"><Content /></div>
+      {quiz && (
+        <div class="callout">
+          <div><h3>Think you'll remember it?</h3><p>Try the {quiz.title}, {quiz.questions.length} questions with answers explained.</p></div>
+          <a class="btn" href={`/quizzes/${quiz.slug}/`}><span>Take the quiz</span></a>
+        </div>
+      )}
+    </div>
+  </article>
+  <section><div class="wrap">
+    <div class="section-head"><div><span class="eyebrow">Keep reading</span><h2>More sharp facts</h2></div></div>
+    <div class="grid">{related.map((r) => <ArticleCard a={r} />)}</div>
+  </div></section>
+</Base>

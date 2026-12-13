@@ -1,0 +1,124 @@
+{
+  "title": "Weird Geography Quiz",
+  "category": "geography",
+  "description": "Islands that swap countries, a town split by its pavement and land nobody wants. Ten questions about the world's strangest places.",
+  "date": "2026-12-07",
+  "intro": [
+    "Geography is usually taught as a list of countries, capitals and rivers. But the most memorable geography is the weird kind: towns split between two countries, islands that change hands on a schedule, borders drawn from inaccurate maps and patches of land that no government wants to claim. These oddities reveal how messy and human the map of the world really is.",
+    "This quiz gathers some of the strangest places on Earth. You'll be asked about the country with the most time zones, the smallest independent state, the deepest lake, an island shared between France and Spain, and a library where the border is painted on the floor. You'll also face questions about map distortions and the unexpected positions of some well-known cities. Many answers are covered in our articles on geography facts that mess with your mental map and the world's most unusual borders, which make great companion reading.",
+    "Quick fact before you start: every flat map distorts the round Earth in some way. The map you grew up with probably made Greenland look enormous and Africa look small. A few of these questions play on exactly those distortions, so trust facts over pictures.",
+    "There are ten questions, each with four possible answers and only one correct. After every choice you'll see the right answer with a short explanation of the story behind it. Your score updates at the top and you'll get a final verdict once all ten are answered. A tip: in this quiz, the answer that seems most obvious is often wrong. If a question feels like a trick, it probably is, so think about what you've learned about overseas territories, map projections and the curious ways borders get drawn. Have fun, and prepare to see the world map a little differently."
+  ],
+  "questions": [
+    {
+      "q": "Which country spans the most time zones, counting overseas territories?",
+      "options": [
+        "Russia",
+        "United States",
+        "France",
+        "China"
+      ],
+      "answer": 2,
+      "explain": "Thanks to territories in the Pacific, Indian Ocean, Caribbean and South America, France spans 12 time zones."
+    },
+    {
+      "q": "Pheasant Island, on a river between France and Spain, is known for what?",
+      "options": [
+        "Being the world's smallest country",
+        "Changing administration every six months",
+        "Having no border at all",
+        "Belonging to Andorra"
+      ],
+      "answer": 1,
+      "explain": "Since the 1659 Treaty of the Pyrenees, France and Spain take turns administering the island, six months each."
+    },
+    {
+      "q": "In the Belgian-Dutch town of Baarle, what traditionally decides a house's nationality?",
+      "options": [
+        "The owner's passport",
+        "Where the front door is",
+        "Where the kitchen is",
+        "Which side has the bigger garden"
+      ],
+      "answer": 1,
+      "explain": "The border runs through some buildings, so the location of the front door has traditionally determined the country."
+    },
+    {
+      "q": "Which is the deepest lake in the world?",
+      "options": [
+        "Lake Superior",
+        "Lake Tanganyika",
+        "Lake Baikal",
+        "Lake Victoria"
+      ],
+      "answer": 2,
+      "explain": "Siberia's Lake Baikal reaches about 1,642 metres deep and holds about 20% of the world's unfrozen fresh surface water."
+    },
+    {
+      "q": "Which US city lies farther west?",
+      "options": [
+        "Los Angeles",
+        "Reno",
+        "San Diego",
+        "Phoenix"
+      ],
+      "answer": 1,
+      "explain": "Because the California coast angles southeast, Reno, Nevada, is farther west than Los Angeles, San Diego and Phoenix."
+    },
+    {
+      "q": "What is the smallest independent state in the world?",
+      "options": [
+        "Monaco",
+        "San Marino",
+        "Vatican City",
+        "Liechtenstein"
+      ],
+      "answer": 2,
+      "explain": "Vatican City covers about 0.44 square kilometres and sits entirely within Rome."
+    },
+    {
+      "q": "Bir Tawil, between Egypt and Sudan, is unusual because…",
+      "options": [
+        "Both countries claim it",
+        "Neither country claims it",
+        "It belongs to the UN",
+        "It moves with the desert sand"
+      ],
+      "answer": 1,
+      "explain": "Claiming Bir Tawil would mean giving up a more valuable area called the Halaib Triangle, so neither country claims it."
+    },
+    {
+      "q": "The popular Mercator map makes which region look much larger than it really is?",
+      "options": [
+        "Africa",
+        "Greenland",
+        "Brazil",
+        "India"
+      ],
+      "answer": 1,
+      "explain": "Mercator stretches land near the poles. Greenland looks close to Africa's size but is actually about 14 times smaller."
+    },
+    {
+      "q": "The Haskell Free Library and Opera House sits on the border between which two countries?",
+      "options": [
+        "Belgium and the Netherlands",
+        "USA and Canada",
+        "France and Switzerland",
+        "USA and Mexico"
+      ],
+      "answer": 1,
+      "explain": "It straddles Derby Line, Vermont, and Stanstead, Quebec, with the border marked by a line on the floor."
+    },
+    {
+      "q": "Which city sits on two continents?",
+      "options": [
+        "Cairo",
+        "Moscow",
+        "Istanbul",
+        "Athens"
+      ],
+      "answer": 2,
+      "explain": "Istanbul is divided by the Bosphorus strait, with parts of the city in both Europe and Asia."
+    }
+  ]
+}

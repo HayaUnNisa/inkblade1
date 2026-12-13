@@ -1,0 +1,30 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE } from '../lib/site';
+const updated = '14 December 2026';
+---
+<Base title="Disclaimer" description="Important information about the content published on Inkblade.">
+  <div class="page-hero"><div class="wrap"><span class="eyebrow">Legal</span><h1>Disclaimer</h1><p class="updated">Last updated: {updated}</p></div></div>
+  <div class="wrap policy prose">
+    <h2>General information only</h2>
+    <p>The content on Inkblade, including articles and quizzes, is published for entertainment and general educational purposes. It is not professional advice of any kind, including medical, scientific, legal or financial advice.</p>
+
+    <h2>Accuracy</h2>
+    <p>We research our content carefully and check claims against reliable sources. However, knowledge changes, estimates are revised and mistakes can happen. Some facts, such as ages of animals or sizes of places, are scientific estimates that may be updated by future research. If you find an error, please <a href="/contact/">let us know</a> and we will review it.</p>
+
+    <h2>Legends and disputed stories</h2>
+    <p>Where a well-known story is disputed or considered a legend, we aim to say so clearly. Inclusion of a story on Inkblade does not mean every popular version of it is true.</p>
+
+    <h2>Films, brands and trademarks</h2>
+    <p>Inkblade is an independent website. We are not affiliated with, endorsed by or sponsored by any film studio, television network, company or brand mentioned on the Site. All names and trademarks belong to their respective owners and are mentioned for commentary and educational purposes.</p>
+
+    <h2>Advertising</h2>
+    <p>Inkblade may display advertisements served by third parties, including Google. The appearance of an advertisement does not mean we endorse the product or service advertised.</p>
+
+    <h2>External links</h2>
+    <p>Links to other websites are provided for convenience. We are not responsible for their content or availability.</p>
+
+    <h2>Contact</h2>
+    <p>For questions about this Disclaimer, email <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.</p>
+  </div>
+</Base>

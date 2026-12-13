@@ -1,0 +1,124 @@
+{
+  "title": "Wild Animal Facts Quiz",
+  "category": "animals",
+  "description": "Three hearts, cube-shaped droppings and sharks that live for centuries. How well do you know the animal kingdom's strangest facts?",
+  "date": "2026-12-11",
+  "intro": [
+    "The animal kingdom is packed with creatures that seem almost too strange to be real. Some have bodies that break the rules we learned in school. Others display intelligence that scientists once thought belonged only to humans. And some live in places so extreme, like the dark, crushing depths of the ocean, that it's amazing anything survives there at all.",
+    "This quiz brings together some of the most surprising animal facts we know. You'll be asked about an animal with three hearts, a marsupial that produces cube-shaped droppings, birds that remember human faces, a parrot that changed how scientists think about bird intelligence, and a shark that may live for several centuries. There are also questions about tiny creatures that survived the vacuum of space and the dance honeybees use to share directions. If you've read our articles on animal facts that sound made up, the smartest animals on the planet and deep sea creatures, you'll recognise many of these, but there are still a few curveballs.",
+    "Quick fact before you start: scientists estimate that most species living in the deep ocean have not yet been discovered or described. The animals in this quiz are remarkable, but they're only a small sample of what's out there, and new surprises are found every year.",
+    "You'll face ten questions, each with four answers and only one correct option. When you choose, you'll immediately see the right answer along with a short explanation so you can learn as you go. Your score is shown at the top of the quiz, and you'll get a final verdict at the end. Nature is full of unexpected solutions to survival, so if an answer sounds bizarre, don't rule it out. In this quiz, the strangest option is sometimes exactly the right one. Good luck, and enjoy meeting some of the planet's most remarkable animals."
+  ],
+  "questions": [
+    {
+      "q": "How many hearts does an octopus have?",
+      "options": [
+        "One",
+        "Two",
+        "Three",
+        "Four"
+      ],
+      "answer": 2,
+      "explain": "Two hearts pump blood through the gills and a third pumps it around the body. Their blood is blue because it uses copper-based haemocyanin."
+    },
+    {
+      "q": "Which animal is famous for producing cube-shaped droppings?",
+      "options": [
+        "Koala",
+        "Wombat",
+        "Kangaroo",
+        "Platypus"
+      ],
+      "answer": 1,
+      "explain": "Wombats' intestines have regions of different stiffness that shape droppings into cubes, which they use to mark territory."
+    },
+    {
+      "q": "What is a group of flamingos called?",
+      "options": [
+        "A flock of pink",
+        "A flamboyance",
+        "A parade",
+        "A blush"
+      ],
+      "answer": 1,
+      "explain": "A group of flamingos is a flamboyance. Their pink colour comes from pigments in the algae and small crustaceans they eat."
+    },
+    {
+      "q": "Which animal may be the longest-lived vertebrate known?",
+      "options": [
+        "Galápagos tortoise",
+        "Bowhead whale",
+        "Greenland shark",
+        "Koi carp"
+      ],
+      "answer": 2,
+      "explain": "A 2016 study estimated the largest Greenland shark examined was about 392 years old, with a large margin of uncertainty."
+    },
+    {
+      "q": "In 2007, which tiny animals survived exposure to the vacuum of space?",
+      "options": [
+        "Ants",
+        "Tardigrades",
+        "Fruit flies",
+        "Earthworms"
+      ],
+      "answer": 1,
+      "explain": "Dried tardigrades, or water bears, were exposed to space on a European mission and many survived after rehydration."
+    },
+    {
+      "q": "What do honeybees use to tell each other where food is?",
+      "options": [
+        "A waggle dance",
+        "Scent trails only",
+        "Buzzing at different pitches",
+        "Colour changes"
+      ],
+      "answer": 0,
+      "explain": "The dance's angle shows direction relative to the Sun, and the waggle's length shows distance. Karl von Frisch decoded it."
+    },
+    {
+      "q": "Alex, studied by Irene Pepperberg for three decades, was what kind of animal?",
+      "options": [
+        "Chimpanzee",
+        "Border collie",
+        "African grey parrot",
+        "Bottlenose dolphin"
+      ],
+      "answer": 2,
+      "explain": "Alex the African grey learned to label more than 100 objects, colours and shapes and understood a basic concept of zero."
+    },
+    {
+      "q": "What did crows in University of Washington experiments learn to recognise?",
+      "options": [
+        "Specific cars",
+        "A mask worn by researchers who trapped them",
+        "Their own reflection",
+        "Traffic lights"
+      ],
+      "answer": 1,
+      "explain": "Crows scolded people wearing the 'dangerous' mask for years, and even crows never caught learned to do it too."
+    },
+    {
+      "q": "Which deep-sea fish has a transparent, fluid-filled head?",
+      "options": [
+        "Anglerfish",
+        "Blobfish",
+        "Barreleye",
+        "Gulper eel"
+      ],
+      "answer": 2,
+      "explain": "The barreleye's eyes sit inside a clear dome on its head, and in 2009 researchers filmed it rotating them forward."
+    },
+    {
+      "q": "Which animal can regrow limbs and even parts of its heart and brain?",
+      "options": [
+        "Axolotl",
+        "Frog",
+        "Lizard",
+        "Starling"
+      ],
+      "answer": 0,
+      "explain": "The axolotl, a salamander from near Mexico City, regenerates many body parts without scarring."
+    }
+  ]
+}

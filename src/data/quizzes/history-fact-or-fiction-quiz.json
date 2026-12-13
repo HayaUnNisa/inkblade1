@@ -1,0 +1,124 @@
+{
+  "title": "History: Fact or Fiction? Quiz",
+  "category": "history",
+  "description": "Horned Viking helmets, a short Napoleon and a war against emus. Can you separate real history from popular myth?",
+  "date": "2026-12-14",
+  "intro": [
+    "A lot of what people 'know' about history comes from films, cartoons, school jokes and internet posts. Some of it is accurate. Much of it is simplified, exaggerated or simply invented. Over time, these myths get repeated so often that they start to feel like facts, while some genuinely true events sound so ridiculous that people assume they must be made up.",
+    "This quiz puts that confusion to the test. You'll meet famous myths, like the idea that Vikings wore horned helmets or that Napoleon was unusually short, alongside real events that sound absurd, like a military operation against birds and a war that lasted less than an hour. You'll also face questions about strange taxes, surprising timelines and inventions that came before you'd expect. Many of the answers are covered in our articles on history facts that sound fake and the strangest taxes in history, so those are great reading if you want to prepare or review afterwards.",
+    "Quick fact before you start: Cleopatra lived closer in time to the Moon landing than to the building of the Great Pyramid. If that sounds wrong, this quiz is a good place to retune your sense of how long ago things really happened, and which famous stories hold up.",
+    "There are ten questions, each with four options and a single correct answer. Choose carefully: some wrong answers are popular myths designed to sound convincing. After each pick, you'll see the correct answer and a brief explanation of the real history. Your score is tracked at the top of the quiz, and you'll get a final verdict at the end. If you find yourself fooled by a myth, you're in good company, since many of these stories have fooled people for centuries. The goal is to come away a little more sceptical and a lot better informed."
+  ],
+  "questions": [
+    {
+      "q": "Did Viking warriors wear horned helmets into battle?",
+      "options": [
+        "Yes, it was standard gear",
+        "Only chieftains wore them",
+        "No, there's no evidence they did",
+        "Only during religious ceremonies at sea"
+      ],
+      "answer": 2,
+      "explain": "The only well-preserved Viking-age helmet found has no horns. The image largely comes from 19th-century costumes, including for Wagner's operas."
+    },
+    {
+      "q": "Roughly how tall was Napoleon Bonaparte in modern measurements?",
+      "options": [
+        "About 157 cm (5 ft 2 in)",
+        "About 170 cm (5 ft 7 in)",
+        "About 185 cm (6 ft 1 in)",
+        "About 150 cm (4 ft 11 in)"
+      ],
+      "answer": 1,
+      "explain": "He was recorded as 5 feet 2 inches in French units, which were longer than British inches. That's about 170 cm, average for his time."
+    },
+    {
+      "q": "Which war is generally considered the shortest in recorded history?",
+      "options": [
+        "The Football War",
+        "The Anglo-Zanzibar War",
+        "The Six-Day War",
+        "The War of Jenkins' Ear"
+      ],
+      "answer": 1,
+      "explain": "In 1896, the Anglo-Zanzibar War ended in roughly 38 to 45 minutes after British ships bombarded the sultan's palace."
+    },
+    {
+      "q": "In 1932, Australian soldiers were sent to fight which animal?",
+      "options": [
+        "Kangaroos",
+        "Rabbits",
+        "Emus",
+        "Crocodiles"
+      ],
+      "answer": 2,
+      "explain": "The Great Emu War targeted around 20,000 emus damaging crops in Western Australia. It was widely judged a failure."
+    },
+    {
+      "q": "Which came first?",
+      "options": [
+        "The telephone",
+        "The fax machine concept",
+        "The light bulb",
+        "The radio"
+      ],
+      "answer": 1,
+      "explain": "Alexander Bain patented an image-transmitting device, the ancestor of the fax, in 1843. Bell's telephone patent came in 1876."
+    },
+    {
+      "q": "Which Roman emperor taxed the collection of urine?",
+      "options": [
+        "Nero",
+        "Augustus",
+        "Vespasian",
+        "Caligula"
+      ],
+      "answer": 2,
+      "explain": "Vespasian taxed urine collected from public toilets, which was used in laundry and leather tanning. The phrase 'money doesn't stink' is linked to him."
+    },
+    {
+      "q": "Which Russian ruler introduced a tax on beards?",
+      "options": [
+        "Ivan the Terrible",
+        "Peter the Great",
+        "Catherine the Great",
+        "Nicholas II"
+      ],
+      "answer": 1,
+      "explain": "After his European tour in 1698, Peter the Great taxed beards to push nobles toward a more Western appearance."
+    },
+    {
+      "q": "What did many English homeowners do to avoid the window tax?",
+      "options": [
+        "Painted windows black",
+        "Bricked up windows",
+        "Moved to Scotland",
+        "Replaced glass with paper"
+      ],
+      "answer": 1,
+      "explain": "Bricked-up windows from the era, 1696 to 1851, can still be seen on old British buildings."
+    },
+    {
+      "q": "Which of these is older?",
+      "options": [
+        "The Aztec city of Tenochtitlan",
+        "Oxford University",
+        "The Inca Empire",
+        "The printing press in Europe"
+      ],
+      "answer": 1,
+      "explain": "Teaching was happening at Oxford by 1096. Tenochtitlan was founded around 1325, and the others came later still."
+    },
+    {
+      "q": "The Eiffel Tower was originally given a permit to stand for how long?",
+      "options": [
+        "5 years",
+        "20 years",
+        "50 years",
+        "100 years"
+      ],
+      "answer": 1,
+      "explain": "Built for the 1889 World's Fair, it was meant to stand for 20 years. Its usefulness as a radio antenna helped save it."
+    }
+  ]
+}

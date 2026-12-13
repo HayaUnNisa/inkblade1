@@ -1,0 +1,124 @@
+{
+  "title": "Tricky World Capitals Quiz",
+  "category": "geography",
+  "description": "It's not Sydney, it's not Toronto and it's not Istanbul. Ten capital cities that catch almost everyone out.",
+  "date": "2026-12-01",
+  "intro": [
+    "Capital cities seem simple. Every country has one, and most people can name a handful without thinking: London, Paris, Tokyo. But some capitals are famously tricky. In many countries, the capital is not the biggest or most famous city. Sometimes a new capital was built from scratch to settle a rivalry between two larger cities. Sometimes the capital moved to a more central location, or changed its name more than once.",
+    "This quiz focuses on exactly those capitals: the ones that trip people up in pub quizzes and geography tests. You'll be asked about countries where the best-known city isn't the capital, places where the government moved to a purpose-built city in the 20th century, and one capital that has changed its name several times in recent decades. If you've ever confidently answered 'Sydney' for Australia, this quiz is for you. Before you choose, it can help to ask yourself whether the country might have deliberately picked a compromise city or moved its capital inland.",
+    "Quick fact before you start: several countries in this quiz deliberately built brand-new capital cities in the 20th century, often in the middle of the country or between two rival cities. If you're stuck, ask yourself which city looks like a careful compromise.",
+    "There are ten questions with four options each and only one correct answer. Once you choose, the answer and a short explanation will appear, often with a little story about why that city became the capital. Your score is tracked as you go, and you'll get a final result at the end. If you enjoy this, try our weird geography quiz and read our article on geography facts that mess with your mental map. Maps and capitals are full of surprises, and learning the stories behind them makes them far easier to remember. Let's see how many you can get right."
+  ],
+  "questions": [
+    {
+      "q": "What is the capital of Australia?",
+      "options": [
+        "Sydney",
+        "Melbourne",
+        "Canberra",
+        "Perth"
+      ],
+      "answer": 2,
+      "explain": "Canberra was chosen as a compromise between rivals Sydney and Melbourne and was purpose-built as the capital in the early 20th century."
+    },
+    {
+      "q": "What is the capital of Canada?",
+      "options": [
+        "Toronto",
+        "Ottawa",
+        "Montreal",
+        "Vancouver"
+      ],
+      "answer": 1,
+      "explain": "Queen Victoria chose Ottawa in 1857, partly because it sat between English- and French-speaking regions."
+    },
+    {
+      "q": "What is the capital of Turkey?",
+      "options": [
+        "Istanbul",
+        "Izmir",
+        "Ankara",
+        "Antalya"
+      ],
+      "answer": 2,
+      "explain": "Mustafa Kemal Atatürk made Ankara the capital of the new Turkish Republic in 1923, replacing Istanbul."
+    },
+    {
+      "q": "What is the capital of Brazil?",
+      "options": [
+        "Rio de Janeiro",
+        "São Paulo",
+        "Brasília",
+        "Salvador"
+      ],
+      "answer": 2,
+      "explain": "Brasília was built in the country's interior and became the capital in 1960, replacing Rio de Janeiro."
+    },
+    {
+      "q": "What is the capital of Nigeria?",
+      "options": [
+        "Lagos",
+        "Abuja",
+        "Kano",
+        "Ibadan"
+      ],
+      "answer": 1,
+      "explain": "Abuja, a planned city near the centre of the country, officially replaced Lagos as the capital in 1991."
+    },
+    {
+      "q": "What is the capital of New Zealand?",
+      "options": [
+        "Auckland",
+        "Christchurch",
+        "Wellington",
+        "Queenstown"
+      ],
+      "answer": 2,
+      "explain": "Wellington has been the capital since 1865, chosen partly for its central location between the North and South Islands."
+    },
+    {
+      "q": "Which city is the seat of Switzerland's federal government?",
+      "options": [
+        "Zurich",
+        "Geneva",
+        "Bern",
+        "Basel"
+      ],
+      "answer": 2,
+      "explain": "Bern hosts the Swiss parliament and government. Switzerland's constitution doesn't name a capital, so Bern is called the 'federal city.'"
+    },
+    {
+      "q": "What is the capital of Kazakhstan?",
+      "options": [
+        "Almaty",
+        "Astana",
+        "Shymkent",
+        "Tashkent"
+      ],
+      "answer": 1,
+      "explain": "The capital moved from Almaty in 1997. The city has been renamed several times and has been called Astana again since 2022."
+    },
+    {
+      "q": "What is the capital of Myanmar?",
+      "options": [
+        "Yangon",
+        "Mandalay",
+        "Naypyidaw",
+        "Bagan"
+      ],
+      "answer": 2,
+      "explain": "Myanmar's government moved to the newly built city of Naypyidaw in 2005 and 2006, away from Yangon."
+    },
+    {
+      "q": "What is the capital of Morocco?",
+      "options": [
+        "Casablanca",
+        "Marrakesh",
+        "Rabat",
+        "Fez"
+      ],
+      "answer": 2,
+      "explain": "Rabat is the capital, even though Casablanca is the country's largest city and main economic centre."
+    }
+  ]
+}

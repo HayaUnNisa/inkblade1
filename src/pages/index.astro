@@ -1,0 +1,198 @@
+---
+import Base from '../layouts/Base.astro';
+import ArticleCard from '../components/ArticleCard.astro';
+import QuizCard from '../components/QuizCard.astro';
+import Glyph from '../components/Glyph.astro';
+import { getArticles, getQuizzes } from '../lib/content';
+import { CATEGORIES, SITE } from '../lib/site';
+
+const articles = getArticles();
+const quizzes = getQuizzes();
+const facts = [
+  { t: 'Cleopatra lived closer in time to the Moon landing than to the building of the Great Pyramid.', href: '/articles/history-facts-that-sound-fake/' },
+  { t: 'Wombats produce cube-shaped droppings, and scientists have worked out how.', href: '/articles/animal-facts-that-sound-made-up/' },
+  { t: 'On Venus, a single day lasts longer than a whole year.', href: '/articles/science-facts-that-break-your-brain/' },
+  { t: 'Reno, Nevada, sits farther west than Los Angeles.', href: '/articles/geography-facts-that-mess-with-your-map/' },
+  { t: 'Botanically speaking, bananas are berries but strawberries are not.', href: '/articles/food-facts-that-change-how-you-eat/' },
+  { t: 'Toy Story 2 was almost deleted, and a home backup saved it.', href: '/articles/movie-production-stories-that-sound-made-up/' },
+];
+const ticker = [
+  'Octopuses have three hearts', 'Saturn would float in a big enough bathtub', 'A flock of flamingos is called a flamboyance',
+  'Oxford University is older than the Aztec Empire', 'Pheasant Island changes country every six months', 'Honey can stay edible for thousands of years',
+  'The Anglo-Zanzibar War lasted under an hour', 'There are more trees on Earth than stars in the Milky Way',
+];
+const jsonld = {
+  '@context': 'https://schema.org', '@type': 'WebSite', name: SITE.name, url: SITE.url, description: SITE.description,
+};
+---
+<Base title="Inkblade" jsonld={jsonld}>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Fun facts · Trivia · Quizzes</span>
+        <h1 class="hero-title">
+          Facts sharp enough to
+          <span class="slice" data-text="cut through">cut through</span>
+          the boring stuff.
+        </h1>
+        <p class="lede">Inkblade collects the surprising, the strange and the "wait, that's real?" Every fact is checked, explained in plain words, and paired with a quiz so you can test what stuck.</p>
+        <div class="cta">
+          <a class="btn" href="/articles/"><span>Read fun facts</span></a>
+          <a class="btn ghost" href="/quizzes/"><span>Take a quiz</span></a>
+        </div>
+      </div>
+
+      <aside class="fact-blade" aria-label="Fact of the moment">
+        <div class="fb-top"><span>Fact of the moment</span><span class="fb-count"><b>01</b> / 0{facts.length}</span></div>
+        <div class="fb-stage">
+          {facts.map((f, i) => (
+            <a href={f.href} class={`fb-fact${i === 0 ? ' on' : ''}`} tabindex={i === 0 ? 0 : -1}>
+              <p>{f.t}</p>
+              <span class="go">Read why <i></i></span>
+            </a>
+          ))}
+          <div class="fb-cut" aria-hidden="true"></div>
+        </div>
+        <button class="fb-next" aria-label="Next fact"><span>Next fact</span> <svg width="22" height="12" viewBox="0 0 22 12"><path d="M0 6h20M15 1l5 5-5 5" stroke="currentColor" stroke-width="2" fill="none"/></svg></button>
+      </aside>
+    </div>
+  </section>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      {[...ticker, ...ticker].map((t) => <span>{t}<b>✕</b></span>)}
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <div><span class="eyebrow">Fresh ink</span><h2>Latest fun facts</h2></div>
+        <a href="/articles/">All articles →</a>
+      </div>
+      <div class="grid">{articles.slice(0, 6).map((a) => <ArticleCard a={a} />)}</div>
+    </div>
+  </section>
+
+  <section class="dark-band">
+    <div class="wrap">
+      <div class="section-head">
+        <div><span class="eyebrow">Test yourself</span><h2>Quizzes worth your time</h2></div>
+        <a href="/quizzes/">All quizzes →</a>
+      </div>
+      <div class="grid">{quizzes.slice(0, 6).map((q) => <QuizCard q={q} />)}</div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head"><div><span class="eyebrow">Pick your topic</span><h2>Explore by category</h2></div></div>
+      <div class="cats">
+        {CATEGORIES.map((c, i) => (
+          <a class="cat" href={`/category/${c.slug}/`}>
+            <span class="num">0{i + 1}</span>
+            <Glyph slug={c.slug} size={54} />
+            <h3>{c.name}</h3>
+            <p>{c.blurb}</p>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="promise">
+    <div class="wrap promise-grid">
+      <h2>Our one rule: <em>if it sounds fake, we check it twice.</em></h2>
+      <p>The internet is full of "facts" that fall apart when you look closely. At Inkblade we only publish claims that hold up against reliable sources, and when something is disputed or just a legend, we tell you so. <a href="/about/">Read how we work →</a></p>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .hero { padding: 70px 0 64px; }
+  .hero-grid { display: grid; grid-template-columns: 1.25fr 1fr; gap: 60px; align-items: center; }
+  .hero-title { font-size: clamp(2.6rem, 6vw, 5rem); margin: 18px 0 22px; }
+  .lede { font-size: 1.15rem; color: var(--muted); max-width: 560px; }
+  .cta { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 28px; }
+
+  /* The slice: word is cut by a blade and the halves slip apart */
+  .slice { position: relative; display: inline-block; margin-right: .22em; color: transparent; white-space: nowrap; }
+  .slice::before, .slice::after { content: attr(data-text); position: absolute; left: 0; top: 0; color: var(--blade); }
+  .slice::before { clip-path: polygon(0 0, 100% 0, 100% 46%, 0 62%); animation: sliceTop 1.2s .9s var(--ease) forwards; }
+  .slice::after { clip-path: polygon(0 62%, 100% 46%, 100% 100%, 0 100%); animation: sliceBot 1.2s .9s var(--ease) forwards; }
+  .slice { background: linear-gradient(var(--ink), var(--ink)) no-repeat; background-size: 0% 3px; background-position: 0 56%; animation: bladeLine .7s .3s var(--ease) forwards; }
+  @keyframes bladeLine { 0% { background-size: 0% 3px; } 70% { background-size: 100% 3px; } 100% { background-size: 100% 0px; } }
+  @keyframes sliceTop { to { transform: translate(6px, -3px); } }
+  @keyframes sliceBot { to { transform: translate(-4px, 3px); } }
+
+  .fact-blade { background: var(--ink); color: var(--paper); padding: 26px 28px 24px; position: relative; box-shadow: 14px 14px 0 var(--blade); }
+  .fb-top { display: flex; justify-content: space-between; font-size: .75rem; letter-spacing: .2em; text-transform: uppercase; font-weight: 800; color: #ff5a6f; }
+  .fb-count b { color: var(--paper); }
+  .fb-stage { position: relative; min-height: 220px; margin: 18px 0; overflow: hidden; }
+  .fb-fact { position: absolute; inset: 0; text-decoration: none; display: flex; flex-direction: column; justify-content: center; gap: 18px; opacity: 0; visibility: hidden; clip-path: polygon(0 0, 0 0, 0 100%, 0 100%); transition: clip-path .7s var(--ease), opacity .01s .7s, visibility 0s .7s; }
+  .fb-fact.on { opacity: 1; visibility: visible; clip-path: polygon(0 0, 115% 0, 100% 100%, 0 100%); transition: clip-path .7s .15s var(--ease); }
+  .fb-fact p { font-family: var(--display); font-size: clamp(1.45rem, 2.3vw, 1.9rem); line-height: 1.25; margin: 0; }
+  .fb-fact .go { font-weight: 800; font-size: .85rem; display: flex; align-items: center; gap: 8px; color: #ff5a6f; }
+  .fb-fact .go i { width: 26px; height: 2px; background: currentColor; display: inline-block; }
+  .fb-cut { position: absolute; left: -10%; top: 50%; width: 120%; height: 3px; background: var(--blade); transform: rotate(-12deg) scaleX(0); transform-origin: left; pointer-events: none; }
+  .fb-cut.go { animation: fbCut .55s var(--ease); }
+  @keyframes fbCut { 0% { transform: rotate(-12deg) scaleX(0); transform-origin: left; } 50% { transform: rotate(-12deg) scaleX(1); transform-origin: left; } 51% { transform-origin: right; } 100% { transform: rotate(-12deg) scaleX(0); transform-origin: right; } }
+  .fb-next { background: none; border: 0; color: var(--paper); font: 800 .9rem var(--body); display: inline-flex; gap: 10px; align-items: center; cursor: pointer; padding: 6px 0; }
+  .fb-next:hover svg { transform: translateX(6px); }
+  .fb-next svg { transition: transform .3s var(--ease); }
+
+  .ticker { background: var(--blade); color: var(--paper); overflow: hidden; padding: 14px 0; border-block: 1.5px solid var(--ink); transform: rotate(-1.2deg); margin: 0 -10px; }
+  .ticker-track { display: flex; gap: 0; width: max-content; animation: tick 48s linear infinite; }
+  .ticker span { font-family: var(--display); font-size: 1.25rem; font-weight: 700; white-space: nowrap; padding-right: 28px; display: inline-flex; gap: 28px; align-items: center; }
+  .ticker b { font-size: .9rem; color: var(--ink); }
+  @keyframes tick { to { transform: translateX(-50%); } }
+
+  .dark-band { background: var(--ink); color: var(--paper); margin-top: 40px; }
+  .dark-band .section-head a { color: var(--paper); }
+  .dark-band :global(.card) { border-color: var(--paper); }
+  .dark-band :global(.card.quiz-card) { background: var(--ink-2); color: var(--paper); }
+  .dark-band :global(.card p) { color: rgba(243,236,223,.7); }
+  .dark-band :global(.card::before) { background: var(--blade); }
+
+  .cats { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1.5px solid var(--ink); border-left: 1.5px solid var(--ink); }
+  .cat { position: relative; padding: 30px 28px; border-right: 1.5px solid var(--ink); border-bottom: 1.5px solid var(--ink); text-decoration: none; overflow: hidden; }
+  .cat .num { position: absolute; top: 18px; right: 22px; font-family: var(--display); font-size: 2.6rem; font-weight: 800; color: var(--paper-3); transition: color .4s; }
+  .cat h3 { margin: 16px 0 6px; }
+  .cat p { margin: 0; color: var(--muted); font-size: .95rem; }
+  .cat svg { transition: transform .5s var(--ease); }
+  .cat:hover svg { transform: rotate(-10deg) scale(1.08); }
+  .cat:hover .num { color: var(--blade); }
+  .cat::after { content: ''; position: absolute; left: 0; bottom: 0; height: 4px; width: 100%; background: var(--blade); transform: scaleX(0); transform-origin: left; transition: transform .45s var(--ease); }
+  .cat:hover::after { transform: scaleX(1); }
+
+  .promise { border-top: 1.5px solid var(--ink); }
+  .promise-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 50px; align-items: center; }
+  .promise h2 { margin: 0; font-size: clamp(1.9rem, 3.6vw, 3rem); }
+  .promise em { color: var(--blade); }
+  .promise p { color: var(--muted); font-size: 1.05rem; }
+  .promise a { color: var(--ink); font-weight: 800; }
+
+  @media (max-width: 900px) {
+    .hero-grid, .promise-grid { grid-template-columns: 1fr; }
+    .cats { grid-template-columns: 1fr 1fr; }
+  }
+  @media (max-width: 560px) { .cats { grid-template-columns: 1fr; } }
+</style>
+
+<script>
+  const facts = Array.from(document.querySelectorAll<HTMLElement>('.fb-fact'));
+  const cut = document.querySelector<HTMLElement>('.fb-cut')!;
+  const count = document.querySelector('.fb-count b')!;
+  let i = 0;
+  let timer: number;
+  function show(n: number) {
+    facts[i].classList.remove('on'); facts[i].tabIndex = -1;
+    i = (n + facts.length) % facts.length;
+    cut.classList.remove('go'); void cut.offsetWidth; cut.classList.add('go');
+    facts[i].classList.add('on'); facts[i].tabIndex = 0;
+    count.textContent = String(i + 1).padStart(2, '0');
+  }
+  const auto = () => { clearInterval(timer); timer = window.setInterval(() => show(i + 1), 6500); };
+  document.querySelector('.fb-next')!.addEventListener('click', () => { show(i + 1); auto(); });
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) auto();
+</script>

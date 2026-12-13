@@ -1,0 +1,10 @@
+---
+import { catName } from '../lib/site';
+const { q } = Astro.props;
+---
+<a class="card quiz-card" href={`/quizzes/${q.slug}/`}>
+  <div class="meta"><span class="badge">Quiz</span><span>{catName(q.category)}</span><span>· {q.questions.length} questions</span></div>
+  <h3>{q.title}</h3>
+  <p>{q.description}</p>
+  <span class="go">Take the quiz <i></i></span>
+</a>

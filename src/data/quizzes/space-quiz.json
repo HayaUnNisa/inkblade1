@@ -1,0 +1,124 @@
+{
+  "title": "Space & Solar System Quiz",
+  "category": "science",
+  "description": "Floating planets, giant storms and days longer than years. Ten questions to test how well you know our cosmic neighbourhood.",
+  "date": "2026-11-23",
+  "intro": [
+    "Space is the ultimate frontier of curiosity. People have stared at the night sky for as long as there have been people, and in the last century we've finally started visiting it. Spacecraft have flown past every planet in our solar system, robots have driven across Mars, and astronauts live and work on a station orbiting Earth every day. With every mission, we learn something that surprises even the experts.",
+    "This quiz explores some of those surprises. You'll be asked about the planet that could float in water, the planet where a day lasts longer than a year, the largest volcano in the solar system, the giant storm on Jupiter, and the spacecraft that has travelled farther from Earth than anything else humans have built. There's also a question about the International Space Station and how often its crew sees the Sun rise. Many answers are covered in our articles on mind-blowing space facts and science facts that break your brain, so you can read those first or use them to review your results afterwards.",
+    "Quick fact before you start: light from the Sun takes about eight minutes to reach us, so you always see the Sun as it was a few minutes ago. With distant stars, that delay stretches to years or centuries. Looking up at night really is looking back in time.",
+    "Each of the ten questions has four answers and only one is right. Choose an option and the correct answer will appear straight away, with a short explanation to help it stick. Your score updates at the top of the quiz, and you'll see your final result at the end. Some of the wrong answers are designed to sound plausible, so think carefully, especially when two planets seem like they might both fit. Whether you're a space enthusiast or just enjoy a good stargazing session now and then, this quiz is a quick trip through the solar system. Ready for launch?"
+  ],
+  "questions": [
+    {
+      "q": "Which planet has an average density lower than water?",
+      "options": [
+        "Jupiter",
+        "Neptune",
+        "Saturn",
+        "Uranus"
+      ],
+      "answer": 2,
+      "explain": "Saturn's average density is about 0.69 grams per cubic centimetre, lower than water's 1. In theory, it would float."
+    },
+    {
+      "q": "On which planet is a single rotation longer than its year?",
+      "options": [
+        "Mars",
+        "Venus",
+        "Jupiter",
+        "Neptune"
+      ],
+      "answer": 1,
+      "explain": "Venus takes about 243 Earth days to rotate once but only about 225 to orbit the Sun. It also spins backwards."
+    },
+    {
+      "q": "Where is Olympus Mons, the tallest volcano in the solar system?",
+      "options": [
+        "Venus",
+        "Io",
+        "Mars",
+        "Earth"
+      ],
+      "answer": 2,
+      "explain": "Olympus Mons on Mars rises about 22 km from its base, roughly two and a half times the height of Everest above sea level."
+    },
+    {
+      "q": "About how many sunrises do astronauts on the ISS see each day?",
+      "options": [
+        "1",
+        "4",
+        "16",
+        "48"
+      ],
+      "answer": 2,
+      "explain": "The ISS orbits Earth roughly every 90 minutes, so the crew sees about 16 sunrises and 16 sunsets every 24 hours."
+    },
+    {
+      "q": "Which is the most distant human-made object from Earth?",
+      "options": [
+        "Voyager 1",
+        "The Hubble Space Telescope",
+        "New Horizons",
+        "Pioneer 10"
+      ],
+      "answer": 0,
+      "explain": "Launched in 1977, Voyager 1 entered interstellar space in 2012 and is now more than 24 billion km away."
+    },
+    {
+      "q": "Jupiter's Great Red Spot is best described as what?",
+      "options": [
+        "A crater",
+        "A giant storm",
+        "A volcano",
+        "A frozen ocean"
+      ],
+      "answer": 1,
+      "explain": "It's a huge storm, wider than Earth, that astronomers have watched since at least 1830."
+    },
+    {
+      "q": "Approximately how long does sunlight take to reach Earth?",
+      "options": [
+        "8 seconds",
+        "About 8 minutes",
+        "About 8 hours",
+        "About 8 days"
+      ],
+      "answer": 1,
+      "explain": "At about 300,000 km per second, light covers the 150 million km from the Sun in roughly 8 minutes and 20 seconds."
+    },
+    {
+      "q": "Why can't you hear sound in space?",
+      "options": [
+        "It's too cold",
+        "There's no air to carry sound waves",
+        "Radiation blocks it",
+        "Space is too dark"
+      ],
+      "answer": 1,
+      "explain": "Sound needs a medium like air or water to travel. Space is a near vacuum, so it's silent."
+    },
+    {
+      "q": "Roughly how many Earths could fit inside the Sun?",
+      "options": [
+        "About 1,000",
+        "About 100,000",
+        "About 1.3 million",
+        "About 1 billion"
+      ],
+      "answer": 2,
+      "explain": "The Sun's diameter is about 109 times Earth's, giving it room for roughly 1.3 million Earths by volume."
+    },
+    {
+      "q": "Which is greater in number, by most estimates?",
+      "options": [
+        "Stars in the Milky Way",
+        "Trees on Earth",
+        "They're exactly equal",
+        "Planets in the solar system"
+      ],
+      "answer": 1,
+      "explain": "A 2015 study estimated about 3 trillion trees on Earth, while the Milky Way has roughly 100 to 400 billion stars."
+    }
+  ]
+}

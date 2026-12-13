@@ -1,0 +1,14 @@
+---
+import Base from '../../layouts/Base.astro';
+import ArticleCard from '../../components/ArticleCard.astro';
+import { getArticles } from '../../lib/content';
+const articles = getArticles();
+---
+<Base title="Fun Facts" description="Surprising, carefully checked fun facts about history, science, movies, geography, animals and food, explained in plain language.">
+  <div class="page-hero"><div class="wrap">
+    <span class="eyebrow">The archive</span>
+    <h1>Fun facts, sharpened.</h1>
+    <p>Every article on Inkblade is built around claims we've checked against reliable sources. Where a story is only a legend, we say so.</p>
+  </div></div>
+  <section><div class="wrap"><div class="grid">{articles.map((a) => <ArticleCard a={a} />)}</div></div></section>
+</Base>

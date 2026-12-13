@@ -1,0 +1,26 @@
+---
+import Base from '../../layouts/Base.astro';
+import ArticleCard from '../../components/ArticleCard.astro';
+import QuizCard from '../../components/QuizCard.astro';
+import Glyph from '../../components/Glyph.astro';
+import { CATEGORIES } from '../../lib/site';
+import { getArticles, getQuizzes } from '../../lib/content';
+export function getStaticPaths() { return CATEGORIES.map((c) => ({ params: { cat: c.slug }, props: { c } })); }
+const { c } = Astro.props;
+const arts = getArticles().filter((a) => a.category === c.slug);
+const qz = getQuizzes().filter((q) => q.category === c.slug);
+---
+<Base title={`${c.name} Facts & Quizzes`} description={`${c.name} on Inkblade: ${c.blurb}`}>
+  <div class="page-hero"><div class="wrap" style="display:flex;gap:28px;align-items:center;flex-wrap:wrap">
+    <Glyph slug={c.slug} size={90} />
+    <div><span class="eyebrow">Category</span><h1 style="margin-top:8px">{c.name}</h1><p>{c.blurb}</p></div>
+  </div></div>
+  <section><div class="wrap">
+    <div class="section-head"><h2>Articles</h2></div>
+    <div class="grid">{arts.map((a) => <ArticleCard a={a} />)}</div>
+    {qz.length > 0 && <>
+      <div class="section-head" style="margin-top:60px"><h2>Quizzes</h2></div>
+      <div class="grid">{qz.map((q) => <QuizCard q={q} />)}</div>
+    </>}
+  </div></section>
+</Base>

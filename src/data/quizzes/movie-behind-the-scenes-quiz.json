@@ -1,0 +1,124 @@
+{
+  "title": "Movie Behind-the-Scenes Quiz",
+  "category": "movies-tv",
+  "description": "Broken sharks, deleted films and chocolate-syrup blood. How well do you know what really happened on famous film sets?",
+  "date": "2026-12-12",
+  "intro": [
+    "Every famous film has two stories: the one on screen and the one that happened while making it. The second story is often messier, funnier and more surprising than anything in the script. Equipment breaks, actors get sick, budgets run out, and somehow the crew still has to deliver a finished movie on time.",
+    "This quiz is about that hidden story. You'll be asked about mechanical props that refused to work, sound effects built from the most unlikely objects, casting changes that happened after cameras were already rolling, and one of the most famous near-disasters in animation history. Some of the answers come straight from our articles on film production and movie sound, so if you've read those, you'll have a head start. Others will test what you've picked up from years of watching films and reading about them.",
+    "Quick fact before you start: much of the sound you hear in a film, from footsteps to rustling coats, was recorded after shooting by Foley artists using everyday props. So when a question about sound effects offers an answer that seems too ordinary to be right, don't rule it out.",
+    "Each question has four options and only one correct answer. Once you choose, you'll see immediately whether you were right, along with a short explanation of what really happened. There's no time limit, so take your time and think it through. When you finish all ten questions, you'll get your final score and a quick verdict. Don't worry about getting things wrong: the explanations are there so you walk away knowing more than you did before, and you can always try again. Good luck, and keep an eye out for the answers that sound too strange to be true, because on a film set, they often are."
+  ],
+  "questions": [
+    {
+      "q": "Why does the shark appear on screen so rarely in Jaws (1975)?",
+      "options": [
+        "The studio wanted to save money on special effects",
+        "The mechanical sharks kept malfunctioning in salt water",
+        "Real sharks were filmed but the footage was lost",
+        "The actors refused to work near the prop"
+      ],
+      "answer": 1,
+      "explain": "The mechanical sharks, nicknamed Bruce, corroded and broke down in the ocean, so Spielberg suggested the shark with barrels, fins and music instead, which made the film far scarier."
+    },
+    {
+      "q": "How was most of Toy Story 2 saved after files were accidentally deleted?",
+      "options": [
+        "From the studio's nightly backup tapes",
+        "Animators redrew everything from memory",
+        "From a copy on a technical director's home computer",
+        "A rival studio had a copy"
+      ],
+      "answer": 2,
+      "explain": "Pixar's backups had failed. Supervising technical director Galyn Susman had a copy on her home computer, which was driven carefully to the studio."
+    },
+    {
+      "q": "What did Alfred Hitchcock use as blood in the shower scene of Psycho?",
+      "options": [
+        "Tomato ketchup",
+        "Red paint",
+        "Chocolate syrup",
+        "Beetroot juice"
+      ],
+      "answer": 2,
+      "explain": "The film was shot in black and white, so the blood didn't need to be red. Chocolate syrup had the right darkness and texture on screen."
+    },
+    {
+      "q": "Which actor originally played Marty McFly before Michael J. Fox took over?",
+      "options": [
+        "Eric Stoltz",
+        "Matthew Broderick",
+        "John Cusack",
+        "Tom Cruise"
+      ],
+      "answer": 0,
+      "explain": "Eric Stoltz filmed for several weeks before the director decided the role needed a lighter, more comic touch, and Michael J. Fox was brought in."
+    },
+    {
+      "q": "What was a key ingredient in the sound of a Star Wars lightsaber?",
+      "options": [
+        "A vacuum cleaner",
+        "An old film projector's motor hum",
+        "A violin played backwards",
+        "A buzzing beehive"
+      ],
+      "answer": 1,
+      "explain": "Sound designer Ben Burtt combined the hum of an idling projector motor with interference picked up near a television set."
+    },
+    {
+      "q": "What is the craft of recording everyday sounds like footsteps after filming called?",
+      "options": [
+        "Dubbing",
+        "Foley",
+        "Mixing",
+        "Looping"
+      ],
+      "answer": 1,
+      "explain": "Foley is named after Jack Foley of Universal Studios, who pioneered performing sound effects in sync with the picture."
+    },
+    {
+      "q": "Foley artists often snap which vegetable to imitate breaking bones?",
+      "options": [
+        "Carrot",
+        "Cucumber",
+        "Celery",
+        "Potato"
+      ],
+      "answer": 2,
+      "explain": "Snapping or twisting celery gives a crisp, wet crack that sounds disturbingly like a bone breaking."
+    },
+    {
+      "q": "Why was the Tin Man recast during production of The Wizard of Oz?",
+      "options": [
+        "The original actor got a better offer",
+        "The original actor became ill from aluminium powder makeup",
+        "The director disliked his singing",
+        "The costume didn't fit"
+      ],
+      "answer": 1,
+      "explain": "Buddy Ebsen became seriously ill from the aluminium powder in his makeup. Jack Haley replaced him, and the makeup was changed to a paste."
+    },
+    {
+      "q": "The famous Wilhelm scream gets its name from a character in which kind of film?",
+      "options": [
+        "A science fiction film",
+        "A 1950s western",
+        "A war documentary",
+        "A silent comedy"
+      ],
+      "answer": 1,
+      "explain": "The scream is named after Private Wilhelm in the 1953 western The Charge at Feather River, though it was first recorded for Distant Drums (1951)."
+    },
+    {
+      "q": "Which animals were combined to create the T. rex roar in Jurassic Park?",
+      "options": [
+        "Lion, bear and wolf",
+        "Baby elephant, tiger and alligator",
+        "Whale, gorilla and horse",
+        "Eagle, crocodile and bull"
+      ],
+      "answer": 1,
+      "explain": "Sound designer Gary Rydstrom layered recordings of a baby elephant, a tiger and an alligator, among other sounds."
+    }
+  ]
+}
