@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
 import Logo from '../components/Logo.astro';
+import SealFull from '../components/SealFull.astro';
 import { SITE, CATEGORIES } from '../lib/site';
 
 interface Props {
@@ -41,7 +42,8 @@ const navItems = [
     <meta property="og:image" content={new URL('/og.png', Astro.site).toString()} />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="theme-color" content="#0e0d0c" />
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon.png" type="image/png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="sitemap" href="/sitemap-index.xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -86,7 +88,7 @@ const navItems = [
       <div class="wrap">
         <div class="cols">
           <div>
-            <a href="/" class="logo"><Logo />Inkblade</a>
+            <a href="/" class="footer-seal" aria-label="Inkblade home"><SealFull size={96} id="seal-footer" /><span>Inkblade</span></a>
             <p style="color:rgba(243,236,223,.7);max-width:340px;margin-top:14px">{SITE.tagline} Surprising, carefully checked facts and trivia quizzes, written to make you a little sharper every visit.</p>
           </div>
           <div>

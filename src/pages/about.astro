@@ -1,9 +1,10 @@
 ---
 import Base from '../layouts/Base.astro';
 import { SITE } from '../lib/site';
+import SealFull from '../components/SealFull.astro';
 ---
 <Base title="About Inkblade" description="Inkblade publishes carefully checked fun facts and educational trivia quizzes. Learn who we are, how we research and why we do it.">
-  <div class="page-hero"><div class="wrap"><span class="eyebrow">About us</span><h1>Sharp facts for curious minds.</h1><p>Inkblade is an independent entertainment and learning site built around one idea: the truth is usually more surprising than the myth.</p></div></div>
+  <div class="page-hero"><div class="wrap"><div class="about-seal"><SealFull size={130} id="seal-about" /></div><span class="eyebrow">About us</span><h1>Sharp facts for curious minds.</h1><p>Inkblade is an independent entertainment and learning site built around one idea: the truth is usually more surprising than the myth.</p></div></div>
   <div class="wrap policy">
     <div class="prose" style="margin:0">
       <h2>What Inkblade is</h2>

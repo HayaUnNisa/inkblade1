@@ -53,7 +53,7 @@ h3 { font-size: 1.35rem; }
 .site-header { position: sticky; top: 0; z-index: 40; background: rgba(243, 236, 223, 0.92); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
 .site-header .bar { display: flex; align-items: center; justify-content: space-between; height: 68px; gap: 20px; }
 .logo { display: flex; align-items: center; gap: 10px; text-decoration: none; font-family: var(--display); font-weight: 800; font-size: 1.55rem; letter-spacing: -0.02em; }
-.logo svg { width: 30px; height: 30px; }
+.logo svg { width: 36px; height: 36px; }
 .nav { display: flex; gap: 26px; align-items: center; }
 .nav a { text-decoration: none; font-weight: 700; font-size: 0.92rem; position: relative; padding: 4px 0; }
 .nav a::after { content: ''; position: absolute; left: 0; bottom: -2px; height: 2px; width: 100%; background: var(--blade); transform: scaleX(0); transform-origin: right; transition: transform .35s var(--ease); }
@@ -185,3 +185,9 @@ section { padding: 72px 0; }
 html, body { overflow-x: clip; }
 @media (max-width: 600px) { .fact-blade { box-shadow: 8px 8px 0 var(--blade); } }
 .article-head h1 { font-size: clamp(2.1rem, 4.6vw, 3.5rem); }
+
+.footer-seal { display: inline-flex; align-items: center; gap: 16px; text-decoration: none; color: var(--paper) !important; font-family: var(--display); font-weight: 700; font-size: 1.7rem; }
+.footer-seal svg { transition: transform .8s var(--ease); }
+.footer-seal:hover svg { transform: rotate(-24deg); }
+.about-seal { color: var(--ink); margin-bottom: 18px; animation: sealIn 1s var(--ease) both; }
+@keyframes sealIn { from { transform: rotate(-90deg) scale(.8); opacity: 0; } }
