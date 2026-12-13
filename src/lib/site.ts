@@ -14,6 +14,7 @@ export const CATEGORIES = [
   { slug: 'geography', name: 'Geography', blurb: 'Odd borders, record-breaking places and maps that lie to you.' },
   { slug: 'animals', name: 'Animals', blurb: 'Creatures that are smarter, stranger and tougher than you think.' },
   { slug: 'food-culture', name: 'Food & Culture', blurb: 'Where your favourite foods came from and what they really are.' },
+  { slug: 'anime', name: 'Anime', blurb: 'The wild true stories behind the shows, studios and characters fans love.' },
 ] as const;
 
 export type CategorySlug = (typeof CATEGORIES)[number]['slug'];

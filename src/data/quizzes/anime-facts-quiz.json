@@ -1,0 +1,124 @@
+{
+  "title": "Anime Facts Quiz",
+  "category": "anime",
+  "description": "Pikachu's name, Goku's origins and the Pokémon episode that was banned. Ten questions for anime fans and the anime-curious.",
+  "date": "2026-12-14",
+  "intro": [
+    "Anime has gone from a niche interest to a global phenomenon. Series made in Japanese studios now top streaming charts around the world, anime films fill cinemas, and characters like Pikachu, Goku and Naruto are recognised almost everywhere. But even devoted fans are often surprised by the stories behind the shows they love.",
+    "This quiz tests how much you know about those stories. You'll be asked where some of anime's most famous names came from, which classic novel inspired one of the biggest action series ever made, how a single Pokémon episode changed broadcasting rules in Japan, and which studio has won the Oscar for Best Animated Feature twice. There are also questions about how anime is actually produced, from the job titles of the people who draw it to the way seasons are scheduled. Most answers are covered in our articles on anime facts that sound fake, why anime takes so long, and anime character ages.",
+    "Quick fact before you start: in Japan, the word anime refers to all animation, wherever it was made. A Disney film counts as anime there. Outside Japan, the word has come to mean animation from Japan in particular, which is how we use it on Inkblade.",
+    "There are ten questions, each with four options and one correct answer. As soon as you choose, you'll see whether you were right, along with a short explanation of the real story. Your score updates at the top of the quiz, and you'll get a final verdict at the end. You don't need to have watched every series mentioned to do well, because many questions reward good reasoning as much as memory. Whether you've watched hundreds of episodes or are just getting started, you'll finish knowing a little more about the art form. Good luck."
+  ],
+  "questions": [
+    {
+      "q": "Pikachu's name combines two Japanese sound effects. What do they represent?",
+      "options": [
+        "A sparkle and a mouse's squeak",
+        "Thunder and a cat's meow",
+        "A bell and a bird's chirp",
+        "Rain and a dog's bark"
+      ],
+      "answer": 0,
+      "explain": "'Pika' is the sound of a sparkle or electric flash, and 'chu' is the squeak of a mouse."
+    },
+    {
+      "q": "Goku from Dragon Ball is inspired by which character?",
+      "options": [
+        "King Arthur",
+        "Sun Wukong, the Monkey King",
+        "Hercules",
+        "Momotaro"
+      ],
+      "answer": 1,
+      "explain": "Goku's tail, flying cloud and staff all come from Sun Wukong in the Chinese classic Journey to the West."
+    },
+    {
+      "q": "Why did a 1997 Pokémon episode make headlines in Japan?",
+      "options": [
+        "It was the longest episode ever aired",
+        "Flashing lights made hundreds of viewers ill",
+        "It revealed Ash's real age",
+        "It was broadcast in 3D"
+      ],
+      "answer": 1,
+      "explain": "Rapid red and blue flashes in 'Electric Soldier Porygon' led to hundreds of children being taken to hospital. The episode has never been aired again."
+    },
+    {
+      "q": "Which anime film won the Academy Award for Best Animated Feature in 2003?",
+      "options": [
+        "Akira",
+        "Princess Mononoke",
+        "Spirited Away",
+        "Your Name"
+      ],
+      "answer": 2,
+      "explain": "Spirited Away was the first anime to win the award. Studio Ghibli won again in 2024 with The Boy and the Heron."
+    },
+    {
+      "q": "Studio Ghibli's name comes from what?",
+      "options": [
+        "A Japanese mountain",
+        "An Italian word for a hot desert wind",
+        "Miyazaki's childhood pet",
+        "A type of tea"
+      ],
+      "answer": 1,
+      "explain": "'Ghibli' is an Italian word for a hot Sahara wind. The founders wanted to blow a new wind through the anime industry."
+    },
+    {
+      "q": "According to the story, how did Doraemon lose his ears?",
+      "options": [
+        "A robot mouse ate them",
+        "He removed them to fly",
+        "They melted in the sun",
+        "He traded them for a gadget"
+      ],
+      "answer": 0,
+      "explain": "A robot mouse ate his ears, which is why Doraemon is terrified of mice."
+    },
+    {
+      "q": "How old is Ash Ketchum when he begins his Pokémon journey?",
+      "options": [
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "answer": 1,
+      "explain": "Ash starts his journey at 10, and he famously stayed that age for decades of episodes."
+    },
+    {
+      "q": "In anime production, what do in-between animators do?",
+      "options": [
+        "Write the scripts",
+        "Draw the frames between key poses",
+        "Record the voices",
+        "Paint the backgrounds"
+      ],
+      "answer": 1,
+      "explain": "In-between (douga) animators draw the frames that connect key animators' poses so movement looks smooth."
+    },
+    {
+      "q": "In Japanese TV scheduling, what is a 'cour'?",
+      "options": [
+        "A type of opening song",
+        "A block of about three months of broadcasts",
+        "A studio's head director",
+        "A special movie episode"
+      ],
+      "answer": 1,
+      "explain": "A cour is about three months, usually 12 or 13 weekly episodes."
+    },
+    {
+      "q": "Which 1963 series became Japan's first popular weekly TV anime?",
+      "options": [
+        "Astro Boy",
+        "Speed Racer",
+        "Doraemon",
+        "Gundam"
+      ],
+      "answer": 0,
+      "explain": "Osamu Tezuka's Astro Boy pioneered cost-saving limited animation techniques that shaped TV anime for decades."
+    }
+  ]
+}

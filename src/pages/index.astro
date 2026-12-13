@@ -15,10 +15,11 @@ const facts = [
   { t: 'Reno, Nevada, sits farther west than Los Angeles.', href: '/articles/geography-facts-that-mess-with-your-map/' },
   { t: 'Botanically speaking, bananas are berries but strawberries are not.', href: '/articles/food-facts-that-change-how-you-eat/' },
   { t: 'Toy Story 2 was almost deleted, and a home backup saved it.', href: '/articles/movie-production-stories-that-sound-made-up/' },
+  { t: 'Pikachu\'s name literally means "sparkle-squeak."', href: '/articles/anime-facts-that-sound-fake/' },
 ];
 const ticker = [
   'Octopuses have three hearts', 'Saturn would float in a big enough bathtub', 'A flock of flamingos is called a flamboyance',
-  'Oxford University is older than the Aztec Empire', 'Pheasant Island changes country every six months', 'Honey can stay edible for thousands of years',
+  'Oxford University is older than the Aztec Empire', 'Doraemon is afraid of mice because one ate his ears', 'Pheasant Island changes country every six months', 'Honey can stay edible for thousands of years',
   'The Anglo-Zanzibar War lasted under an hour', 'There are more trees on Earth than stars in the Milky Way',
 ];
 const jsonld = {
@@ -96,6 +97,12 @@ const jsonld = {
             <p>{c.blurb}</p>
           </a>
         ))}
+        <a class="cat cat-all" href="/quizzes/">
+          <span class="num">→</span>
+          <svg width="54" height="54" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="32" cy="32" r="24"/><path d="M24 26c0-5 4-8 8-8s8 3 8 8c0 6-8 6-8 12"/><circle cx="32" cy="46" r="2" fill="#c8102e" stroke="#c8102e"/></svg>
+          <h3>All quizzes</h3>
+          <p>Every quiz on Inkblade in one place. Pick one and test yourself.</p>
+        </a>
       </div>
     </div>
   </section>
@@ -154,7 +161,7 @@ const jsonld = {
   .dark-band :global(.card p) { color: rgba(243,236,223,.7); }
   .dark-band :global(.card::before) { background: var(--blade); }
 
-  .cats { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1.5px solid var(--ink); border-left: 1.5px solid var(--ink); }
+  .cats { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1.5px solid var(--ink); border-left: 1.5px solid var(--ink); }
   .cat { position: relative; padding: 30px 28px; border-right: 1.5px solid var(--ink); border-bottom: 1.5px solid var(--ink); text-decoration: none; overflow: hidden; }
   .cat .num { position: absolute; top: 18px; right: 22px; font-family: var(--display); font-size: 2.6rem; font-weight: 800; color: var(--paper-3); transition: color .4s; }
   .cat h3 { margin: 16px 0 6px; }
@@ -164,6 +171,9 @@ const jsonld = {
   .cat:hover .num { color: var(--blade); }
   .cat::after { content: ''; position: absolute; left: 0; bottom: 0; height: 4px; width: 100%; background: var(--blade); transform: scaleX(0); transform-origin: left; transition: transform .45s var(--ease); }
   .cat:hover::after { transform: scaleX(1); }
+  .cat-all { background: var(--ink); color: var(--paper); }
+  .cat-all p { color: rgba(243,236,223,.7); }
+  .cat-all .num { color: var(--blade); }
 
   .promise { border-top: 1.5px solid var(--ink); }
   .promise-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 50px; align-items: center; }
