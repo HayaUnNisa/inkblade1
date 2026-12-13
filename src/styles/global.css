@@ -191,3 +191,28 @@ html, body { overflow-x: clip; }
 .footer-seal:hover svg { transform: rotate(-24deg); }
 .about-seal { color: var(--ink); margin-bottom: 18px; animation: sealIn 1s var(--ease) both; }
 @keyframes sealIn { from { transform: rotate(-90deg) scale(.8); opacity: 0; } }
+
+/* ---------- Seal loader (first visit) ---------- */
+#loader { display: none; }
+.loading #loader {
+  display: flex; position: fixed; inset: 0; z-index: 100; background: var(--ink); color: var(--paper);
+  align-items: center; justify-content: center;
+  clip-path: circle(150vmax at 50% 50%);
+}
+.loading body { overflow: hidden; }
+.loader-seal { animation: sealPop .7s cubic-bezier(.2, 1.6, .4, 1) both; }
+.loader-seal svg { animation: sealSpin 2.4s linear .5s infinite; filter: drop-shadow(0 0 30px rgba(200, 16, 46, .25)); }
+.loader-seal svg line { stroke-dasharray: 60; stroke-dashoffset: 60; animation: sealCut .45s .45s var(--ease) forwards; }
+.loader-out #loader { clip-path: circle(0 at 50% 50%); transition: clip-path .7s var(--ease); }
+.loader-out .loader-seal { transform: scale(1.35); opacity: 0; transition: transform .5s var(--ease), opacity .4s; animation: none; }
+@keyframes sealPop { 0% { transform: scale(0) rotate(-120deg); opacity: 0; } 70% { opacity: 1; } 100% { transform: scale(1) rotate(0); } }
+@keyframes sealSpin { to { transform: rotate(360deg); } }
+@keyframes sealCut { to { stroke-dashoffset: 0; } }
+
+/* Seal shown on the ink veil during page changes */
+#ink-seal { position: fixed; left: 50%; top: 50%; z-index: 91; color: var(--paper); pointer-events: none;
+  transform: translate(-50%, -50%) scale(0) rotate(-90deg); opacity: 0; transition: transform .45s var(--ease), opacity .3s; }
+#ink-seal.show { transform: translate(-50%, -50%) scale(1) rotate(0); opacity: 1; transition: transform .55s .12s cubic-bezier(.2, 1.5, .4, 1), opacity .3s .12s; }
+#ink-seal.show svg { animation: sealSpin 2.4s linear infinite; }
+#ink-seal.instant { transition: none !important; }
+@media (prefers-reduced-motion: reduce) { #loader, #ink-seal { display: none !important; } }

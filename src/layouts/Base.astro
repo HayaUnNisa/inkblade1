@@ -57,7 +57,10 @@ const navItems = [
 
     <script is:inline>
       // Ink veil: if we arrived via an ink transition, start covered then reveal.
-      try { if (sessionStorage.getItem('ink')) document.documentElement.classList.add('ink-arriving'); } catch (e) {}
+      try {
+        if (sessionStorage.getItem('ink')) document.documentElement.classList.add('ink-arriving');
+        else if (!sessionStorage.getItem('inkSeen') && !matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('loading');
+      } catch (e) {}
     </script>
   </head>
   <body>
@@ -70,6 +73,10 @@ const navItems = [
       </filter>
     </svg>
     <div id="ink-veil" aria-hidden="true"><div class="slash"></div></div>
+    <div id="ink-seal" aria-hidden="true"><SealFull size={92} id="seal-veil" /></div>
+    <div id="loader" aria-hidden="true">
+      <div class="loader-seal"><SealFull size={150} id="seal-loader" /></div>
+    </div>
 
     <header class="site-header">
       <div class="wrap bar">
@@ -127,6 +134,24 @@ const navItems = [
     <script is:inline>
       (function () {
         var veil = document.getElementById('ink-veil');
+        var vseal = document.getElementById('ink-seal');
+        var root = document.documentElement;
+
+        // First-visit loader: at least 1.2s, at most 3s, then cut away
+        if (root.classList.contains('loading')) {
+          var t0 = performance.now();
+          var finish = function () {
+            if (root.classList.contains('loader-out')) return;
+            var wait = Math.max(0, 1200 - (performance.now() - t0));
+            setTimeout(function () {
+              root.classList.add('loader-out');
+              try { sessionStorage.setItem('inkSeen', '1'); } catch (e) {}
+              setTimeout(function () { root.classList.remove('loading', 'loader-out'); }, 750);
+            }, wait);
+          };
+          if (document.readyState === 'complete') finish(); else window.addEventListener('load', finish);
+          setTimeout(finish, 3000);
+        }
         var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
         // Reveal on arrival
@@ -137,11 +162,13 @@ const navItems = [
             veil.style.setProperty('--iy', p.y + 'px');
           } catch (e) {}
           veil.classList.add('cover', 'instant');
+          vseal.classList.add('show', 'instant');
           veil.getBoundingClientRect();
           requestAnimationFrame(function () {
             requestAnimationFrame(function () {
               veil.classList.add('reveal');
               veil.classList.remove('instant', 'cover');
+              vseal.classList.remove('instant', 'show');
               document.documentElement.classList.remove('ink-arriving');
             });
           });
@@ -150,7 +177,7 @@ const navItems = [
         try { sessionStorage.removeItem('ink'); } catch (e) {}
 
         window.addEventListener('pageshow', function (e) {
-          if (e.persisted) veil.classList.remove('cover');
+          if (e.persisted) { veil.classList.remove('cover'); vseal.classList.remove('show'); }
         });
 
         // Ink out on internal link clicks
@@ -167,7 +194,7 @@ const navItems = [
           veil.style.setProperty('--ix', e.clientX + 'px');
           veil.style.setProperty('--iy', e.clientY + 'px');
           try { sessionStorage.setItem('ink', JSON.stringify({ x: e.clientX, y: e.clientY })); } catch (err) {}
-          requestAnimationFrame(function () { veil.classList.add('cover'); });
+          requestAnimationFrame(function () { veil.classList.add('cover'); vseal.classList.add('show'); });
           setTimeout(function () { location.href = url.href; }, 560);
         });
 
