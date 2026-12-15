@@ -3,12 +3,14 @@ import Base from '../../layouts/Base.astro';
 import ArticleCard from '../../components/ArticleCard.astro';
 import { getArticles, getQuizzes } from '../../lib/content';
 import { catName, formatDate, SITE } from '../../lib/site';
+import allSources from '../../data/sources.json';
 
 export function getStaticPaths() {
   return getArticles().map((a) => ({ params: { slug: a.slug }, props: { a } }));
 }
 const { a } = Astro.props;
 const { Content } = a;
+const sources: { title: string; url: string }[] = (allSources as Record<string, { title: string; url: string }[]>)[a.slug] ?? [];
 const quiz = getQuizzes().find((q) => q.slug === a.quiz) ?? getQuizzes().find((q) => q.category === a.category);
 const related = getArticles().filter((x) => x.slug !== a.slug && x.category === a.category).concat(getArticles().filter((x) => x.category !== a.category)).slice(0, 3);
 const jsonld = {
@@ -29,6 +31,17 @@ const jsonld = {
     <div class="cut"></div>
     <div class="wrap" style="padding-top:44px">
       <div class="prose dropcap"><Content /></div>
+      {sources.length > 0 && (
+        <aside class="sources" aria-labelledby="sources-h">
+          <h2 id="sources-h">Sources &amp; further reading</h2>
+          <ol>
+            {sources.map((s) => (
+              <li><a href={s.url} target="_blank" rel="noopener">{s.title}</a></li>
+            ))}
+          </ol>
+          <p class="sources-note">Facts are checked against these sources at the time of writing. Spotted an error? <a href="/contact/">Let us know</a>.</p>
+        </aside>
+      )}
       {quiz && (
         <div class="callout">
           <div><h3>Think you'll remember it?</h3><p>Try the {quiz.title}, {quiz.questions.length} questions with answers explained.</p></div>

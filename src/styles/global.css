@@ -216,3 +216,15 @@ html, body { overflow-x: clip; }
 #ink-seal.show svg { animation: sealSpin 2.4s linear infinite; }
 #ink-seal.instant { transition: none !important; }
 @media (prefers-reduced-motion: reduce) { #loader, #ink-seal { display: none !important; } }
+
+/* ---------- Sources ---------- */
+.sources { max-width: 720px; margin: 40px auto 0; padding: 26px 28px 22px; border-top: 3px solid var(--ink); background: var(--paper-2); position: relative; }
+.sources::before { content: ''; position: absolute; top: -3px; left: 0; width: 72px; height: 3px; background: var(--blade); }
+.sources h2 { font-size: 1.25rem; margin: 0 0 14px; }
+.sources ol { margin: 0 0 14px; padding-left: 1.4em; counter-reset: none; }
+.sources li { margin-bottom: .55em; font-size: .97rem; line-height: 1.45; }
+.sources li::marker { color: var(--blade); font-weight: 800; }
+.sources a { color: var(--ink); text-decoration: underline; text-decoration-color: rgba(200,16,46,.45); text-decoration-thickness: 2px; text-underline-offset: 3px; overflow-wrap: anywhere; }
+.sources a:hover { color: var(--blade-dark); text-decoration-color: var(--blade); }
+.sources-note { margin: 0; font-size: .85rem; color: rgba(14,13,12,.62); }
+.sources-note a { font-weight: 700; }
