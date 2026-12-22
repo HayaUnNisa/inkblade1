@@ -1,0 +1,124 @@
+{
+ "title": "Luxury Foods of History Quiz",
+ "category": "food-culture",
+ "description": "Rented pineapples, pepper ransoms and a nutmeg island swapped for Manhattan. Ten questions about everyday foods that were once worth a fortune.",
+ "date": "2026-12-22",
+ "intro": [
+  "Many of the foods sitting in your kitchen right now were once so rare and expensive that only kings, queens and the very rich could afford them. Wars were fought over spices, empires grew rich on sugar, and in one part of the world a handful of beans could buy you dinner. Today we barely think about these foods, but their histories are full of surprises, and some of them are much darker than you might expect.",
+  "This quiz takes you through that history. You'll be asked about the fruit that people in 18th-century Britain rented to show off at dinner parties, the spice that was paid as part of a ransom to an army surrounding Rome, and the tiny Indonesian island that the Dutch kept in a treaty that left Manhattan in English hands. There are also questions about chocolate money, the 'white gold' that drove the transatlantic slave trade, the spice that is still the most expensive in the world, and a famous story about Roman soldiers and salt.",
+  "Our article on everyday foods that were once luxury items covers every answer, so it's ideal to read before you start or afterwards to learn more. You'll notice a pattern: most of these foods became cheap once people found new ways to grow, ship or produce them, but one still costs a fortune today, and one famous seafood actually went the other way.",
+  "There are ten questions, each with four possible answers and only one correct option. After every choice, you'll see the right answer and a short explanation, so you learn something either way. Your score is shown at the top, and your final verdict appears once all ten are answered. A few of the wrong options are popular myths, so think twice before you click. Good luck, and enjoy your pepper a little more next time."
+ ],
+ "questions": [
+  {
+   "q": "In 18th-century Britain, what did people sometimes rent for an evening to show off at dinner parties?",
+   "options": [
+    "A pineapple",
+    "A banana",
+    "A lobster",
+    "A bag of sugar"
+   ],
+   "answer": 0,
+   "explain": "Pineapples were so rare and expensive that fruit sellers rented them out as table centrepieces. Some people even carried rented pineapples around at parties as a status symbol."
+  },
+  {
+   "q": "When Alaric, king of the Visigoths, surrounded Rome in 408, which spice was part of the ransom the city paid?",
+   "options": [
+    "Cinnamon",
+    "Saffron",
+    "Black pepper",
+    "Nutmeg"
+   ],
+   "answer": 2,
+   "explain": "Along with 5,000 pounds of gold and 30,000 pounds of silver, Rome handed over 3,000 pounds of pepper."
+  },
+  {
+   "q": "For a very long time, black pepper was grown almost only in which region?",
+   "options": [
+    "The Caribbean",
+    "The Malabar Coast of India",
+    "Southern Spain",
+    "West Africa"
+   ],
+   "answer": 1,
+   "explain": "Black pepper is native to southern India, and until plantations spread across the tropics from the late 1700s, production was largely limited to the Malabar Coast."
+  },
+  {
+   "q": "Under the 1667 Treaty of Breda, the English kept New Amsterdam (Manhattan). Which nutmeg island did the Dutch keep?",
+   "options": [
+    "Bali",
+    "Run",
+    "Java",
+    "Sri Lanka"
+   ],
+   "answer": 1,
+   "explain": "The Dutch kept Run, a tiny island in the Banda Islands, which were the world's only source of nutmeg at the time. The treaty was part of a wider deal, but the swap is still one of history's strangest trades."
+  },
+  {
+   "q": "According to a 16th-century Aztec document, what could 100 cacao beans buy?",
+   "options": [
+    "A house",
+    "A good turkey hen",
+    "A single tamale",
+    "A canoe"
+   ],
+   "answer": 1,
+   "explain": "Cacao beans were used as money. One bean could buy a tamale, and 100 beans could buy a good turkey hen."
+  },
+  {
+   "q": "For most of its long history, how was chocolate consumed?",
+   "options": [
+    "As a sweet solid bar",
+    "As a bitter drink, usually without sugar",
+    "As a sauce for meat only",
+    "As a medicine in pill form"
+   ],
+   "answer": 1,
+   "explain": "For about 90% of chocolate's history it was a drink, often bitter and spicy. The Aztec word xocoatl is the origin of the word chocolate."
+  },
+  {
+   "q": "When sugar first arrived in England in the 12th century, how was it mainly treated?",
+   "options": [
+    "As a cheap everyday sweetener",
+    "As a spice and a medicine",
+    "As animal feed",
+    "As a building material"
+   ],
+   "answer": 1,
+   "explain": "Sugar was rare and expensive, so it was treated mainly as a spice and a medicine. Most people sweetened their food with honey."
+  },
+  {
+   "q": "Which spice is still the most expensive in the world today?",
+   "options": [
+    "Black pepper",
+    "Nutmeg",
+    "Saffron",
+    "Cinnamon"
+   ],
+   "answer": 2,
+   "explain": "Saffron comes from the hand-picked threads of the saffron crocus. It takes around 150 flowers to produce just one gram."
+  },
+  {
+   "q": "Were Roman soldiers really paid in salt?",
+   "options": [
+    "Yes, always",
+    "Yes, but only in winter",
+    "There's no real evidence for it, even though 'salary' is linked to the Latin word for salt",
+    "No, they were paid in pepper"
+   ],
+   "answer": 2,
+   "explain": "The word 'salary' comes from the Latin salarium, which is related to sal, meaning salt. But historians have found no real evidence that soldiers were paid in salt itself. It's a popular myth."
+  },
+  {
+   "q": "Which food went the opposite way, from cheap 'poor people's food' in colonial America to an expensive delicacy?",
+   "options": [
+    "Lobster",
+    "Pineapple",
+    "Chocolate",
+    "Sugar"
+   ],
+   "answer": 0,
+   "explain": "Lobsters were so plentiful in colonial New England that they were used as bait and fed to prisoners and servants. Railways and tourism in the 19th century helped turn them into a luxury."
+  }
+ ]
+}

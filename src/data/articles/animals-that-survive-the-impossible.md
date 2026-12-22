@@ -3,7 +3,7 @@ title: "8 Animals That Survive Things That Would Kill Us"
 description: "Frogs that freeze solid, fish with see-through blood and a tiny animal that came back to life after 24,000 years in the ice. Meet the toughest survivors on Earth."
 category: animals
 date: "2026-12-19"
-quiz: wild-animal-quiz
+quiz: toughest-animals-quiz
 ---
 
 Humans are surprisingly fragile. A few minutes without oxygen, a body temperature a few degrees too low, or a short time in boiling water, and we're in serious trouble.

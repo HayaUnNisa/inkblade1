@@ -3,7 +3,7 @@ title: "7 Everyday Foods That Were Once Luxury Items"
 description: "People rented pineapples to show off at parties, pepper was paid as ransom to an invading army, and the Dutch gave up Manhattan for a nutmeg island. The surprising history of the foods in your kitchen."
 category: food-culture
 date: "2026-12-22"
-quiz: food-origins-quiz
+quiz: luxury-foods-quiz
 ---
 
 Take a look in your kitchen cupboard. There's probably a jar of black pepper, a bag of sugar, maybe some chocolate and a tin of pineapple. Ordinary stuff, cheap enough that you barely think about it.

@@ -1,0 +1,124 @@
+{
+ "title": "Toughest Animals on Earth Quiz",
+ "category": "animals",
+ "description": "Frogs that freeze solid, fish with clear blood and a tiny animal that survived space. Ten questions about nature's ultimate survivors.",
+ "date": "2026-12-22",
+ "intro": [
+  "Humans are surprisingly delicate. A few minutes without oxygen, a body temperature a few degrees too low or a short dip in very hot water can be deadly for us. Yet some animals shrug off conditions like these as if they were nothing. They freeze solid and thaw out in spring, live without red blood, sit next to scalding volcanic vents, or survive for years sealed inside dried mud.",
+  "This quiz tests what you know about those champions of survival. You'll be asked about the tiny water bears that became the first animals to survive the vacuum of space, the frog whose heart stops beating every winter, the rodent that can go 18 minutes without any oxygen at all, and the squirrel whose body drops below the freezing point of water. There are also questions about a microscopic animal that woke up after 24,000 years in Siberian ice, and the Antarctic fish whose blood is completely see-through.",
+  "If you haven't read it yet, our article on animals that survive things that would kill us covers every answer in detail, so it makes perfect preparation or follow-up reading. Scientists study these creatures for more than curiosity: their tricks could one day help doctors store organs for transplant, protect the brain during a stroke, or guide the search for life on other planets.",
+  "There are ten questions, each with four possible answers and only one correct option. After every choice, you'll see the right answer and a short explanation, so you learn something whether you get it right or wrong. Your score is shown at the top, and your final verdict appears once all ten are answered. Some of the wrong options are things that sound believable, so read carefully. Good luck, and stay tough."
+ ],
+ "questions": [
+  {
+   "q": "In 2007, tardigrades were sent into orbit and exposed directly to space. What happened?",
+   "options": [
+    "They all died within minutes",
+    "Many survived, and some later reproduced normally",
+    "They survived but could never reproduce",
+    "They grew larger in zero gravity"
+   ],
+   "answer": 1,
+   "explain": "On the European Space Agency's Foton-M3 mission, tardigrades exposed to the vacuum of space survived about as well as those on Earth, and some went on to reproduce. They became the first animals known to survive exposure to open space."
+  },
+  {
+   "q": "What does the North American wood frog do to survive winter?",
+   "options": [
+    "It migrates south",
+    "It hibernates in warm underground caves",
+    "It freezes solid, and its heart stops beating",
+    "It grows a thick layer of fur"
+   ],
+   "answer": 2,
+   "explain": "Ice forms in the wood frog's body cavity and under its skin, and its heart and breathing stop. In spring it thaws out and carries on as normal."
+  },
+  {
+   "q": "What natural 'antifreeze' does the wood frog flood its cells with as it starts to freeze?",
+   "options": [
+    "Salt",
+    "Glucose, a type of sugar",
+    "Fat",
+    "Alcohol"
+   ],
+   "answer": 1,
+   "explain": "The frog's liver releases large amounts of glucose, which protects its cells from being torn apart by ice crystals."
+  },
+  {
+   "q": "In a 2017 study, how long did naked mole-rats survive with no oxygen at all?",
+   "options": [
+    "About 18 minutes",
+    "About 2 minutes",
+    "About 2 hours",
+    "About 30 seconds"
+   ],
+   "answer": 0,
+   "explain": "The mole-rats passed out after about 30 seconds, but their hearts kept beating, and after 18 minutes they woke up in normal air with no ill effects. Lab mice could not be revived after less than a minute."
+  },
+  {
+   "q": "How do naked mole-rats keep their bodies working when oxygen runs out?",
+   "options": [
+    "They hold their breath like whales",
+    "They switch to burning fructose, a trick normally associated with plants",
+    "They stop their hearts completely",
+    "They breathe through their skin"
+   ],
+   "answer": 1,
+   "explain": "When oxygen disappears, naked mole-rats switch to using fructose in a way that doesn't need oxygen, something normally seen in plants rather than mammals."
+  },
+  {
+   "q": "What is the lowest body temperature ever recorded in a mammal, held by the Arctic ground squirrel?",
+   "options": [
+    "4°C",
+    "0°C",
+    "−10°C",
+    "−2.9°C"
+   ],
+   "answer": 3,
+   "explain": "Researcher Brian Barnes recorded hibernating Arctic ground squirrels with body temperatures as low as −2.9°C. Their body fluids 'supercool', staying liquid below their normal freezing point."
+  },
+  {
+   "q": "A bdelloid rotifer revived in 2021 had been frozen in Siberian permafrost for about how long?",
+   "options": [
+    "240 years",
+    "2,400 years",
+    "24,000 years",
+    "2.4 million years"
+   ],
+   "answer": 2,
+   "explain": "The rotifers had been frozen for about 24,000 years, since the time of woolly mammoths. After thawing, they moved and even reproduced by cloning themselves."
+  },
+  {
+   "q": "What is unusual about the blood of Antarctic icefish?",
+   "options": [
+    "It is clear, because they have no red blood cells or haemoglobin",
+    "It is blue, like an octopus's",
+    "It is boiling hot",
+    "It contains gold"
+   ],
+   "answer": 0,
+   "explain": "Antarctic icefish are the only vertebrates known to have no red blood cells and no haemoglobin, so their blood is colourless. They make up for it with extra-large hearts and blood vessels."
+  },
+  {
+   "q": "Where does the Pompeii worm live?",
+   "options": [
+    "In desert sand dunes",
+    "On the walls of hot hydrothermal vent chimneys on the deep sea floor",
+    "Inside Antarctic glaciers",
+    "In volcanic lava lakes on land"
+   ],
+   "answer": 1,
+   "explain": "Pompeii worms build tubes on black smoker chimneys 1,500 to 3,500 metres down in the Pacific Ocean. A fleece-like coat of bacteria on their backs seems to help insulate them from the heat."
+  },
+  {
+   "q": "How does the African lungfish survive when its swamp dries up?",
+   "options": [
+    "It walks to the nearest river",
+    "It buries itself in mud inside a mucus cocoon and breathes air",
+    "It lays eggs and dies",
+    "It turns into a frog"
+   ],
+   "answer": 1,
+   "explain": "The lungfish curls up in the mud, covers itself in mucus that hardens into a cocoon, slows its body right down and breathes air. It can stay like this for months, and sometimes years, until the rain returns."
+  }
+ ]
+}
