@@ -3,7 +3,7 @@ title: "What Would Happen If You Fell Into Jupiter?"
 description: "There's no ground to land on, the air gets thicker until it turns liquid, and the pressure crushed the only probe ever sent in. A step-by-step trip into the largest planet in the solar system."
 category: space
 date: "2026-12-19"
-quiz: space-quiz
+quiz: jupiter-quiz
 ---
 
 Jupiter is the largest planet in the solar system. If it were a hollow shell, about 1,000 Earths could fit inside it. From a telescope it looks like a striped marble, with bands of cream, orange and brown clouds wrapped around it.

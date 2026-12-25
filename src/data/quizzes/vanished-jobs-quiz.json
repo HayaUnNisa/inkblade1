@@ -1,0 +1,124 @@
+{
+  "title": "Jobs That Vanished Quiz",
+  "category": "history",
+  "description": "Pea shooters at dawn, ice harvested from frozen lakes and maths done by hand for NASA. Ten questions about jobs that no longer exist.",
+  "date": "2026-12-26",
+  "intro": [
+    "Every era has jobs that seem completely normal at the time, then disappear almost overnight when new technology arrives. Today it might seem strange that people were once paid to wake others up by tapping on their windows, or to set up bowling pins by hand. But for many years, these were ordinary ways to earn a living.",
+    "Before alarm clocks were cheap and reliable, workers in industrial cities relied on knocker-uppers to make sure they got to the factory on time. Before electric refrigerators, an entire industry harvested ice from frozen lakes and shipped it around the world. Before electric streetlights, lamplighters walked the streets every evening to light gas lamps, and before electronic computers, teams of human \"computers\" did complex maths by hand, including calculations for the American space programme.",
+    "Some of these jobs were dangerous, some were dull, and some were surprisingly creative. Cigar factory workers once paid a lector to read newspapers and novels aloud while they worked. Leech collectors waded into ponds so that blood-sucking leeches would attach to their legs.",
+    "These ten questions test what you know about the jobs history left behind, and the people who did them. If you'd like the full stories, read our article on weird jobs that no longer exist. Good luck!"
+  ],
+  "questions": [
+    {
+      "q": "What did a knocker-upper do?",
+      "options": [
+        "Repaired door knockers",
+        "Woke people up for work by tapping on their windows",
+        "Collected rent from tenants",
+        "Sold newspapers on street corners"
+      ],
+      "answer": 1,
+      "explain": "Before alarm clocks were common, knocker-uppers walked the streets early in the morning, tapping on windows to wake workers so they wouldn't be late for their shifts."
+    },
+    {
+      "q": "Mary Smith, a famous knocker-upper in London's East End, used what to reach upstairs windows?",
+      "options": [
+        "A ladder",
+        "A long fishing rod",
+        "A pea shooter",
+        "A trained pigeon"
+      ],
+      "answer": 2,
+      "explain": "Mary Smith used a pea shooter to fire dried peas at her clients' windows. She often started her rounds as early as 3 a.m."
+    },
+    {
+      "q": "Frederic Tudor became known by what nickname after building a business shipping frozen lake water around the world?",
+      "options": [
+        "The Ice King",
+        "The Frost Baron",
+        "The Snow Merchant",
+        "The Cold Captain"
+      ],
+      "answer": 0,
+      "explain": "Frederic Tudor shipped ice to the Caribbean in 1806 and went on to build a huge ice trade, earning the nickname \"the Ice King\"."
+    },
+    {
+      "q": "Before machines took over, who set up the pins in bowling alleys?",
+      "options": [
+        "Robots",
+        "Pin boys",
+        "Trained dogs",
+        "The bowlers themselves"
+      ],
+      "answer": 1,
+      "explain": "Pin boys, often young teenagers, reset the pins by hand. Automatic pinsetters, introduced by AMF in 1946 and widespread in the 1950s, eventually replaced them."
+    },
+    {
+      "q": "What was the job of a lector in a cigar factory?",
+      "options": [
+        "Tasting the tobacco",
+        "Reading aloud to the workers",
+        "Rolling the finest cigars",
+        "Counting the cigars for export"
+      ],
+      "answer": 1,
+      "explain": "Lectors read newspapers, novels and other works aloud to entertain and inform cigar rollers as they worked. The tradition still survives in Cuba."
+    },
+    {
+      "q": "Which famous cigar brand is said to have been named after a novel often read aloud by lectors?",
+      "options": [
+        "Cohiba",
+        "Montecristo",
+        "Partagás",
+        "Romeo y Julieta"
+      ],
+      "answer": 1,
+      "explain": "The Montecristo cigar is linked to Alexandre Dumas's novel The Count of Monte Cristo, a favourite with cigar factory audiences."
+    },
+    {
+      "q": "Before electronic computers, what was a \"computer\"?",
+      "options": [
+        "A type of abacus",
+        "A person who did calculations by hand",
+        "A mechanical clock",
+        "A filing cabinet for numbers"
+      ],
+      "answer": 1,
+      "explain": "\"Computer\" was a job title. Human computers, many of them women, performed complex calculations by hand for scientists and engineers, including at NASA's predecessor."
+    },
+    {
+      "q": "Katherine Johnson famously checked the calculations for which astronaut's orbital flight?",
+      "options": [
+        "Neil Armstrong",
+        "Buzz Aldrin",
+        "John Glenn",
+        "Yuri Gagarin"
+      ],
+      "answer": 2,
+      "explain": "Before John Glenn's 1962 orbital flight, he reportedly asked for Katherine Johnson to check the electronic computer's calculations by hand."
+    },
+    {
+      "q": "Where were gas street lights first publicly demonstrated in London, in 1807?",
+      "options": [
+        "Pall Mall",
+        "Oxford Street",
+        "Downing Street",
+        "Tower Bridge"
+      ],
+      "answer": 0,
+      "explain": "Gas lighting was demonstrated on Pall Mall in June 1807, celebrating King George III's birthday. By the 1820s, London had tens of thousands of gas lamps."
+    },
+    {
+      "q": "How did leech collectors usually catch leeches?",
+      "options": [
+        "With nets",
+        "By wading into ponds and letting leeches attach to their legs",
+        "With special traps baited with sugar",
+        "By draining ponds completely"
+      ],
+      "answer": 1,
+      "explain": "Leech collectors often waded into ponds barefoot or bare-legged, letting the leeches latch onto their skin before pulling them off to sell for medical use."
+    }
+  ]
+}

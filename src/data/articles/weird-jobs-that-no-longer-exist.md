@@ -3,7 +3,7 @@ title: "8 Weird Jobs That No Longer Exist (and What Replaced Them)"
 description: "Human alarm clocks with pea shooters, people who waded into ponds to catch leeches, and 'computers' who were actually women with pencils. Strange jobs that technology made disappear."
 category: history
 date: "2026-12-19"
-quiz: history-fact-or-fiction-quiz
+quiz: vanished-jobs-quiz
 ---
 
 Every generation has jobs that seem completely normal at the time and completely bizarre a century later. Before alarm clocks, refrigerators and electronic calculators became cheap and common, people did those jobs by hand, often for very little money.

@@ -1,696 +1,790 @@
 {
- "movie-production-stories-that-sound-made-up": [
-  {
-   "title": "How Pixar's Toy Story 2 was deleted twice (The Next Web)",
-   "url": "https://thenextweb.com/media/2012/05/21/how-pixars-toy-story-2-was-deleted-twice-once-by-technology-and-again-for-its-own-good/amp/"
-  },
-  {
-   "title": "Summer of the Shark (TIME)",
-   "url": "https://content.time.com/time/subscriber/article/0,33009,913189-6,00.html"
-  },
-  {
-   "title": "How Steven Spielberg's malfunctioning sharks transformed the movie business (Mental Floss)",
-   "url": "https://www.mentalfloss.com/entertainment/movies/how-steven-spielbergs-malfunctioning-sharks-transformed-movie-business"
-  }
- ],
- "how-movie-sound-effects-are-made": [
-  {
-   "title": "The Story of Jack Foley (FilmSound.org)",
-   "url": "https://filmsound.org/foley/jackfoley.htm"
-  },
-  {
-   "title": "Jack Foley: Feet to the Stars (NPR)",
-   "url": "https://www.npr.org/2005/03/24/3207126/jack-foley-feet-to-the-stars"
-  },
-  {
-   "title": "Does That Scream Sound Familiar? (ABC News)",
-   "url": "https://abcnews.go.com/WN/Story?id=3728693"
-  },
-  {
-   "title": "Wilhelm scream (Wikipedia)",
-   "url": "https://en.wikipedia.org/wiki/Wilhelm_scream"
-  }
- ],
- "history-facts-that-sound-fake": [
-  {
-   "title": "Last woolly mammoths on Wrangel Island (National Geographic)",
-   "url": "https://www.nationalgeographic.com/science/article/woolly-mammoth-last-extinction-genetics"
-  },
-  {
-   "title": "The bizarre story of when Australia went to war with emus (National Geographic)",
-   "url": "https://www.nationalgeographic.com/history/article/australian-emu-war-history"
-  },
-  {
-   "title": "Did Vikings really wear horned helmets? (History.com)",
-   "url": "https://www.history.com/news/did-vikings-really-wear-horned-helmets"
-  },
-  {
-   "title": "No, the Vikings didn't wear helmets with horns (ScienceNorway)",
-   "url": "https://www.sciencenorway.no/bronze-age-viking-age/no-the-vikings-didnt-wear-helmets-with-horns/1995364"
-  }
- ],
- "strangest-taxes-in-history": [
-  {
-   "title": "Window tax (The National Archives, UK)",
-   "url": "https://www.nationalarchives.gov.uk/education/resources/georgian-britain-age-modernity/window-tax/"
-  },
-  {
-   "title": "The Window Tax (Lincoln Institute of Land Policy)",
-   "url": "https://www.lincolninst.edu/publications/articles/window-tax"
-  },
-  {
-   "title": "Why so many old British homes have bricked-up windows (Mental Floss)",
-   "url": "https://www.mentalfloss.com/culture/architecture/bricked-up-windows-british-homes"
-  },
-  {
-   "title": "Salt March (HISTORY.com)",
-   "url": "https://www.history.com/topics/asia/salt-march"
-  }
- ],
- "accidental-inventions": [
-  {
-   "title": "Discovery and Development of Penicillin (American Chemical Society)",
-   "url": "https://www.acs.org/education/whatischemistry/landmarks/flemingpenicillin.html"
-  },
-  {
-   "title": "Alexander Fleming (Science History Institute)",
-   "url": "https://www.sciencehistory.org/historical-profile/alexander-fleming"
-  },
-  {
-   "title": "A history of the microwave oven (IEEE Spectrum)",
-   "url": "https://spectrum.ieee.org/a-history-of-the-microwave-oven"
-  },
-  {
-   "title": "An idea that stuck: how a hymnal bookmark helped inspire the Post-it Note (NPR)",
-   "url": "https://www.npr.org/2014/07/26/335402996/an-idea-that-stuck-how-a-hymnal-bookmark-helped-inspire-the-post-it-note"
-  },
-  {
-   "title": "Art Fry & Spencer Silver (Lemelson-MIT)",
-   "url": "https://lemelson.mit.edu/resources/art-fry-spencer-silver"
-  }
- ],
- "science-facts-that-break-your-brain": [
-  {
-   "title": "Venus facts (NASA Science)",
-   "url": "https://science.nasa.gov/venus/facts"
-  },
-  {
-   "title": "Saturn facts (NASA Science)",
-   "url": "https://science.nasa.gov/saturn/facts"
-  },
-  {
-   "title": "Fact or Fiction?: Glass Is a (Supercooled) Liquid (Scientific American)",
-   "url": "https://www.scientificamerican.com/article/fact-fiction-glass-liquid/"
-  },
-  {
-   "title": "Westminster Abbey windows help shine light on glass myth (Penn State)",
-   "url": "https://www.psu.edu/news/research/story/researcher-uses-westminster-abbey-windows-shine-light-glass-myth"
-  }
- ],
- "everyday-science-questions": [
-  {
-   "title": "Why is the sky blue? (NASA Space Place)",
-   "url": "https://spaceplace.nasa.gov/blue-sky/"
-  },
-  {
-   "title": "Why is the sky blue? (Royal Museums Greenwich)",
-   "url": "https://www.rmg.co.uk/discover/explore/why-is-the-sky-blue"
-  },
-  {
-   "title": "Cracking your knuckles: what really happens inside your joints? (University of Alberta via ScienceDaily)",
-   "url": "https://sciencedaily.com/releases/2015/04/150415155320.htm"
-  },
-  {
-   "title": "Real-Time Visualization of Joint Cavitation (PLOS ONE, 2015)",
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4398549"
-  },
-  {
-   "title": "Why does ice float? (Live Science)",
-   "url": "https://www.livescience.com/chemistry/why-does-ice-float"
-  }
- ],
- "mind-blowing-space-facts": [
-  {
-   "title": "Saturn facts (NASA Science)",
-   "url": "https://science.nasa.gov/saturn/facts"
-  },
-  {
-   "title": "Yale study reveals there are 3 trillion trees on Earth (Yale School of the Environment)",
-   "url": "https://environment.yale.edu/news/article/Yale-study-reveals-there-are-3-trillion-trees-on-earth"
-  },
-  {
-   "title": "Voyager 1 (NASA Jet Propulsion Laboratory)",
-   "url": "https://www.jpl.nasa.gov/missions/voyager-1/"
-  }
- ],
- "geography-facts-that-mess-with-your-map": [
-  {
-   "title": "Country with the most time zones (Guinness World Records)",
-   "url": "https://www.guinnessworldrecords.com/world-records/584626-country-with-the-most-time-zones"
-  },
-  {
-   "title": "Lake Baikal (UNESCO World Heritage Centre)",
-   "url": "https://whc.unesco.org/en/list/0754/"
-  },
-  {
-   "title": "Where is Point Nemo? (NOAA National Ocean Service)",
-   "url": "https://oceanservice.noaa.gov/facts/nemo.html"
-  }
- ],
- "worlds-most-unusual-borders": [
-  {
-   "title": "The island between Spain and France that swaps countries every six months (idealista)",
-   "url": "https://www.idealista.com/en/news/lifestyle-in-spain/2025/05/21/843905-the-island-between-spain-and-france-that-changes-countries-every-six-months"
-  },
-  {
-   "title": "Pheasant Island (Atlas Obscura)",
-   "url": "https://assets.atlasobscura.com/places/pheasant-island"
-  },
-  {
-   "title": "Baarle-Hertog: a Belgian village with a complicated border (Expatica)",
-   "url": "https://www.expatica.com/be/out-and-about/excursions/a-belgian-village-cut-in-half-443078"
-  },
-  {
-   "title": "Bir Tawil (Wikivoyage)",
-   "url": "https://en.wikivoyage.org/wiki/Bir_Tawil"
-  }
- ],
- "animal-facts-that-sound-made-up": [
-  {
-   "title": "Scientists get to the bottom of wombat cubed poo mystery (University of Tasmania)",
-   "url": "https://www.utas.edu.au/about/news-and-stories/articles/2021/1109-scientists-get-to-the-bottom-of-wombat-cubed-poo-mystery"
-  },
-  {
-   "title": "Crows react to threats in human-like way (University of Washington)",
-   "url": "https://www.washington.edu/news/2012/09/10/crows-react-to-threats-in-human-like-way/"
-  },
-  {
-   "title": "Ten wild facts about octopuses (Smithsonian Magazine)",
-   "url": "https://www.smithsonianmag.com/science-nature/ten-wild-facts-about-octopuses-they-have-three-hearts-big-brains-and-blue-blood-7625828/"
-  },
-  {
-   "title": "Tiny animals survive exposure to space (European Space Agency)",
-   "url": "https://www.esa.int/Our_Activities/Human_and_Robotic_Exploration/Research/Tiny_animals_survive_exposure_to_space"
-  }
- ],
- "smartest-animals-on-the-planet": [
-  {
-   "title": "Crows can distinguish faces in a crowd (National Wildlife Federation)",
-   "url": "https://nwf.org/Magazines/National-Wildlife/2013/DecJan/Animals/Crows-Recognizing-Faces"
-  },
-  {
-   "title": "Jane Goodall observes a chimpanzee making and using tools (HISTORY.com)",
-   "url": "https://www.history.com/this-day-in-history/jane-goodall-observes-a-chimpanzee-making-and-using-tools"
-  },
-  {
-   "title": "Border collie comprehends over 1,000 object names (ScienceDaily)",
-   "url": "https://www.sciencedaily.com/releases/2011/01/110106144252.htm"
-  },
-  {
-   "title": "How Irene Pepperberg revolutionized our understanding of bird intelligence (Audubon)",
-   "url": "https://www.audubon.org/magazine/how-irene-pepperberg-revolutionized-our-understanding-of-bird-intelligence"
-  }
- ],
- "deep-sea-creatures": [
-  {
-   "title": "Eye lens radiocarbon reveals centuries of longevity in the Greenland shark (Science, 2016)",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/27516602/"
-  },
-  {
-   "title": "Researchers solve mystery of deep-sea fish with tubular eyes and transparent head (MBARI)",
-   "url": "https://www.mbari.org/news/news_releases/2009/barreleye/barreleye.html"
-  },
-  {
-   "title": "New study shows that three quarters of deep-sea animals make their own light (MBARI via EurekAlert!)",
-   "url": "https://www.eurekalert.org/news-releases/492909"
-  },
-  {
-   "title": "Giant squid caught live on screen (Smithsonian Ocean)",
-   "url": "https://ocean.si.edu/ocean-life/invertebrates/giant-squid-caught-live-screen"
-  }
- ],
- "animals-that-almost-live-forever": [
-  {
-   "title": "Eye lens radiocarbon reveals centuries of longevity in the Greenland shark (Science, 2016)",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/27516602/"
-  },
-  {
-   "title": "The Immortal Jellyfish (American Museum of Natural History)",
-   "url": "https://www.amnh.org/explore/news-blogs/research-posts/the-immortal-jellyfish"
-  },
-  {
-   "title": "Oldest animal ever (Guinness World Records)",
-   "url": "https://www.guinnessworldrecords.com/world-records/86633-longest-lived-animal"
-  },
-  {
-   "title": "Naked mole-rat mortality rates defy Gompertzian laws by not increasing with age (eLife, 2018)",
-   "url": "https://elifesciences.org/articles/31157"
-  }
- ],
- "food-facts-that-change-how-you-eat": [
-  {
-   "title": "Why are bananas berries but strawberries aren't? (Live Science)",
-   "url": "https://www.livescience.com/57477-why-are-bananas-considered-berries.html"
-  },
-  {
-   "title": "The science behind honey's eternal shelf life (Smithsonian Magazine)",
-   "url": "https://www.smithsonianmag.com/science-nature/the-science-behind-honeys-eternal-shelf-life-1218690/"
-  },
-  {
-   "title": "Tomatoes as medicine (JSTOR Daily)",
-   "url": "https://daily.jstor.org/tomatoes-as-medicine"
-  }
- ],
- "where-popular-foods-really-come-from": [
-  {
-   "title": "The surprising origins of fortune cookies (HISTORY.com)",
-   "url": "https://www.history.com/articles/fortune-cookies-invented-chinese-japanese"
-  },
-  {
-   "title": "Cracking open the history of fortune cookies (Smithsonian Magazine)",
-   "url": "https://www.smithsonianmag.com/arts-culture/cracking-open-the-history-of-fortune-cookies-28538557/"
-  },
-  {
-   "title": "Sixteenth-century tomatoes in Europe (PeerJ, 2022)",
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8772448"
-  },
-  {
-   "title": "Facts and figures about the potato (International Potato Center)",
-   "url": "https://cipotato.org/wp-content/uploads/2017/04/Facts-and-Figures-Potato-Eng-2017.pdf"
-  },
-  {
-   "title": "Celebrating not-so-German chocolate cake (NPR)",
-   "url": "https://www.npr.org/2007/06/23/11331541/celebrating-not-so-german-chocolate-cake"
-  }
- ],
- "anime-facts-that-sound-fake": [
-  {
-   "title": "The banned Pokémon episode that gave children seizures (Kotaku)",
-   "url": "https://kotaku.com/the-banned-pokemon-episode-that-gave-children-seizures-5757570"
-  },
-  {
-   "title": "First anime film to win an Oscar (Guinness World Records)",
-   "url": "https://www.guinnessworldrecords.com/world-records/first-anime-film-to-win-an-oscar"
-  },
-  {
-   "title": "Studio Ghibli: a desert wind (nippon.com)",
-   "url": "https://nippon.com/en/articles/-/56015"
-  }
- ],
- "why-anime-takes-so-long": [
-  {
-   "title": "Japan's animation industry failing to cultivate next generation of talent (nippon.com)",
-   "url": "https://nippon.com/en/currents/d00337"
-  },
-  {
-   "title": "In-between animators share stories of low wages (Anime News Network)",
-   "url": "https://www.animenewsnetwork.com/interest/2020-06-17/in-between-animators-share-stories-of-low-wages-poor-conditions-with-dogaman-hell-hashtag/.160697"
-  },
-  {
-   "title": "New survey shows Japan's animation workers are overworked and underpaid (Cartoon Brew)",
-   "url": "https://www.cartoonbrew.com/anime/new-survey-shows-japans-animation-workers-are-overworked-underpaid-and-face-regular-harassment-239390.html"
-  }
- ],
- "where-to-watch-anime-legally": [
-  {
-   "title": "Muse India brings The World Is Dancing anime to YouTube (Outlook Respawn)",
-   "url": "https://respawn.outlookindia.com/pop-culture/pop-culture-news/muse-india-brings-the-world-is-dancing-anime-to-youtube"
-  },
-  {
-   "title": "Attack on Titan series now streaming free on YouTube via Muse Asia (Outlook Respawn)",
-   "url": "https://respawn.outlookindia.com/pop-culture/pop-culture-news/attack-on-titan-series-now-streaming-free-on-youtube-via-muse-asia"
-  },
-  {
-   "title": "Crunchyroll reaches 21 million subscribers (Anime News Network)",
-   "url": "https://www.animenewsnetwork.com/press-release/2026-05-08/crunchyroll-reaches-21-million-subscribers/.237189"
-  },
-  {
-   "title": "Ani-One (Medialink Group)",
-   "url": "https://www.medialink.com.hk/en/Anione.aspx"
-  }
- ],
- "voice-actors-behind-famous-cartoons": [
-  {
-   "title": "Wayne Allwine (D23, Disney Legends)",
-   "url": "https://d23.com/wayne-allwine/"
-  },
-  {
-   "title": "The voice of Mickey Mouse, Wayne Allwine, dead at 62 (NPR)",
-   "url": "https://www.npr.org/sections/thetwo-way/2009/05/voice_of_mickey_mouse_dead_at.html"
-  },
-  {
-   "title": "Shrek co-director on the Chris Farley version (SYFY)",
-   "url": "https://www.syfy.com/index%2ephp/syfy-wire/shrek-filmmakers-look-back-on-chris-farley-version-of-dreamworks-film"
-  }
- ],
- "history-of-movie-popcorn": [
-  {
-   "title": "Why do we eat popcorn at the movies? (Smithsonian Magazine)",
-   "url": "https://www.smithsonianmag.com/arts-culture/why-do-we-eat-popcorn-at-the-movies-475063/"
-  },
-  {
-   "title": "Why do we eat popcorn at the movies? (PBS)",
-   "url": "https://www.pbs.org/video/why-do-we-eat-popcorn-at-the-movies-cdhs3x"
-  }
- ],
- "famous-quotes-nobody-said": [
-  {
-   "title": "Quote origin: Insanity is doing the same thing over and over (Quote Investigator)",
-   "url": "https://quoteinvestigator.com/2017/03/23/same/"
-  },
-  {
-   "title": "Here are 6 things Albert Einstein never said (HISTORY.com)",
-   "url": "https://www.history.com/news/here-are-6-things-albert-einstein-never-said"
-  },
-  {
-   "title": "Did Marie-Antoinette really say 'Let them eat cake'? (HISTORY.com)",
-   "url": "https://history.com/news/did-marie-antoinette-really-say-let-them-eat-cake"
-  }
- ],
- "weird-things-your-body-does": [
-  {
-   "title": "Get a grip: why we get wrinkly fingers and toes (Newcastle University)",
-   "url": "https://www.ncl.ac.uk/press/articles/archive/2013/01/getagrip-whywegetwrinklyfingersandtoes.html"
-  },
-  {
-   "title": "Science gets a grip on wrinkly fingers (Nature)",
-   "url": "https://www.nature.com/articles/nature.2013.12175"
-  },
-  {
-   "title": "Why does bright light cause some people to sneeze? (Scientific American)",
-   "url": "https://www.scientificamerican.com/article/why-does-bright-light-cau/"
-  }
- ],
- "countries-that-changed-their-names": [
-  {
-   "title": "Turkey will now be known as Türkiye, at least at the U.N. (NPR)",
-   "url": "https://www.npr.org/2022/06/02/1102596510/turkey-changes-name-turkiye-united-nations"
-  },
-  {
-   "title": "Turkey's name changed to Türkiye (United Nations in Türkiye)",
-   "url": "https://turkiye.un.org/en/node/184798"
-  },
-  {
-   "title": "8 countries that changed their names and why (HowStuffWorks)",
-   "url": "https://history.howstuffworks.com/world-history/countries-changed-names.htm"
-  }
- ],
- "most-extreme-places-on-earth": [
-  {
-   "title": "Highest temperature: 56.7°C (WMO Archive of Weather and Climate Extremes)",
-   "url": "https://wmo.int/es/asu-map?map=Temp_001"
-  },
-  {
-   "title": "Lowest temperature: -89.2°C (WMO Archive of Weather and Climate Extremes)",
-   "url": "https://wmo.int/asu-map?map=Temp_020"
-  }
- ],
- "science-of-spicy-food": [
-  {
-   "title": "Pepper X dethrones Carolina Reaper as world's hottest chilli pepper (Guinness World Records)",
-   "url": "https://guinnessworldrecords.com/news/2023/10/pepper-x-dethrones-carolina-reaper-as-worlds-hottest-chilli-pepper-759706"
-  },
-  {
-   "title": "The Nobel Prize in Physiology or Medicine 2021, press release (NobelPrize.org)",
-   "url": "https://nobelprize.org/prizes/medicine/2021/press-release"
-  },
-  {
-   "title": "David Julius wins Nobel Prize for work on pain sensation (UCSF)",
-   "url": "https://www.ucsf.edu/news/2021/09/421481/david-julius-wins-nobel-prize-work-pain-sensation"
-  }
- ],
- "foods-named-after-real-people": [
-  {
-   "title": "The International Day of the Nacho would not be possible without this man (TIME)",
-   "url": "https://time.com/4534655/international-day-of-the-nacho-history"
-  },
-  {
-   "title": "Maria Ann Smith (1799–1870), Australian Dictionary of Biography",
-   "url": "https://adb.anu.edu.au/biography/smith-maria-ann-13199"
-  },
-  {
-   "title": "Celebrating not-so-German chocolate cake (NPR)",
-   "url": "https://www.npr.org/2007/06/23/11331541/celebrating-not-so-german-chocolate-cake"
-  }
- ],
- "what-space-does-to-your-body": [
-  {
-   "title": "NASA's landmark Twins Study reveals resilience of human body in space (NASA)",
-   "url": "https://www.nasa.gov/news-release/nasas-landmark-twins-study-reveals-resilience-of-human-body-in-space/"
-  },
-  {
-   "title": "Astronauts' spines under scrutiny (NASA)",
-   "url": "https://www.nasa.gov/humans-in-space/astronauts-spines-under-scrutiny/"
-  },
-  {
-   "title": "Strange but true: astronauts get taller in space (Scientific American)",
-   "url": "https://scientificamerican.com/article/astronauts-get-taller-in-space"
-  }
- ],
- "black-holes-explained-simply": [
-  {
-   "title": "Astronomers reveal first image of the black hole at the heart of our galaxy (Event Horizon Telescope)",
-   "url": "https://eventhorizontelescope.org/blog/astronomers-reveal-first-image-black-hole-heart-our-galaxy"
-  },
-  {
-   "title": "LIGO detected gravitational waves from black holes (Caltech)",
-   "url": "https://www.ligo.caltech.edu/detection"
-  },
-  {
-   "title": "Gravitational waves detected 100 years after Einstein's prediction (NASA JPL)",
-   "url": "https://www.jpl.nasa.gov/news/gravitational-waves-detected-100-years-after-einsteins-prediction/"
-  }
- ],
- "strange-things-astronauts-did-in-space": [
-  {
-   "title": "When astronaut Alan Shepard hit the golf shot heard 'round the world (Smithsonian Magazine)",
-   "url": "https://www.smithsonianmag.com/smithsonian-institution/when-astronaut-alan-shepard-hit-golf-shot-heard-round-world-180976903/"
-  },
-  {
-   "title": "Contraband corned beef and the Gemini III mission (NASA)",
-   "url": "https://www.nasa.gov/image-article/contraband-corned-beef-gemini-iii-mission"
-  },
-  {
-   "title": "'Earthrise' by NASA astronaut Bill Anders (NASA)",
-   "url": "https://www.nasa.gov/image-article/earthrise-by-nasa-astronaut-bill-anders/"
-  },
-  {
-   "title": "Astronaut Chris Hadfield covers David Bowie's 'Space Oddity' in space (Scientific American)",
-   "url": "https://www.scientificamerican.com/blog/observations/astronaut-chris-hadfield-covers-david-bowie-s-space-oddity-in-space-video/"
-  }
- ],
- "science-myths-you-still-believe": [
-  {
-   "title": "Do we really use only 10 percent of our brains? (Scientific American)",
-   "url": "https://www.scientificamerican.com/article/do-we-really-use-only-10/"
-  },
-  {
-   "title": "Lightning myths and facts (U.S. National Weather Service)",
-   "url": "https://www.weather.gov/safety/lightning-myths"
-  },
-  {
-   "title": "China's wall less great in view from space (NASA, PDF)",
-   "url": "https://www.nasa.gov/wp-content/uploads/static/history/PDFs/great_wall_less_great_from_space.pdf"
-  }
- ],
- "anime-character-ages-that-surprise": [
-  {
-   "title": "Pokémon anime says goodbye to Ash Ketchum (Yahoo / Variety)",
-   "url": "https://uk.news.yahoo.com/pok-mon-anime-says-goodbye-154649048.html"
-  },
-  {
-   "title": "Google.co.jp homepage celebrates Doraemon's birthday (Anime News Network)",
-   "url": "https://animenewsnetwork.com/news/2009-09-03/google.co.jp-homepage-celebrates-doraemon-birthday"
-  }
- ],
- "what-would-happen-if-you-fell-into-jupiter": [
-  {
-   "title": "Galileo Jupiter Atmospheric Probe (NASA Science)",
-   "url": "https://science.nasa.gov/mission/galileo-jupiter-atmospheric-probe"
-  },
-  {
-   "title": "Galileo probe suggests planetary science reappraisal (NASA JPL)",
-   "url": "https://www.jpl.nasa.gov/news/galileo-probe-suggests-planetary-science-reappraisal/"
-  },
-  {
-   "title": "Jupiter facts (NASA Science)",
-   "url": "https://science.nasa.gov/jupiter/jupiter-facts/"
-  },
-  {
-   "title": "What's it like inside Jupiter? (NASA Space Place)",
-   "url": "https://spaceplace.nasa.gov/jupiter/en"
-  },
-  {
-   "title": "Jupiter, the planet with a planetary system of its own (The Planetary Society)",
-   "url": "https://www.planetary.org/explore/space-topics/outer-planets/jupiter.html"
-  },
-  {
-   "title": "How can Jupiter have no surface? (Space.com)",
-   "url": "https://www.space.com/the-universe/jupiter/how-can-jupiter-have-no-surface-a-dive-into-a-planet-so-big-it-could-swallow-1-000-earths"
-  }
- ],
- "weird-jobs-that-no-longer-exist": [
-  {
-   "title": "Remembering the 'knocker-ups' hired to wake workers with pea shooters (Atlas Obscura)",
-   "url": "https://atlasobscura.com/articles/what-did-people-use-before-alarm-clocks"
-  },
-  {
-   "title": "Frederic Tudor: the King of Ice (National Geographic)",
-   "url": "https://www.nationalgeographic.com/culture/article/frederic-tudor-king-ice"
-  },
-  {
-   "title": "Tracing the history of New England's ice trade (Boston University)",
-   "url": "https://www.bu.edu/articles/2022/tracing-the-history-of-new-england-ice-trade"
-  },
-  {
-   "title": "Bowling's history, from ancient Egypt to America (HISTORY.com)",
-   "url": "https://www.history.com/articles/bowling-history-egypt-to-america"
-  },
-  {
-   "title": "Cigar stories: the lectors of Tampa (NPR)",
-   "url": "https://www.npr.org/2005/05/14/3509006/cigar-stories"
-  },
-  {
-   "title": "When the computer wore a skirt: Langley's computers, 1935–1970 (NASA)",
-   "url": "https://www.nasa.gov/history/when-the-computer-wore-a-skirt-langleys-computers-1935-1970/"
-  },
-  {
-   "title": "Carrying the torch for London's last gas lamps (NPR)",
-   "url": "https://www.npr.org/sections/parallels/2015/01/15/377470376/carrying-the-torch-for-londons-last-gas-lamps"
-  },
-  {
-   "title": "Medicinal leeches and where to find them (Science History Institute)",
-   "url": "https://www.sciencehistory.org/stories/magazine/medicinal-leeches-and-where-to-find-them/"
-  },
-  {
-   "title": "Remembering when driverless elevators drew skepticism (NPR, via NHPR)",
-   "url": "https://www.nhpr.org/2015-07-31/remembering-when-driverless-elevators-drew-skepticism"
-  }
- ],
- "animals-that-survive-the-impossible": [
-  {
-   "title": "Tiny animals survive exposure to space (European Space Agency)",
-   "url": "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Research/Tiny_animals_survive_exposure_to_space"
-  },
-  {
-   "title": "How do frogs survive winter? (Scientific American)",
-   "url": "https://www.scientificamerican.com/article/how-do-frogs-survive-wint/"
-  },
-  {
-   "title": "Wood frogs: a biological miracle (U.S. National Park Service)",
-   "url": "https://www.nps.gov/gaar/learn/nature/wood-frog-page-2.htm"
-  },
-  {
-   "title": "Researchers find yet another reason why naked mole-rats are just weird (NPR)",
-   "url": "https://www.npr.org/sections/thetwo-way/2017/04/20/524511231/researchers-find-yet-another-reason-why-naked-mole-rats-are-just-weird"
-  },
-  {
-   "title": "Lowest body temperature recorded in a mammal (Guinness World Records)",
-   "url": "https://www.guinnessworldrecords.com/world-records/79891-lowest-body-temperature-recorded-in-a-mammal"
-  },
-  {
-   "title": "Arctic rotifers still alive after 24,000 years in a frozen state (U.S. National Science Foundation)",
-   "url": "https://www.nsf.gov/news/arctic-rotifers-still-alive-after-24000-years"
-  },
-  {
-   "title": "Cold-blooded and clear-blooded (American Museum of Natural History)",
-   "url": "https://www.amnh.org/explore/news-blogs/cold-blooded-clear-blooded"
-  },
-  {
-   "title": "Pompeii worm (MBARI)",
-   "url": "https://www.mbari.org/animal/pompeii-worm/"
-  },
-  {
-   "title": "Lungfish cocoons are alive, sort of (The Scientist)",
-   "url": "https://www.the-scientist.com/lungfish-cocoons-are-alive-sort-of-69437"
-  }
- ],
- "places-where-nature-breaks-the-rules": [
-  {
-   "title": "How an Australian lake turned bubble-gum pink (Australian Geographic)",
-   "url": "https://www.australiangeographic.com.au/?p=19041"
-  },
-  {
-   "title": "Australia's famous pink lakes are disappearing (National Geographic)",
-   "url": "https://www.nationalgeographic.com/environment/article/western-australia-pink-lakes-travel"
-  },
-  {
-   "title": "The Devil's Kettle mystery (Minnesota Department of Natural Resources)",
-   "url": "https://dnr.state.mn.us/mcvmagazine/issues/2017/mar-apr/devils-kettle-mystery.html"
-  },
-  {
-   "title": "This alkaline African lake turns animals into stone (Smithsonian Magazine)",
-   "url": "https://www.smithsonianmag.com/science-nature/this-alkaline-african-lake-turns-animals-into-stone-445359/"
-  },
-  {
-   "title": "Lake Natron: the caustic lake in Tanzania that turns animals to 'stone' (Live Science)",
-   "url": "https://www.livescience.com/planet-earth/geology/lake-natron-the-caustic-blood-red-lake-in-tanzania-that-turns-animals-to-stone"
-  },
-  {
-   "title": "The Boiling River of the Amazon (Atlas Obscura)",
-   "url": "https://www.atlasobscura.com/places/the-boiling-river-of-the-amazon"
-  },
-  {
-   "title": "What's really in Antarctica's mysterious Blood Falls (National Geographic)",
-   "url": "https://www.nationalgeographic.com/science/article/blood-falls-antarctica-explained"
-  },
-  {
-   "title": "The science of the eternal flame (National Geographic)",
-   "url": "https://www.nationalgeographic.com/science/article/science-of-eternal-flame"
-  },
-  {
-   "title": "Spotted Lake: Canada's soda lake with colorful brine pools (Live Science)",
-   "url": "https://www.livescience.com/planet-earth/spotted-lake-canadas-soda-lake-with-colorful-brine-pools-that-are-smelly-and-slimy-like-the-white-of-an-egg"
-  },
-  {
-   "title": "Highest concentration of lightning (Guinness World Records)",
-   "url": "https://www.guinnessworldrecords.com/world-records/highest-concentration-of-lightning"
-  }
- ],
- "everyday-foods-that-were-once-luxuries": [
-  {
-   "title": "Renting a pineapple (The Foundling Museum)",
-   "url": "https://foundlingmuseum.org.uk/?p=11279"
-  },
-  {
-   "title": "The super luxe history of pineapples (Mental Floss)",
-   "url": "https://www.mentalfloss.com/article/65506/super-luxe-history-pineapples-and-why-they-used-cost-8000"
-  },
-  {
-   "title": "Pepper (World History Encyclopedia)",
-   "url": "https://www.worldhistory.org/Pepper/"
-  },
-  {
-   "title": "Piper nigrum: black pepper (Oxford University Herbaria)",
-   "url": "https://herbaria.plants.ox.ac.uk/bol/plants400/Profiles/OP/Pipernigrum"
-  },
-  {
-   "title": "Did the Dutch really trade Manhattan for nutmeg? (HowStuffWorks)",
-   "url": "https://history.howstuffworks.com/history-vs-myth/nutmeg-new-netherland.htm"
-  },
-  {
-   "title": "Nutmeg: a spice with a violent history (NPR, via MPR News)",
-   "url": "https://www.mprnews.org/story/2014/12/27/npr-nutmeg-bloody-history"
-  },
-  {
-   "title": "A brief history of chocolate (Smithsonian Magazine)",
-   "url": "https://www.smithsonianmag.com/history/a-brief-history-of-chocolate-21860917/"
-  },
-  {
-   "title": "The story of sugar in 5 objects (British Museum)",
-   "url": "https://www.britishmuseum.org/blog/story-sugar-5-objects"
-  },
-  {
-   "title": "Saffron is worth its weight in gold, here's why (SBS Food)",
-   "url": "https://www.sbs.com.au/food/article/saffron-is-worth-its-weight-in-gold-heres-why/lamv19txp"
-  },
-  {
-   "title": "7 things you may not know about lobsters and their history (HISTORY.com)",
-   "url": "https://www.history.com/articles/a-taste-of-lobster-history"
-  },
-  {
-   "title": "Lobster lore (MIT Sea Grant)",
-   "url": "https://seagrant.mit.edu/wp-content/uploads/2021/06/Lobster_Lore_Print.pdf"
-  }
- ]
+  "movie-production-stories-that-sound-made-up": [
+    {
+      "title": "How Pixar's Toy Story 2 was deleted twice (The Next Web)",
+      "url": "https://thenextweb.com/media/2012/05/21/how-pixars-toy-story-2-was-deleted-twice-once-by-technology-and-again-for-its-own-good/amp/"
+    },
+    {
+      "title": "Summer of the Shark (TIME)",
+      "url": "https://content.time.com/time/subscriber/article/0,33009,913189-6,00.html"
+    },
+    {
+      "title": "How Steven Spielberg's malfunctioning sharks transformed the movie business (Mental Floss)",
+      "url": "https://www.mentalfloss.com/entertainment/movies/how-steven-spielbergs-malfunctioning-sharks-transformed-movie-business"
+    }
+  ],
+  "how-movie-sound-effects-are-made": [
+    {
+      "title": "The Story of Jack Foley (FilmSound.org)",
+      "url": "https://filmsound.org/foley/jackfoley.htm"
+    },
+    {
+      "title": "Jack Foley: Feet to the Stars (NPR)",
+      "url": "https://www.npr.org/2005/03/24/3207126/jack-foley-feet-to-the-stars"
+    },
+    {
+      "title": "Does That Scream Sound Familiar? (ABC News)",
+      "url": "https://abcnews.go.com/WN/Story?id=3728693"
+    },
+    {
+      "title": "Wilhelm scream (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Wilhelm_scream"
+    }
+  ],
+  "history-facts-that-sound-fake": [
+    {
+      "title": "Last woolly mammoths on Wrangel Island (National Geographic)",
+      "url": "https://www.nationalgeographic.com/science/article/woolly-mammoth-last-extinction-genetics"
+    },
+    {
+      "title": "The bizarre story of when Australia went to war with emus (National Geographic)",
+      "url": "https://www.nationalgeographic.com/history/article/australian-emu-war-history"
+    },
+    {
+      "title": "Did Vikings really wear horned helmets? (History.com)",
+      "url": "https://www.history.com/news/did-vikings-really-wear-horned-helmets"
+    },
+    {
+      "title": "No, the Vikings didn't wear helmets with horns (ScienceNorway)",
+      "url": "https://www.sciencenorway.no/bronze-age-viking-age/no-the-vikings-didnt-wear-helmets-with-horns/1995364"
+    }
+  ],
+  "strangest-taxes-in-history": [
+    {
+      "title": "Window tax (The National Archives, UK)",
+      "url": "https://www.nationalarchives.gov.uk/education/resources/georgian-britain-age-modernity/window-tax/"
+    },
+    {
+      "title": "The Window Tax (Lincoln Institute of Land Policy)",
+      "url": "https://www.lincolninst.edu/publications/articles/window-tax"
+    },
+    {
+      "title": "Why so many old British homes have bricked-up windows (Mental Floss)",
+      "url": "https://www.mentalfloss.com/culture/architecture/bricked-up-windows-british-homes"
+    },
+    {
+      "title": "Salt March (HISTORY.com)",
+      "url": "https://www.history.com/topics/asia/salt-march"
+    }
+  ],
+  "accidental-inventions": [
+    {
+      "title": "Discovery and Development of Penicillin (American Chemical Society)",
+      "url": "https://www.acs.org/education/whatischemistry/landmarks/flemingpenicillin.html"
+    },
+    {
+      "title": "Alexander Fleming (Science History Institute)",
+      "url": "https://www.sciencehistory.org/historical-profile/alexander-fleming"
+    },
+    {
+      "title": "A history of the microwave oven (IEEE Spectrum)",
+      "url": "https://spectrum.ieee.org/a-history-of-the-microwave-oven"
+    },
+    {
+      "title": "An idea that stuck: how a hymnal bookmark helped inspire the Post-it Note (NPR)",
+      "url": "https://www.npr.org/2014/07/26/335402996/an-idea-that-stuck-how-a-hymnal-bookmark-helped-inspire-the-post-it-note"
+    },
+    {
+      "title": "Art Fry & Spencer Silver (Lemelson-MIT)",
+      "url": "https://lemelson.mit.edu/resources/art-fry-spencer-silver"
+    }
+  ],
+  "science-facts-that-break-your-brain": [
+    {
+      "title": "Venus facts (NASA Science)",
+      "url": "https://science.nasa.gov/venus/facts"
+    },
+    {
+      "title": "Saturn facts (NASA Science)",
+      "url": "https://science.nasa.gov/saturn/facts"
+    },
+    {
+      "title": "Fact or Fiction?: Glass Is a (Supercooled) Liquid (Scientific American)",
+      "url": "https://www.scientificamerican.com/article/fact-fiction-glass-liquid/"
+    },
+    {
+      "title": "Westminster Abbey windows help shine light on glass myth (Penn State)",
+      "url": "https://www.psu.edu/news/research/story/researcher-uses-westminster-abbey-windows-shine-light-glass-myth"
+    }
+  ],
+  "everyday-science-questions": [
+    {
+      "title": "Why is the sky blue? (NASA Space Place)",
+      "url": "https://spaceplace.nasa.gov/blue-sky/"
+    },
+    {
+      "title": "Why is the sky blue? (Royal Museums Greenwich)",
+      "url": "https://www.rmg.co.uk/discover/explore/why-is-the-sky-blue"
+    },
+    {
+      "title": "Cracking your knuckles: what really happens inside your joints? (University of Alberta via ScienceDaily)",
+      "url": "https://sciencedaily.com/releases/2015/04/150415155320.htm"
+    },
+    {
+      "title": "Real-Time Visualization of Joint Cavitation (PLOS ONE, 2015)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4398549"
+    },
+    {
+      "title": "Why does ice float? (Live Science)",
+      "url": "https://www.livescience.com/chemistry/why-does-ice-float"
+    }
+  ],
+  "mind-blowing-space-facts": [
+    {
+      "title": "Saturn facts (NASA Science)",
+      "url": "https://science.nasa.gov/saturn/facts"
+    },
+    {
+      "title": "Yale study reveals there are 3 trillion trees on Earth (Yale School of the Environment)",
+      "url": "https://environment.yale.edu/news/article/Yale-study-reveals-there-are-3-trillion-trees-on-earth"
+    },
+    {
+      "title": "Voyager 1 (NASA Jet Propulsion Laboratory)",
+      "url": "https://www.jpl.nasa.gov/missions/voyager-1/"
+    }
+  ],
+  "geography-facts-that-mess-with-your-map": [
+    {
+      "title": "Country with the most time zones (Guinness World Records)",
+      "url": "https://www.guinnessworldrecords.com/world-records/584626-country-with-the-most-time-zones"
+    },
+    {
+      "title": "Lake Baikal (UNESCO World Heritage Centre)",
+      "url": "https://whc.unesco.org/en/list/0754/"
+    },
+    {
+      "title": "Where is Point Nemo? (NOAA National Ocean Service)",
+      "url": "https://oceanservice.noaa.gov/facts/nemo.html"
+    }
+  ],
+  "worlds-most-unusual-borders": [
+    {
+      "title": "The island between Spain and France that swaps countries every six months (idealista)",
+      "url": "https://www.idealista.com/en/news/lifestyle-in-spain/2025/05/21/843905-the-island-between-spain-and-france-that-changes-countries-every-six-months"
+    },
+    {
+      "title": "Pheasant Island (Atlas Obscura)",
+      "url": "https://assets.atlasobscura.com/places/pheasant-island"
+    },
+    {
+      "title": "Baarle-Hertog: a Belgian village with a complicated border (Expatica)",
+      "url": "https://www.expatica.com/be/out-and-about/excursions/a-belgian-village-cut-in-half-443078"
+    },
+    {
+      "title": "Bir Tawil (Wikivoyage)",
+      "url": "https://en.wikivoyage.org/wiki/Bir_Tawil"
+    }
+  ],
+  "animal-facts-that-sound-made-up": [
+    {
+      "title": "Scientists get to the bottom of wombat cubed poo mystery (University of Tasmania)",
+      "url": "https://www.utas.edu.au/about/news-and-stories/articles/2021/1109-scientists-get-to-the-bottom-of-wombat-cubed-poo-mystery"
+    },
+    {
+      "title": "Crows react to threats in human-like way (University of Washington)",
+      "url": "https://www.washington.edu/news/2012/09/10/crows-react-to-threats-in-human-like-way/"
+    },
+    {
+      "title": "Ten wild facts about octopuses (Smithsonian Magazine)",
+      "url": "https://www.smithsonianmag.com/science-nature/ten-wild-facts-about-octopuses-they-have-three-hearts-big-brains-and-blue-blood-7625828/"
+    },
+    {
+      "title": "Tiny animals survive exposure to space (European Space Agency)",
+      "url": "https://www.esa.int/Our_Activities/Human_and_Robotic_Exploration/Research/Tiny_animals_survive_exposure_to_space"
+    }
+  ],
+  "smartest-animals-on-the-planet": [
+    {
+      "title": "Crows can distinguish faces in a crowd (National Wildlife Federation)",
+      "url": "https://nwf.org/Magazines/National-Wildlife/2013/DecJan/Animals/Crows-Recognizing-Faces"
+    },
+    {
+      "title": "Jane Goodall observes a chimpanzee making and using tools (HISTORY.com)",
+      "url": "https://www.history.com/this-day-in-history/jane-goodall-observes-a-chimpanzee-making-and-using-tools"
+    },
+    {
+      "title": "Border collie comprehends over 1,000 object names (ScienceDaily)",
+      "url": "https://www.sciencedaily.com/releases/2011/01/110106144252.htm"
+    },
+    {
+      "title": "How Irene Pepperberg revolutionized our understanding of bird intelligence (Audubon)",
+      "url": "https://www.audubon.org/magazine/how-irene-pepperberg-revolutionized-our-understanding-of-bird-intelligence"
+    }
+  ],
+  "deep-sea-creatures": [
+    {
+      "title": "Eye lens radiocarbon reveals centuries of longevity in the Greenland shark (Science, 2016)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27516602/"
+    },
+    {
+      "title": "Researchers solve mystery of deep-sea fish with tubular eyes and transparent head (MBARI)",
+      "url": "https://www.mbari.org/news/news_releases/2009/barreleye/barreleye.html"
+    },
+    {
+      "title": "New study shows that three quarters of deep-sea animals make their own light (MBARI via EurekAlert!)",
+      "url": "https://www.eurekalert.org/news-releases/492909"
+    },
+    {
+      "title": "Giant squid caught live on screen (Smithsonian Ocean)",
+      "url": "https://ocean.si.edu/ocean-life/invertebrates/giant-squid-caught-live-screen"
+    }
+  ],
+  "animals-that-almost-live-forever": [
+    {
+      "title": "Eye lens radiocarbon reveals centuries of longevity in the Greenland shark (Science, 2016)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27516602/"
+    },
+    {
+      "title": "The Immortal Jellyfish (American Museum of Natural History)",
+      "url": "https://www.amnh.org/explore/news-blogs/research-posts/the-immortal-jellyfish"
+    },
+    {
+      "title": "Oldest animal ever (Guinness World Records)",
+      "url": "https://www.guinnessworldrecords.com/world-records/86633-longest-lived-animal"
+    },
+    {
+      "title": "Naked mole-rat mortality rates defy Gompertzian laws by not increasing with age (eLife, 2018)",
+      "url": "https://elifesciences.org/articles/31157"
+    }
+  ],
+  "food-facts-that-change-how-you-eat": [
+    {
+      "title": "Why are bananas berries but strawberries aren't? (Live Science)",
+      "url": "https://www.livescience.com/57477-why-are-bananas-considered-berries.html"
+    },
+    {
+      "title": "The science behind honey's eternal shelf life (Smithsonian Magazine)",
+      "url": "https://www.smithsonianmag.com/science-nature/the-science-behind-honeys-eternal-shelf-life-1218690/"
+    },
+    {
+      "title": "Tomatoes as medicine (JSTOR Daily)",
+      "url": "https://daily.jstor.org/tomatoes-as-medicine"
+    }
+  ],
+  "where-popular-foods-really-come-from": [
+    {
+      "title": "The surprising origins of fortune cookies (HISTORY.com)",
+      "url": "https://www.history.com/articles/fortune-cookies-invented-chinese-japanese"
+    },
+    {
+      "title": "Cracking open the history of fortune cookies (Smithsonian Magazine)",
+      "url": "https://www.smithsonianmag.com/arts-culture/cracking-open-the-history-of-fortune-cookies-28538557/"
+    },
+    {
+      "title": "Sixteenth-century tomatoes in Europe (PeerJ, 2022)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8772448"
+    },
+    {
+      "title": "Facts and figures about the potato (International Potato Center)",
+      "url": "https://cipotato.org/wp-content/uploads/2017/04/Facts-and-Figures-Potato-Eng-2017.pdf"
+    },
+    {
+      "title": "Celebrating not-so-German chocolate cake (NPR)",
+      "url": "https://www.npr.org/2007/06/23/11331541/celebrating-not-so-german-chocolate-cake"
+    }
+  ],
+  "anime-facts-that-sound-fake": [
+    {
+      "title": "The banned Pokémon episode that gave children seizures (Kotaku)",
+      "url": "https://kotaku.com/the-banned-pokemon-episode-that-gave-children-seizures-5757570"
+    },
+    {
+      "title": "First anime film to win an Oscar (Guinness World Records)",
+      "url": "https://www.guinnessworldrecords.com/world-records/first-anime-film-to-win-an-oscar"
+    },
+    {
+      "title": "Studio Ghibli: a desert wind (nippon.com)",
+      "url": "https://nippon.com/en/articles/-/56015"
+    }
+  ],
+  "why-anime-takes-so-long": [
+    {
+      "title": "Japan's animation industry failing to cultivate next generation of talent (nippon.com)",
+      "url": "https://nippon.com/en/currents/d00337"
+    },
+    {
+      "title": "In-between animators share stories of low wages (Anime News Network)",
+      "url": "https://www.animenewsnetwork.com/interest/2020-06-17/in-between-animators-share-stories-of-low-wages-poor-conditions-with-dogaman-hell-hashtag/.160697"
+    },
+    {
+      "title": "New survey shows Japan's animation workers are overworked and underpaid (Cartoon Brew)",
+      "url": "https://www.cartoonbrew.com/anime/new-survey-shows-japans-animation-workers-are-overworked-underpaid-and-face-regular-harassment-239390.html"
+    }
+  ],
+  "where-to-watch-anime-legally": [
+    {
+      "title": "Muse India brings The World Is Dancing anime to YouTube (Outlook Respawn)",
+      "url": "https://respawn.outlookindia.com/pop-culture/pop-culture-news/muse-india-brings-the-world-is-dancing-anime-to-youtube"
+    },
+    {
+      "title": "Attack on Titan series now streaming free on YouTube via Muse Asia (Outlook Respawn)",
+      "url": "https://respawn.outlookindia.com/pop-culture/pop-culture-news/attack-on-titan-series-now-streaming-free-on-youtube-via-muse-asia"
+    },
+    {
+      "title": "Crunchyroll reaches 21 million subscribers (Anime News Network)",
+      "url": "https://www.animenewsnetwork.com/press-release/2026-05-08/crunchyroll-reaches-21-million-subscribers/.237189"
+    },
+    {
+      "title": "Ani-One (Medialink Group)",
+      "url": "https://www.medialink.com.hk/en/Anione.aspx"
+    }
+  ],
+  "voice-actors-behind-famous-cartoons": [
+    {
+      "title": "Wayne Allwine (D23, Disney Legends)",
+      "url": "https://d23.com/wayne-allwine/"
+    },
+    {
+      "title": "The voice of Mickey Mouse, Wayne Allwine, dead at 62 (NPR)",
+      "url": "https://www.npr.org/sections/thetwo-way/2009/05/voice_of_mickey_mouse_dead_at.html"
+    },
+    {
+      "title": "Shrek co-director on the Chris Farley version (SYFY)",
+      "url": "https://www.syfy.com/index%2ephp/syfy-wire/shrek-filmmakers-look-back-on-chris-farley-version-of-dreamworks-film"
+    }
+  ],
+  "history-of-movie-popcorn": [
+    {
+      "title": "Why do we eat popcorn at the movies? (Smithsonian Magazine)",
+      "url": "https://www.smithsonianmag.com/arts-culture/why-do-we-eat-popcorn-at-the-movies-475063/"
+    },
+    {
+      "title": "Why do we eat popcorn at the movies? (PBS)",
+      "url": "https://www.pbs.org/video/why-do-we-eat-popcorn-at-the-movies-cdhs3x"
+    }
+  ],
+  "famous-quotes-nobody-said": [
+    {
+      "title": "Quote origin: Insanity is doing the same thing over and over (Quote Investigator)",
+      "url": "https://quoteinvestigator.com/2017/03/23/same/"
+    },
+    {
+      "title": "Here are 6 things Albert Einstein never said (HISTORY.com)",
+      "url": "https://www.history.com/news/here-are-6-things-albert-einstein-never-said"
+    },
+    {
+      "title": "Did Marie-Antoinette really say 'Let them eat cake'? (HISTORY.com)",
+      "url": "https://history.com/news/did-marie-antoinette-really-say-let-them-eat-cake"
+    }
+  ],
+  "weird-things-your-body-does": [
+    {
+      "title": "Get a grip: why we get wrinkly fingers and toes (Newcastle University)",
+      "url": "https://www.ncl.ac.uk/press/articles/archive/2013/01/getagrip-whywegetwrinklyfingersandtoes.html"
+    },
+    {
+      "title": "Science gets a grip on wrinkly fingers (Nature)",
+      "url": "https://www.nature.com/articles/nature.2013.12175"
+    },
+    {
+      "title": "Why does bright light cause some people to sneeze? (Scientific American)",
+      "url": "https://www.scientificamerican.com/article/why-does-bright-light-cau/"
+    }
+  ],
+  "countries-that-changed-their-names": [
+    {
+      "title": "Turkey will now be known as Türkiye, at least at the U.N. (NPR)",
+      "url": "https://www.npr.org/2022/06/02/1102596510/turkey-changes-name-turkiye-united-nations"
+    },
+    {
+      "title": "Turkey's name changed to Türkiye (United Nations in Türkiye)",
+      "url": "https://turkiye.un.org/en/node/184798"
+    },
+    {
+      "title": "8 countries that changed their names and why (HowStuffWorks)",
+      "url": "https://history.howstuffworks.com/world-history/countries-changed-names.htm"
+    }
+  ],
+  "most-extreme-places-on-earth": [
+    {
+      "title": "Highest temperature: 56.7°C (WMO Archive of Weather and Climate Extremes)",
+      "url": "https://wmo.int/es/asu-map?map=Temp_001"
+    },
+    {
+      "title": "Lowest temperature: -89.2°C (WMO Archive of Weather and Climate Extremes)",
+      "url": "https://wmo.int/asu-map?map=Temp_020"
+    }
+  ],
+  "science-of-spicy-food": [
+    {
+      "title": "Pepper X dethrones Carolina Reaper as world's hottest chilli pepper (Guinness World Records)",
+      "url": "https://guinnessworldrecords.com/news/2023/10/pepper-x-dethrones-carolina-reaper-as-worlds-hottest-chilli-pepper-759706"
+    },
+    {
+      "title": "The Nobel Prize in Physiology or Medicine 2021, press release (NobelPrize.org)",
+      "url": "https://nobelprize.org/prizes/medicine/2021/press-release"
+    },
+    {
+      "title": "David Julius wins Nobel Prize for work on pain sensation (UCSF)",
+      "url": "https://www.ucsf.edu/news/2021/09/421481/david-julius-wins-nobel-prize-work-pain-sensation"
+    }
+  ],
+  "foods-named-after-real-people": [
+    {
+      "title": "The International Day of the Nacho would not be possible without this man (TIME)",
+      "url": "https://time.com/4534655/international-day-of-the-nacho-history"
+    },
+    {
+      "title": "Maria Ann Smith (1799–1870), Australian Dictionary of Biography",
+      "url": "https://adb.anu.edu.au/biography/smith-maria-ann-13199"
+    },
+    {
+      "title": "Celebrating not-so-German chocolate cake (NPR)",
+      "url": "https://www.npr.org/2007/06/23/11331541/celebrating-not-so-german-chocolate-cake"
+    }
+  ],
+  "what-space-does-to-your-body": [
+    {
+      "title": "NASA's landmark Twins Study reveals resilience of human body in space (NASA)",
+      "url": "https://www.nasa.gov/news-release/nasas-landmark-twins-study-reveals-resilience-of-human-body-in-space/"
+    },
+    {
+      "title": "Astronauts' spines under scrutiny (NASA)",
+      "url": "https://www.nasa.gov/humans-in-space/astronauts-spines-under-scrutiny/"
+    },
+    {
+      "title": "Strange but true: astronauts get taller in space (Scientific American)",
+      "url": "https://scientificamerican.com/article/astronauts-get-taller-in-space"
+    }
+  ],
+  "black-holes-explained-simply": [
+    {
+      "title": "Astronomers reveal first image of the black hole at the heart of our galaxy (Event Horizon Telescope)",
+      "url": "https://eventhorizontelescope.org/blog/astronomers-reveal-first-image-black-hole-heart-our-galaxy"
+    },
+    {
+      "title": "LIGO detected gravitational waves from black holes (Caltech)",
+      "url": "https://www.ligo.caltech.edu/detection"
+    },
+    {
+      "title": "Gravitational waves detected 100 years after Einstein's prediction (NASA JPL)",
+      "url": "https://www.jpl.nasa.gov/news/gravitational-waves-detected-100-years-after-einsteins-prediction/"
+    }
+  ],
+  "strange-things-astronauts-did-in-space": [
+    {
+      "title": "When astronaut Alan Shepard hit the golf shot heard 'round the world (Smithsonian Magazine)",
+      "url": "https://www.smithsonianmag.com/smithsonian-institution/when-astronaut-alan-shepard-hit-golf-shot-heard-round-world-180976903/"
+    },
+    {
+      "title": "Contraband corned beef and the Gemini III mission (NASA)",
+      "url": "https://www.nasa.gov/image-article/contraband-corned-beef-gemini-iii-mission"
+    },
+    {
+      "title": "'Earthrise' by NASA astronaut Bill Anders (NASA)",
+      "url": "https://www.nasa.gov/image-article/earthrise-by-nasa-astronaut-bill-anders/"
+    },
+    {
+      "title": "Astronaut Chris Hadfield covers David Bowie's 'Space Oddity' in space (Scientific American)",
+      "url": "https://www.scientificamerican.com/blog/observations/astronaut-chris-hadfield-covers-david-bowie-s-space-oddity-in-space-video/"
+    }
+  ],
+  "science-myths-you-still-believe": [
+    {
+      "title": "Do we really use only 10 percent of our brains? (Scientific American)",
+      "url": "https://www.scientificamerican.com/article/do-we-really-use-only-10/"
+    },
+    {
+      "title": "Lightning myths and facts (U.S. National Weather Service)",
+      "url": "https://www.weather.gov/safety/lightning-myths"
+    },
+    {
+      "title": "China's wall less great in view from space (NASA, PDF)",
+      "url": "https://www.nasa.gov/wp-content/uploads/static/history/PDFs/great_wall_less_great_from_space.pdf"
+    }
+  ],
+  "anime-character-ages-that-surprise": [
+    {
+      "title": "Pokémon anime says goodbye to Ash Ketchum (Yahoo / Variety)",
+      "url": "https://uk.news.yahoo.com/pok-mon-anime-says-goodbye-154649048.html"
+    },
+    {
+      "title": "Google.co.jp homepage celebrates Doraemon's birthday (Anime News Network)",
+      "url": "https://animenewsnetwork.com/news/2009-09-03/google.co.jp-homepage-celebrates-doraemon-birthday"
+    }
+  ],
+  "what-would-happen-if-you-fell-into-jupiter": [
+    {
+      "title": "Galileo Jupiter Atmospheric Probe (NASA Science)",
+      "url": "https://science.nasa.gov/mission/galileo-jupiter-atmospheric-probe"
+    },
+    {
+      "title": "Galileo probe suggests planetary science reappraisal (NASA JPL)",
+      "url": "https://www.jpl.nasa.gov/news/galileo-probe-suggests-planetary-science-reappraisal/"
+    },
+    {
+      "title": "Jupiter facts (NASA Science)",
+      "url": "https://science.nasa.gov/jupiter/jupiter-facts/"
+    },
+    {
+      "title": "What's it like inside Jupiter? (NASA Space Place)",
+      "url": "https://spaceplace.nasa.gov/jupiter/en"
+    },
+    {
+      "title": "Jupiter, the planet with a planetary system of its own (The Planetary Society)",
+      "url": "https://www.planetary.org/explore/space-topics/outer-planets/jupiter.html"
+    },
+    {
+      "title": "How can Jupiter have no surface? (Space.com)",
+      "url": "https://www.space.com/the-universe/jupiter/how-can-jupiter-have-no-surface-a-dive-into-a-planet-so-big-it-could-swallow-1-000-earths"
+    }
+  ],
+  "weird-jobs-that-no-longer-exist": [
+    {
+      "title": "Remembering the 'knocker-ups' hired to wake workers with pea shooters (Atlas Obscura)",
+      "url": "https://atlasobscura.com/articles/what-did-people-use-before-alarm-clocks"
+    },
+    {
+      "title": "Frederic Tudor: the King of Ice (National Geographic)",
+      "url": "https://www.nationalgeographic.com/culture/article/frederic-tudor-king-ice"
+    },
+    {
+      "title": "Tracing the history of New England's ice trade (Boston University)",
+      "url": "https://www.bu.edu/articles/2022/tracing-the-history-of-new-england-ice-trade"
+    },
+    {
+      "title": "Bowling's history, from ancient Egypt to America (HISTORY.com)",
+      "url": "https://www.history.com/articles/bowling-history-egypt-to-america"
+    },
+    {
+      "title": "Cigar stories: the lectors of Tampa (NPR)",
+      "url": "https://www.npr.org/2005/05/14/3509006/cigar-stories"
+    },
+    {
+      "title": "When the computer wore a skirt: Langley's computers, 1935–1970 (NASA)",
+      "url": "https://www.nasa.gov/history/when-the-computer-wore-a-skirt-langleys-computers-1935-1970/"
+    },
+    {
+      "title": "Carrying the torch for London's last gas lamps (NPR)",
+      "url": "https://www.npr.org/sections/parallels/2015/01/15/377470376/carrying-the-torch-for-londons-last-gas-lamps"
+    },
+    {
+      "title": "Medicinal leeches and where to find them (Science History Institute)",
+      "url": "https://www.sciencehistory.org/stories/magazine/medicinal-leeches-and-where-to-find-them/"
+    },
+    {
+      "title": "Remembering when driverless elevators drew skepticism (NPR, via NHPR)",
+      "url": "https://www.nhpr.org/2015-07-31/remembering-when-driverless-elevators-drew-skepticism"
+    }
+  ],
+  "animals-that-survive-the-impossible": [
+    {
+      "title": "Tiny animals survive exposure to space (European Space Agency)",
+      "url": "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Research/Tiny_animals_survive_exposure_to_space"
+    },
+    {
+      "title": "How do frogs survive winter? (Scientific American)",
+      "url": "https://www.scientificamerican.com/article/how-do-frogs-survive-wint/"
+    },
+    {
+      "title": "Wood frogs: a biological miracle (U.S. National Park Service)",
+      "url": "https://www.nps.gov/gaar/learn/nature/wood-frog-page-2.htm"
+    },
+    {
+      "title": "Researchers find yet another reason why naked mole-rats are just weird (NPR)",
+      "url": "https://www.npr.org/sections/thetwo-way/2017/04/20/524511231/researchers-find-yet-another-reason-why-naked-mole-rats-are-just-weird"
+    },
+    {
+      "title": "Lowest body temperature recorded in a mammal (Guinness World Records)",
+      "url": "https://www.guinnessworldrecords.com/world-records/79891-lowest-body-temperature-recorded-in-a-mammal"
+    },
+    {
+      "title": "Arctic rotifers still alive after 24,000 years in a frozen state (U.S. National Science Foundation)",
+      "url": "https://www.nsf.gov/news/arctic-rotifers-still-alive-after-24000-years"
+    },
+    {
+      "title": "Cold-blooded and clear-blooded (American Museum of Natural History)",
+      "url": "https://www.amnh.org/explore/news-blogs/cold-blooded-clear-blooded"
+    },
+    {
+      "title": "Pompeii worm (MBARI)",
+      "url": "https://www.mbari.org/animal/pompeii-worm/"
+    },
+    {
+      "title": "Lungfish cocoons are alive, sort of (The Scientist)",
+      "url": "https://www.the-scientist.com/lungfish-cocoons-are-alive-sort-of-69437"
+    }
+  ],
+  "places-where-nature-breaks-the-rules": [
+    {
+      "title": "How an Australian lake turned bubble-gum pink (Australian Geographic)",
+      "url": "https://www.australiangeographic.com.au/?p=19041"
+    },
+    {
+      "title": "Australia's famous pink lakes are disappearing (National Geographic)",
+      "url": "https://www.nationalgeographic.com/environment/article/western-australia-pink-lakes-travel"
+    },
+    {
+      "title": "The Devil's Kettle mystery (Minnesota Department of Natural Resources)",
+      "url": "https://dnr.state.mn.us/mcvmagazine/issues/2017/mar-apr/devils-kettle-mystery.html"
+    },
+    {
+      "title": "This alkaline African lake turns animals into stone (Smithsonian Magazine)",
+      "url": "https://www.smithsonianmag.com/science-nature/this-alkaline-african-lake-turns-animals-into-stone-445359/"
+    },
+    {
+      "title": "Lake Natron: the caustic lake in Tanzania that turns animals to 'stone' (Live Science)",
+      "url": "https://www.livescience.com/planet-earth/geology/lake-natron-the-caustic-blood-red-lake-in-tanzania-that-turns-animals-to-stone"
+    },
+    {
+      "title": "The Boiling River of the Amazon (Atlas Obscura)",
+      "url": "https://www.atlasobscura.com/places/the-boiling-river-of-the-amazon"
+    },
+    {
+      "title": "What's really in Antarctica's mysterious Blood Falls (National Geographic)",
+      "url": "https://www.nationalgeographic.com/science/article/blood-falls-antarctica-explained"
+    },
+    {
+      "title": "The science of the eternal flame (National Geographic)",
+      "url": "https://www.nationalgeographic.com/science/article/science-of-eternal-flame"
+    },
+    {
+      "title": "Spotted Lake: Canada's soda lake with colorful brine pools (Live Science)",
+      "url": "https://www.livescience.com/planet-earth/spotted-lake-canadas-soda-lake-with-colorful-brine-pools-that-are-smelly-and-slimy-like-the-white-of-an-egg"
+    },
+    {
+      "title": "Highest concentration of lightning (Guinness World Records)",
+      "url": "https://www.guinnessworldrecords.com/world-records/highest-concentration-of-lightning"
+    }
+  ],
+  "everyday-foods-that-were-once-luxuries": [
+    {
+      "title": "Renting a pineapple (The Foundling Museum)",
+      "url": "https://foundlingmuseum.org.uk/?p=11279"
+    },
+    {
+      "title": "The super luxe history of pineapples (Mental Floss)",
+      "url": "https://www.mentalfloss.com/article/65506/super-luxe-history-pineapples-and-why-they-used-cost-8000"
+    },
+    {
+      "title": "Pepper (World History Encyclopedia)",
+      "url": "https://www.worldhistory.org/Pepper/"
+    },
+    {
+      "title": "Piper nigrum: black pepper (Oxford University Herbaria)",
+      "url": "https://herbaria.plants.ox.ac.uk/bol/plants400/Profiles/OP/Pipernigrum"
+    },
+    {
+      "title": "Did the Dutch really trade Manhattan for nutmeg? (HowStuffWorks)",
+      "url": "https://history.howstuffworks.com/history-vs-myth/nutmeg-new-netherland.htm"
+    },
+    {
+      "title": "Nutmeg: a spice with a violent history (NPR, via MPR News)",
+      "url": "https://www.mprnews.org/story/2014/12/27/npr-nutmeg-bloody-history"
+    },
+    {
+      "title": "A brief history of chocolate (Smithsonian Magazine)",
+      "url": "https://www.smithsonianmag.com/history/a-brief-history-of-chocolate-21860917/"
+    },
+    {
+      "title": "The story of sugar in 5 objects (British Museum)",
+      "url": "https://www.britishmuseum.org/blog/story-sugar-5-objects"
+    },
+    {
+      "title": "Saffron is worth its weight in gold, here's why (SBS Food)",
+      "url": "https://www.sbs.com.au/food/article/saffron-is-worth-its-weight-in-gold-heres-why/lamv19txp"
+    },
+    {
+      "title": "7 things you may not know about lobsters and their history (HISTORY.com)",
+      "url": "https://www.history.com/articles/a-taste-of-lobster-history"
+    },
+    {
+      "title": "Lobster lore (MIT Sea Grant)",
+      "url": "https://seagrant.mit.edu/wp-content/uploads/2021/06/Lobster_Lore_Print.pdf"
+    }
+  ],
+  "movie-accidents-that-made-the-final-cut": [
+    {
+      "title": "Moviefone: The Lord of the Rings: The Two Towers movie trivia",
+      "url": "https://moviefone.com/news/lord-of-the-rings-the-two-towers-movie-trivia"
+    },
+    {
+      "title": "CinemaBlend: Django Unchained features some of Leonardo DiCaprio's real blood",
+      "url": "https://cinemablend.com/new/Django-Unchained-Features-Some-Leonardo-DiCaprio-Real-Blood-34804.html"
+    },
+    {
+      "title": "Mental Floss: The origin of the 'bigger boat' line in Jaws",
+      "url": "https://www.mentalfloss.com/entertainment/movies/youre-gonna-need-bigger-boat-jaws-line-origin"
+    },
+    {
+      "title": "ET Online: Why Harrison Ford pitched the gun vs. sword scene in Raiders",
+      "url": "https://www.etonline.com/indiana-jones-why-harrison-ford-pitched-raiders-of-the-lost-arks-famous-gun-vs-sword-scene"
+    },
+    {
+      "title": "CBC Radio: Which stormtrooper bonked his head on a door?",
+      "url": "https://www.cbc.ca/radio/day6/trump-s-odds-for-re-election-house-hippos-are-back-empire-strikes-door-bahamas-tourism-after-dorian-more-1.5306553/which-stormtrooper-bonked-his-head-on-a-door-investigating-a-star-wars-mystery-1.5306560"
+    },
+    {
+      "title": "CBS News: The coffee cup in Game of Thrones",
+      "url": "https://www.cbsnews.com/news/game-of-thrones-starbucks-cup-coffee-daenerys-targaryen-scene"
+    }
+  ],
+  "everyday-things-that-are-radioactive": [
+    {
+      "title": "US EPA: Natural radioactivity in food",
+      "url": "https://epa.gov/radtown/natural-radioactivity-food"
+    },
+    {
+      "title": "US EPA: Americium in ionization smoke detectors",
+      "url": "https://www.epa.gov/radtown/americium-ionization-smoke-detectors"
+    },
+    {
+      "title": "US NRC: Smoke detectors fact sheet",
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/fact-sheets/smoke-detectors.html"
+    },
+    {
+      "title": "ORAU Health Physics Museum: Fiestaware",
+      "url": "https://orau.org/health-physics-museum/collection/consumer/ceramics/fiestaware.html"
+    },
+    {
+      "title": "CDC: Radiation and air travel",
+      "url": "https://www.cdc.gov/radiation-health/data-research/facts-stats/air-travel.html"
+    },
+    {
+      "title": "US EPA: Granite countertops and radiation",
+      "url": "https://www.epa.gov/radiation/granite-countertops-and-radiation"
+    },
+    {
+      "title": "Health Physics Society: Radioactivity in our bodies",
+      "url": "https://hps.org/ate_faq/faqradbods/"
+    },
+    {
+      "title": "US NRC: Doses in our daily lives",
+      "url": "https://www.nrc.gov/about-nrc/radiation/around-us/doses-daily-lives"
+    }
+  ],
+  "real-places-that-inspired-famous-anime": [
+    {
+      "title": "Anime News Network: Your Name setting becomes latest anime pilgrimage site",
+      "url": "https://www.animenewsnetwork.com/interest/2016-10-04/your-name-setting-becomes-latest-anime-pilgrimage-site/.107166"
+    },
+    {
+      "title": "Government of Japan: Hida and Your Name tourism",
+      "url": "https://www.gov-online.go.jp/eng/publicity/book/hlj/html/201702/201702_08_en.html"
+    },
+    {
+      "title": "Anime News Network: Lucky Star shrine draws 470,000 during New Year",
+      "url": "https://www.animenewsnetwork.com/interest/2013-01-14/lucky-star-shrine-draws-470000-during-new-year"
+    },
+    {
+      "title": "Anime News Network: Lucky Star's impact on shrine's town",
+      "url": "https://www.animenewsnetwork.com/news/2010-01-24/lucky-star-impact-on-shrine-town/1-billion+yen"
+    },
+    {
+      "title": "The Star: City eases tourist surge at Slam Dunk hotspot",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2025/09/15/city-eases-tourist-surge-at-slam-dunk-hotspot"
+    },
+    {
+      "title": "Government of Japan: Toyosato Elementary School and K-On!",
+      "url": "https://gov-online.go.jp/eng/publicity/book/hlj/html/201606/201606_05_en.html"
+    },
+    {
+      "title": "National Geographic: Exploring Taiwan's 'Spirited Away' city",
+      "url": "https://www.nationalgeographic.com/travel/article/exploring-the-magic-of-taiwans-spirited-away-city"
+    },
+    {
+      "title": "Anime News Network: Anime Tourism Association's pilgrimage sites list",
+      "url": "https://www.animenewsnetwork.com/interest/2019-10-31/anime-tourism-association-announces-noteworthy-pilgrimage-sites-for-2020/.152743"
+    }
+  ]
 }

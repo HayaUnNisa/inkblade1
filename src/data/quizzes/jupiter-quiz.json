@@ -1,0 +1,125 @@
+{
+  "title": "Jupiter: The Giant Planet Quiz",
+  "category": "space",
+  "description": "No surface, a liquid hydrogen ocean and a probe that lasted under an hour. Ten questions about the biggest planet in our solar system.",
+  "date": "2026-12-26",
+  "intro": [
+    "Jupiter is the giant of our solar system. It's so big that roughly 1,000 Earths could fit inside it, and it's more massive than all the other planets combined. But size is only the start of what makes it strange.",
+    "Unlike Earth, Jupiter has no solid ground to stand on. It's a gas giant, made mostly of hydrogen and helium, and the deeper you go, the hotter and denser it gets. Its gas slowly turns into a vast ocean of liquid hydrogen, and deeper still, into a bizarre form of hydrogen that behaves like a metal. That metallic hydrogen helps create Jupiter's enormous magnetic field.",
+    "Only one spacecraft has ever been sent into Jupiter's atmosphere on purpose to study it: the Galileo probe, in 1995. It survived for less than an hour before the heat and pressure destroyed it, but the data it sent back surprised scientists. Later, NASA's Juno spacecraft began studying the planet from orbit, revealing that Jupiter's core may be very different from what anyone expected.",
+    "Jupiter also spins faster than any other planet, completing a full day in about 10 hours. Its winds can blow at more than 640 km/h, and its gravity is more than twice as strong as Earth's.",
+    "Ready to test what you know? These ten questions cover Jupiter's size, structure, weather and the brave spacecraft that went to study it. If any answer surprises you, our article on what would happen if you fell into Jupiter explains it all in more detail. Good luck!"
+  ],
+  "questions": [
+    {
+      "q": "Roughly how many Earths could fit inside Jupiter?",
+      "options": [
+        "About 10",
+        "About 100",
+        "About 1,000",
+        "About 1 million"
+      ],
+      "answer": 2,
+      "explain": "Jupiter is so large that about 1,000 Earths could fit inside it. Even so, it's far less dense than Earth, because it's made mostly of hydrogen and helium."
+    },
+    {
+      "q": "What would you land on if you tried to stand on Jupiter?",
+      "options": [
+        "Solid rock",
+        "Ice",
+        "Nothing: it has no solid surface",
+        "A shallow ocean of water"
+      ],
+      "answer": 2,
+      "explain": "Jupiter is a gas giant with no solid surface. Its gas gets thicker and hotter the deeper you go, gradually turning into liquid, so there's nowhere to land."
+    },
+    {
+      "q": "Jupiter's gravity is about 2.4 times Earth's. How heavy would a 60 kg person feel there?",
+      "options": [
+        "About 60 kg",
+        "About 90 kg",
+        "About 144 kg",
+        "About 600 kg"
+      ],
+      "answer": 2,
+      "explain": "Multiply 60 kg by 2.4 and you get about 144 kg. Measured at the top of its clouds, Jupiter's gravity is about 2.4 times stronger than Earth's."
+    },
+    {
+      "q": "In what year did the Galileo probe plunge into Jupiter's atmosphere?",
+      "options": [
+        "1979",
+        "1995",
+        "2003",
+        "2016"
+      ],
+      "answer": 1,
+      "explain": "The Galileo probe entered Jupiter's atmosphere on 7 December 1995, travelling at about 170,000 km/h. It's still the only probe ever sent directly into the planet."
+    },
+    {
+      "q": "Roughly how long did the Galileo probe keep sending data before it was destroyed?",
+      "options": [
+        "About 5 seconds",
+        "About 58 minutes",
+        "About 3 days",
+        "About 2 years"
+      ],
+      "answer": 1,
+      "explain": "The probe sent data for about 58 minutes as it descended. Eventually the rising heat and pressure overwhelmed it, and contact was lost."
+    },
+    {
+      "q": "Jupiter is thought to have the largest ocean in the solar system. What is it made of?",
+      "options": [
+        "Liquid water",
+        "Liquid methane",
+        "Liquid hydrogen",
+        "Molten iron"
+      ],
+      "answer": 2,
+      "explain": "Deep inside Jupiter, the pressure is so great that hydrogen gas turns into liquid, forming a vast ocean of liquid hydrogen with no clear surface."
+    },
+    {
+      "q": "What unusual material deep inside Jupiter helps create its powerful magnetic field?",
+      "options": [
+        "Liquid gold",
+        "Metallic hydrogen",
+        "Frozen oxygen",
+        "Diamond rain"
+      ],
+      "answer": 1,
+      "explain": "Under extreme pressure, hydrogen behaves like a metal and can carry electric currents. Scientists believe this metallic hydrogen layer generates Jupiter's magnetic field."
+    },
+    {
+      "q": "About how long is a day on Jupiter?",
+      "options": [
+        "About 10 hours",
+        "About 24 hours",
+        "About 4 days",
+        "About 12 years"
+      ],
+      "answer": 0,
+      "explain": "Jupiter spins once roughly every 10 hours, making its day the shortest of any planet in the solar system. (It takes about 12 years to orbit the Sun.)"
+    },
+    {
+      "q": "Why was the Galileo orbiter deliberately crashed into Jupiter in 2003?",
+      "options": [
+        "To get one final photo of the surface",
+        "To protect the moon Europa from possible contamination",
+        "Because it collided with an asteroid",
+        "To test a new parachute design"
+      ],
+      "answer": 1,
+      "explain": "Scientists wanted to avoid any chance that the spacecraft, carrying microbes from Earth, might one day crash into Europa, a moon that could have conditions suitable for life."
+    },
+    {
+      "q": "How does NASA's Juno spacecraft protect its electronics from Jupiter's intense radiation?",
+      "options": [
+        "It keeps them in a titanium vault",
+        "It flies only at night",
+        "It wraps them in lead foil",
+        "It keeps them frozen in ice"
+      ],
+      "answer": 0,
+      "explain": "Juno's most important electronics sit inside a protective titanium vault, which shields them from the powerful radiation surrounding Jupiter."
+    }
+  ]
+}

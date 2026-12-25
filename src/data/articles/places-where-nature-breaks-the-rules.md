@@ -3,7 +3,7 @@ title: "8 Places on Earth Where Nature Seems to Break the Rules"
 description: "A bubblegum-pink lake, a waterfall that vanishes into a hole, a river hot enough to cook animals and a fire that burns behind a waterfall. Real places that look impossible, and the science behind them."
 category: geography
 date: "2026-12-22"
-quiz: weird-geography-quiz
+quiz: strange-places-quiz
 ---
 
 Most of the time, nature follows rules we all know. Lakes are blue or green. Rivers are cool. Water puts out fire. What goes into the ground stays there.

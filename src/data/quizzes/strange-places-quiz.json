@@ -1,0 +1,124 @@
+{
+  "title": "Strange Places on Earth Quiz",
+  "category": "geography",
+  "description": "A pink lake, a boiling river and a waterfall that bleeds. Ten questions about places where nature seems to break the rules.",
+  "date": "2026-12-26",
+  "intro": [
+    "Our planet is full of places that look like they belong in a fantasy film. There are lakes the colour of bubblegum, rivers hot enough to cook in, and a glacier that seems to bleed. Each one can look impossible at first, but every one has a scientific explanation.",
+    "Some of these places get their strange colours from tiny living things. Others are shaped by minerals, heat from deep underground, or gas leaking out of the rocks. And some have been surrounded by myths for so long that the truth is even more interesting than the legend.",
+    "Scientists have spent years studying these places, sometimes solving mysteries that puzzled people for centuries. Where does the water in a waterfall that seems to vanish into the ground actually go? Why does one lake in Africa seem to turn animals to stone? And how can a small flame keep burning behind a waterfall?",
+    "These ten questions will take you around the world, from Australia to Antarctica. If you'd like to read the full stories behind them, check out our article on places where nature breaks the rules. Good luck!"
+  ],
+  "questions": [
+    {
+      "q": "Lake Hillier in Western Australia is famous for which colour?",
+      "options": [
+        "Bright blue",
+        "Bubblegum pink",
+        "Deep green",
+        "Jet black"
+      ],
+      "answer": 1,
+      "explain": "Lake Hillier is a vivid pink. A 2015 DNA study found that salt-loving microorganisms, including Salinibacter ruber, are likely responsible for the colour."
+    },
+    {
+      "q": "What did scientists discover about Devil's Kettle waterfall in Minnesota, where half the river seems to disappear into a hole?",
+      "options": [
+        "The water flows into a cave system to Canada",
+        "The water rejoins the river just downstream",
+        "The water evaporates inside the rock",
+        "Nobody knows yet"
+      ],
+      "answer": 1,
+      "explain": "In 2016, Minnesota researchers measured the river's flow above and below the falls and found almost exactly the same amount, showing the water simply rejoins the river downstream."
+    },
+    {
+      "q": "Photographs of 'petrified' animals at Lake Natron in Tanzania became famous online. What's the truth about them?",
+      "options": [
+        "The lake turns animals to stone instantly",
+        "The photographer posed the preserved bodies himself",
+        "The photos were computer-generated",
+        "They were statues placed by local artists"
+      ],
+      "answer": 1,
+      "explain": "The animals died naturally and were preserved by the lake's alkaline minerals. Photographer Nick Brandt found them on the shore and posed them for his pictures."
+    },
+    {
+      "q": "Lake Natron is extremely alkaline, yet it's the most important breeding ground for which bird?",
+      "options": [
+        "Penguins",
+        "Lesser flamingos",
+        "Bald eagles",
+        "Peacocks"
+      ],
+      "answer": 1,
+      "explain": "Roughly three-quarters of the world's lesser flamingos are thought to breed at Lake Natron, where the harsh water keeps most predators away."
+    },
+    {
+      "q": "The Boiling River in Peru, studied by geoscientist Andrés Ruzo, can reach about what temperature?",
+      "options": [
+        "About 40°C",
+        "About 60°C",
+        "About 99°C",
+        "About 200°C"
+      ],
+      "answer": 2,
+      "explain": "Parts of the Boiling River, known locally as Shanay-timpishka, reach around 99°C, close to the boiling point of water. Animals that fall in can be cooked."
+    },
+    {
+      "q": "What gives Blood Falls in Antarctica its red colour?",
+      "options": [
+        "Red algae",
+        "Blood from seals",
+        "Iron in salty water that rusts when it meets the air",
+        "Red volcanic rock"
+      ],
+      "answer": 2,
+      "explain": "Iron-rich, salty water flows out from beneath the Taylor Glacier. When it hits the air, the iron oxidises, or rusts, staining the ice red."
+    },
+    {
+      "q": "Eternal Flame Falls in New York has a small flame burning behind a waterfall. What fuels it?",
+      "options": [
+        "Natural gas leaking from the rock",
+        "A hidden pipe",
+        "Oil seeping from the ground",
+        "Burning coal"
+      ],
+      "answer": 0,
+      "explain": "Natural gas escapes from cracks in the rock behind the waterfall. It's unusually rich in ethane and propane, which helps keep the small flame alight."
+    },
+    {
+      "q": "Spotted Lake in British Columbia, Canada, is sacred to the Syilx people. What forms its spots in summer?",
+      "options": [
+        "Floating algae",
+        "Pools rich in minerals like magnesium sulfate",
+        "Ice that never melts",
+        "Lily pads"
+      ],
+      "answer": 1,
+      "explain": "As the water evaporates in summer, it leaves behind pools of concentrated minerals, mainly magnesium sulfate, in different colours."
+    },
+    {
+      "q": "Spotted Lake's minerals were once mined for what purpose?",
+      "options": [
+        "Making salt for food",
+        "Making ammunition during World War I",
+        "Building roads",
+        "Producing perfume"
+      ],
+      "answer": 1,
+      "explain": "During World War I, minerals from Spotted Lake were reportedly mined and used in the manufacture of ammunition."
+    },
+    {
+      "q": "Catatumbo lightning in Venezuela holds a Guinness World Record for what?",
+      "options": [
+        "The longest single lightning bolt",
+        "The highest concentration of lightning",
+        "The loudest thunder",
+        "The most colourful lightning"
+      ],
+      "answer": 1,
+      "explain": "The area around where the Catatumbo River meets Lake Maracaibo has the highest concentration of lightning on Earth, with storms on up to 300 nights a year."
+    }
+  ]
+}
